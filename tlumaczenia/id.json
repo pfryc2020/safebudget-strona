@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Impor dari bank",
-        "opis": "Muat mutasi rekening CSV, Excel, atau PDF — transaksi otomatis masuk ke kategori yang tepat, tanpa duplikat."
+        "opis": "Muat mutasi rekening CSV, Excel, atau PDF, atau bagikan langsung dari aplikasi bank ke Safe Budget — transaksi otomatis masuk ke kategori yang tepat, tanpa duplikat."
       },
       "kategorie": {
         "tytul": "Kategori otomatis",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Statistik dan tren",
-        "opis": "Grafik pengeluaran per kategori dan perbandingan antarperiode menunjukkan ke mana sebenarnya uang Anda pergi."
+        "opis": "Grafik pengeluaran per kategori, perbandingan antarperiode, dan daftar tempat Anda paling banyak berbelanja."
       },
       "oplaty": {
         "tytul": "Tagihan rutin",
-        "opis": "Sewa, cicilan, langganan — langsung terlihat mana yang sudah dibayar dan mana yang lewat jatuh tempo."
+        "opis": "Sewa, cicilan, langganan — bulanan, per kuartal, atau setahun sekali. Terlihat mana yang sudah dibayar, dan pengingat memastikan Anda tidak melewatkan jatuh tempo."
+      },
+      "cele": {
+        "tytul": "Target tabungan",
+        "opis": "Menabung untuk liburan atau mobil baru — aplikasi menunjukkan kemajuan Anda dan menghitung berapa yang perlu disisihkan setiap periode."
+      },
+      "etykiety": {
+        "tytul": "Label",
+        "opis": "Gabungkan pengeluaran dari berbagai kategori — misalnya dari satu perjalanan — dan lihat berapa total biayanya."
+      },
+      "paragony": {
+        "tytul": "Foto struk",
+        "opis": "Lampirkan foto struk atau faktur ke transaksi. Foto disimpan terenkripsi, bersama anggaran Anda."
+      },
+      "raport": {
+        "tytul": "Laporan PDF",
+        "opis": "Ringkasan periode dalam format A4 — dibuat di ponsel tanpa internet, siap dicetak atau dikirim."
       },
       "firma": {
         "tytul": "Anggaran rumah tangga dan usaha",
@@ -114,9 +130,17 @@
         "tytul": "Statistik",
         "podpis": "Pengeluaran per kategori dan per periode"
       },
+      "miejsca": {
+        "tytul": "Tempat pengeluaran terbesar",
+        "podpis": "Pengeluaran per toko dan perusahaan"
+      },
       "trend": {
         "tytul": "Tren periode",
         "podpis": "Bagaimana pengeluaran Anda berubah dari bulan ke bulan"
+      },
+      "cele": {
+        "tytul": "Target tabungan",
+        "podpis": "Kemajuan target dan jumlah yang perlu disisihkan di periode ini"
       },
       "podglad": {
         "tytul": "Impor dari bank",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Tagihan rutin",
         "podpis": "Mana yang sudah dibayar dan mana yang masih menunggu"
+      },
+      "etykiety": {
+        "tytul": "Label",
+        "podpis": "Total biaya seluruh perjalanan — dari banyak kategori sekaligus"
       },
       "plan": {
         "tytul": "Rencana",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Sidik jari atau wajah.",
-        "opis": "Jika cara buka kunci ini diaktifkan, kunci data disimpan di penyimpanan kunci aman ponsel (Android Keystore) dan baru diberikan setelah sidik jari atau wajah Anda dikenali — untuk wajah tanpa tombol “Konfirmasi” tambahan. Wajah berfungsi di ponsel yang pengenalan wajahnya dianggap aman oleh Android (seperti untuk pembayaran); di ponsel lain, buka aplikasi dengan sidik jari atau PIN. PIN selalu tersedia sebagai cara cadangan untuk membuka kunci."
+        "opis": "Jika cara buka kunci ini diaktifkan, kunci data dienkripsi dengan kunci dari penyimpanan kunci aman ponsel (Android Keystore) yang tidak dapat disalin keluar dari ponsel, dan aplikasi baru membacanya setelah sidik jari atau wajah Anda dikenali — untuk wajah tanpa tombol “Konfirmasi” tambahan. Wajah berfungsi jika ponsel mengizinkan aplikasi memakai pengenalan wajah; jika tidak, gunakan sidik jari atau PIN. PIN selalu tersedia sebagai cara cadangan untuk membuka kunci."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Anggaran dan rencana",
       "Transaksi",
       "Kategori dan aturan",
+      "Label",
+      "Target tabungan",
       "Periode anggaran",
       "Cadangan berkas basis data"
     ],
@@ -215,6 +245,10 @@
       "Statistik",
       "Tren periode",
       "Tagihan rutin",
+      "Pengingat tagihan rutin",
+      "Pengingat impor mutasi rekening",
+      "Foto struk",
+      "Laporan periode dalam PDF",
       "Cadangan otomatis terenkripsi",
       "Ekspor ke Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "Tidak. Safe Budget bekerja sepenuhnya offline dan tidak memiliki akun. Data Anda tidak pernah sampai ke server milik pembuatnya."
       },
       {
+        "pytanie": "Bisakah saya melihat cara kerja aplikasi terlebih dahulu?",
+        "odpowiedz": "Bisa. Di akhir pengaturan awal, pilih “Lihat contoh dulu”, atau buka kapan saja Lainnya → Anggaran contoh. Data contoh tidak pernah tercampur dengan data Anda, dan “Hapus data contoh” menutup pratinjau dengan satu ketukan."
+      },
+      {
         "pytanie": "Dari bank mana saja saya bisa mengimpor mutasi rekening?",
-        "odpowiedz": "Aplikasi membaca mutasi rekening dalam berkas CSV, Excel (XLSX), dan PDF. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati."
+        "odpowiedz": "Aplikasi membaca mutasi rekening dalam berkas CSV, Excel (XLSX), dan PDF. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas."
       },
       {
         "pytanie": "Bagaimana jika saya ganti ponsel?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "Berapa harga aplikasinya?",
-        "odpowiedz": "Selama {n} hari pertama semua fitur gratis. Setelah itu fitur dasar tetap gratis, dan versi Pro adalah pembelian satu kali — tanpa langganan dan tanpa iklan."
+        "odpowiedz": "Selama {n} hari pertama semua fitur gratis. Setelah itu fitur dasar tetap gratis, dan versi Pro adalah pembelian satu kali — tanpa langganan dan tanpa iklan. Harga terkini versi Pro dapat dilihat di Google Play Store dan di aplikasi (Lainnya → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Data yang kami kumpulkan",
-        "tresc": "<p><b>Tidak ada.</b> Safe Budget tidak memiliki akun pengguna, server, maupun modul analitik atau iklan. Semua yang Anda masukkan atau impor (transaksi, rencana, kategori, aturan, pengaturan) hanya disimpan di memori ponsel Anda. Pembuat aplikasi tidak memiliki akses ke data tersebut.</p>"
+        "tresc": "<p><b>Tidak ada.</b> Safe Budget tidak memiliki akun pengguna, server, maupun modul analitik atau iklan. Semua yang Anda masukkan atau impor (transaksi, rencana, kategori, aturan, pengaturan) hanya disimpan di memori ponsel Anda. Pembuat aplikasi tidak memiliki akses ke data tersebut.</p><p>Hal yang sama berlaku untuk foto struk yang dilampirkan ke transaksi — foto disimpan terenkripsi, bersama anggaran Anda.</p>"
       },
       {
         "tytul": "3. Cara data dilindungi di ponsel",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Kapan data meninggalkan ponsel",
-        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman.</p>"
+        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan.</p>"
       },
       {
-        "tytul": "5. Pembelian dalam aplikasi",
-        "tresc": "<p>Pembelian versi Pro diproses oleh Google Play Store sesuai dengan <a href=\"https://policies.google.com/privacy?hl=id\" rel=\"noopener\">Kebijakan Privasi Google</a>. Dalam proses ini aplikasi tidak mengirimkan data anggaran apa pun, dan pembuat aplikasi tidak menerima data pembayaran.</p>"
+        "tytul": "5. Google Play Store: pembelian dan penilaian",
+        "tresc": "<p>Pembelian versi Pro diproses oleh Google Play Store sesuai dengan <a href=\"https://policies.google.com/privacy?hl=id\" rel=\"noopener\">Kebijakan Privasi Google</a>. Dalam proses ini aplikasi tidak mengirimkan data anggaran apa pun, dan pembuat aplikasi tidak menerima data pembayaran.</p><p>Setelah Anda menggunakan aplikasi beberapa waktu, aplikasi dapat meminta Anda memberi penilaian di Google Play Store. Jendela penilaian ditampilkan dan dikelola oleh Google Play — aplikasi tidak meneruskan data anggaran apa pun kepadanya.</p>"
       },
       {
         "tytul": "6. Izin",
-        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p>"
+        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p>"
       },
       {
         "tytul": "7. Menghapus data",

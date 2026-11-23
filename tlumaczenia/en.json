@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Bank import",
-        "opis": "Load a CSV, Excel or PDF statement — transactions land in the right categories automatically, with no duplicates."
+        "opis": "Load a CSV, Excel or PDF statement, or share it to Safe Budget straight from your bank — transactions land in the right categories on their own, with no duplicates."
       },
       "kategorie": {
         "tytul": "Automatic categories",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Statistics and trend",
-        "opis": "Charts of spending by category and period comparisons show where your money really goes."
+        "opis": "Spending charts by category, a comparison of periods and a list of the places where you spend the most."
       },
       "oplaty": {
         "tytul": "Recurring bills",
-        "opis": "Rent, loan instalments, subscriptions — see at a glance what is paid and what is overdue."
+        "opis": "Rent, loan instalments, subscriptions — monthly, quarterly or once a year. See what is paid, and a reminder makes sure you never miss a due date."
+      },
+      "cele": {
+        "tytul": "Savings goals",
+        "opis": "Save for a holiday or a new car — the app shows your progress and works out how much to set aside each period."
+      },
+      "etykiety": {
+        "tytul": "Tags",
+        "opis": "Group expenses from different categories — e.g. from one trip — and see what it all cost together."
+      },
+      "paragony": {
+        "tytul": "Receipt photos",
+        "opis": "Attach a photo of a receipt or invoice to a transaction. Photos are stored encrypted, together with your budget."
+      },
+      "raport": {
+        "tytul": "PDF report",
+        "opis": "A summary of the period in A4 format — created on your phone, offline, ready to print or send."
       },
       "firma": {
         "tytul": "Home and business budget",
@@ -114,9 +130,17 @@
         "tytul": "Statistics",
         "podpis": "Spending by category and by period"
       },
+      "miejsca": {
+        "tytul": "Where you spend the most",
+        "podpis": "Spending by shop and company"
+      },
       "trend": {
         "tytul": "Period trend",
         "podpis": "How your spending changes month by month"
+      },
+      "cele": {
+        "tytul": "Savings goals",
+        "podpis": "Goal progress and how much to set aside this period"
       },
       "podglad": {
         "tytul": "Bank import",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Recurring bills",
         "podpis": "What is paid and what is still due"
+      },
+      "etykiety": {
+        "tytul": "Tags",
+        "podpis": "What the whole trip cost — across many categories at once"
       },
       "plan": {
         "tytul": "Plan",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Fingerprint or face.",
-        "opis": "When you turn this unlock on, the data key is kept in the phone’s secure key store (Android Keystore) and released only after your fingerprint or face is recognized — with face, there is no extra “Confirm” button. Face works on phones where Android treats face recognition as secure (as for payments); on other phones you open the app with your fingerprint or PIN. The PIN always remains available as a fallback."
+        "opis": "When you turn this unlock on, the data key is encrypted with a key from the phone’s secure key store (Android Keystore) that cannot be copied off the phone, and the app reads it only after your fingerprint or face is recognized — with face, there is no extra “Confirm” button. Face works if the phone lets apps use face recognition; if not, use your fingerprint or PIN. The PIN always remains available as a fallback."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Budget and plan",
       "Transactions",
       "Categories and rules",
+      "Tags",
+      "Savings goals",
       "Budget periods",
       "Database-file backup"
     ],
@@ -215,6 +245,10 @@
       "Statistics",
       "Period trend",
       "Recurring bills",
+      "Reminders about recurring bills",
+      "Bank statement import reminder",
+      "Receipt photos",
+      "Period report as PDF",
       "Encrypted automatic backup",
       "Export to Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "No. Safe Budget works fully offline and has no accounts at all. Your data never reaches the author's server."
       },
       {
+        "pytanie": "Can I see how the app works first?",
+        "odpowiedz": "Yes. At the end of the first setup choose “See a sample first”, or open More → Sample budget at any time. The sample data never mixes with yours, and “Remove sample data” ends the preview with one tap."
+      },
+      {
         "pytanie": "Which banks can I import statements from?",
-        "odpowiedz": "The app reads statements as CSV, Excel (XLSX) and PDF files. The import preview shows everything before saving, and transactions you have already imported are skipped."
+        "odpowiedz": "The app reads statements as CSV, Excel (XLSX) and PDF files. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager."
       },
       {
         "pytanie": "What happens when I change phones?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "How much does the app cost?",
-        "odpowiedz": "For the first {n} days all features are free. After that the basic features stay free, and the Pro version is a one-time purchase — no subscription and no ads."
+        "odpowiedz": "For the first {n} days all features are free. After that the basic features stay free, and the Pro version is a one-time purchase — no subscription and no ads. You’ll find the current price of the Pro version in the Google Play Store and in the app (More → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. What data we collect",
-        "tresc": "<p><b>None.</b> Safe Budget has no user accounts, no server and no analytics or advertising modules. Everything you enter or import (transactions, plan, categories, rules, settings) is stored only on your phone. The author of the app has no access to this data.</p>"
+        "tresc": "<p><b>None.</b> Safe Budget has no user accounts, no server and no analytics or advertising modules. Everything you enter or import (transactions, plan, categories, rules, settings) is stored only on your phone. The author of the app has no access to this data.</p><p>This also applies to receipt photos attached to transactions — they are stored encrypted, together with your budget.</p>"
       },
       {
         "tytul": "3. How your data is protected on the phone",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. When data leaves the phone",
-        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place.</p>"
+        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place.</p><p>The same goes for the PDF report — you save or share it only when you choose to.</p>"
       },
       {
-        "tytul": "5. In-app purchases",
-        "tresc": "<p>The purchase of the Pro version is handled by the Google Play Store in accordance with the <a href=\"https://policies.google.com/privacy?hl=en\" rel=\"noopener\">Google Privacy Policy</a>. The app does not share any budget data in the process, and the author does not receive any payment details.</p>"
+        "tytul": "5. Google Play Store: purchases and ratings",
+        "tresc": "<p>The purchase of the Pro version is handled by the Google Play Store in accordance with the <a href=\"https://policies.google.com/privacy?hl=en\" rel=\"noopener\">Google Privacy Policy</a>. The app does not share any budget data in the process, and the author does not receive any payment details.</p><p>After you have used the app for a while, it may ask you to rate it in the Google Play Store. The rating window is shown and handled by Google Play — the app passes no budget data to it.</p>"
       },
       {
         "tytul": "6. Permissions",
-        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p>"
+        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p>"
       },
       {
         "tytul": "7. Deleting data",

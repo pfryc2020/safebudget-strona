@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Bankimport",
-        "opis": "Lade einen Auszug als CSV, Excel oder PDF — die Buchungen landen automatisch in den richtigen Kategorien, ohne Duplikate."
+        "opis": "Lade einen Kontoauszug als CSV, Excel oder PDF oder teile ihn direkt aus deiner Banking-App mit Safe Budget — die Buchungen landen von selbst in den richtigen Kategorien, ohne Duplikate."
       },
       "kategorie": {
         "tytul": "Automatische Kategorien",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Statistik und Trend",
-        "opis": "Diagramme der Ausgaben nach Kategorien und der Vergleich der Zeiträume zeigen, wohin dein Geld wirklich fließt."
+        "opis": "Ausgabendiagramme nach Kategorien, ein Vergleich der Zeiträume und eine Liste der Orte, an denen du am meisten ausgibst."
       },
       "oplaty": {
         "tytul": "Fixkosten",
-        "opis": "Miete, Raten, Abos — du siehst sofort, was bezahlt und was überfällig ist."
+        "opis": "Miete, Raten, Abos — monatlich, vierteljährlich oder einmal im Jahr. Du siehst, was bezahlt ist, und eine Erinnerung sorgt dafür, dass du keinen Termin verpasst."
+      },
+      "cele": {
+        "tytul": "Sparziele",
+        "opis": "Spare für den Urlaub oder ein neues Auto — die App zeigt deinen Fortschritt und rechnet aus, wie viel du in jedem Zeitraum zurücklegen solltest."
+      },
+      "etykiety": {
+        "tytul": "Etiketten",
+        "opis": "Fasse Ausgaben aus verschiedenen Kategorien zusammen — z. B. von einer Reise — und sieh, was alles zusammen gekostet hat."
+      },
+      "paragony": {
+        "tytul": "Fotos von Kassenbons",
+        "opis": "Hänge ein Foto des Kassenbons oder der Rechnung an eine Buchung an. Die Fotos werden verschlüsselt gespeichert, zusammen mit deinem Budget."
+      },
+      "raport": {
+        "tytul": "PDF-Bericht",
+        "opis": "Eine Zusammenfassung des Zeitraums im A4-Format — direkt auf dem Handy erstellt, offline, bereit zum Drucken oder Versenden."
       },
       "firma": {
         "tytul": "Haushalts- und Geschäftsbudget",
@@ -114,9 +130,17 @@
         "tytul": "Statistik",
         "podpis": "Ausgaben nach Kategorien und Zeiträumen"
       },
+      "miejsca": {
+        "tytul": "Wo du am meisten ausgibst",
+        "podpis": "Ausgaben nach Geschäften und Firmen"
+      },
       "trend": {
         "tytul": "Trend der Zeiträume",
         "podpis": "Wie sich deine Ausgaben von Monat zu Monat ändern"
+      },
+      "cele": {
+        "tytul": "Sparziele",
+        "podpis": "Fortschritt des Ziels und Betrag zum Zurücklegen im Zeitraum"
       },
       "podglad": {
         "tytul": "Bankimport",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Fixkosten",
         "podpis": "Was bezahlt ist und was noch aussteht"
+      },
+      "etykiety": {
+        "tytul": "Etiketten",
+        "podpis": "Was die ganze Reise gekostet hat — über viele Kategorien hinweg"
       },
       "plan": {
         "tytul": "Plan",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Fingerabdruck oder Gesicht.",
-        "opis": "Wenn du diese Entsperrung einschaltest, wird der Datenschlüssel im sicheren Schlüsselspeicher des Telefons (Android Keystore) aufbewahrt und erst freigegeben, wenn dein Fingerabdruck oder dein Gesicht erkannt wurde – beim Gesicht ohne zusätzliche Taste „Bestätigen“. Das Gesicht funktioniert auf Telefonen, auf denen Android die Gesichtserkennung als sicher einstuft (wie bei Zahlungen); auf anderen öffnest du die App mit Fingerabdruck oder PIN. Die PIN bleibt immer als Ersatzmethode verfügbar."
+        "opis": "Wenn du diese Entsperrung einschaltest, wird der Datenschlüssel mit einem Schlüssel aus dem sicheren Schlüsselspeicher des Telefons (Android Keystore) verschlüsselt, der sich nicht vom Telefon kopieren lässt, und die App liest ihn erst, wenn dein Fingerabdruck oder dein Gesicht erkannt wurde – beim Gesicht ohne zusätzliche Taste „Bestätigen“. Das Gesicht funktioniert, wenn das Telefon Apps die Gesichtserkennung nutzen lässt; sonst verwende Fingerabdruck oder PIN. Die PIN bleibt immer als Ersatzmethode verfügbar."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Budget und Plan",
       "Buchungen",
       "Kategorien und Regeln",
+      "Etiketten",
+      "Sparziele",
       "Abrechnungszeiträume",
       "Sicherung als Datenbankdatei"
     ],
@@ -215,6 +245,10 @@
       "Statistik",
       "Trend der Zeiträume",
       "Fixkosten",
+      "Erinnerungen an Fixkosten",
+      "Erinnerung an den Kontoauszug-Import",
+      "Fotos von Kassenbons",
+      "Zeitraumbericht als PDF",
       "Automatische verschlüsselte Sicherung",
       "Export nach Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "Nein. Safe Budget funktioniert vollständig offline und hat keine Konten. Deine Daten gelangen nie auf einen Server des Autors."
       },
       {
+        "pytanie": "Kann ich mir zuerst ansehen, wie die App funktioniert?",
+        "odpowiedz": "Ja. Wähle am Ende der Ersteinrichtung „Zuerst das Beispiel ansehen“ oder öffne jederzeit Mehr → Beispielbudget. Die Beispieldaten vermischen sich nie mit deinen, und „Beispieldaten entfernen“ beendet die Vorschau mit einem Tippen."
+      },
+      {
         "pytanie": "Von welchen Banken kann ich Auszüge importieren?",
-        "odpowiedz": "Die App liest Kontoauszüge als CSV-, Excel- (XLSX) und PDF-Dateien. In der Importvorschau siehst du alles vor dem Speichern, und bereits importierte Buchungen werden übersprungen."
+        "odpowiedz": "Die App liest Kontoauszüge als CSV-, Excel- (XLSX) und PDF-Dateien. In der Importvorschau siehst du alles vor dem Speichern, und bereits importierte Buchungen werden übersprungen. Du kannst die Datei auch direkt aus deiner Banking-App oder dem Dateimanager mit Safe Budget teilen."
       },
       {
         "pytanie": "Was passiert, wenn ich das Handy wechsle?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "Was kostet die App?",
-        "odpowiedz": "In den ersten {n} Tagen sind alle Funktionen kostenlos. Danach bleiben die Grundfunktionen kostenlos, und die Pro-Version ist ein einmaliger Kauf — ohne Abo und ohne Werbung."
+        "odpowiedz": "In den ersten {n} Tagen sind alle Funktionen kostenlos. Danach bleiben die Grundfunktionen kostenlos, und die Pro-Version ist ein einmaliger Kauf — ohne Abo und ohne Werbung. Den aktuellen Preis der Pro-Version findest du im Google Play Store und in der App (Mehr → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Welche Daten wir erheben",
-        "tresc": "<p><b>Keine.</b> Safe Budget hat keine Benutzerkonten, keinen Server und keine Analyse- oder Werbemodule. Alles, was du eingibst oder importierst (Buchungen, Plan, Kategorien, Regeln, Einstellungen), wird ausschließlich im Speicher deines Handys gespeichert. Der Autor der App hat keinen Zugriff auf diese Daten.</p>"
+        "tresc": "<p><b>Keine.</b> Safe Budget hat keine Benutzerkonten, keinen Server und keine Analyse- oder Werbemodule. Alles, was du eingibst oder importierst (Buchungen, Plan, Kategorien, Regeln, Einstellungen), wird ausschließlich im Speicher deines Handys gespeichert. Der Autor der App hat keinen Zugriff auf diese Daten.</p><p>Das gilt auch für Fotos von Kassenbons, die an Buchungen angehängt sind — sie werden verschlüsselt gespeichert, zusammen mit deinem Budget.</p>"
       },
       {
         "tytul": "3. Wie die Daten auf dem Handy geschützt sind",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Wann Daten das Handy verlassen",
-        "tresc": "<p>Nur wenn du es selbst tust: wenn du eine Sicherungsdatei teilst (z. B. per E-Mail oder in die Cloud) oder einen Ordner für die automatische Sicherung auswählst (z. B. in Google Drive). Die automatische Sicherung ist verschlüsselt; manuell gespeicherte Excel- und Datenbanksicherungen sind es nicht — bewahre sie an einem sicheren Ort auf.</p>"
+        "tresc": "<p>Nur wenn du es selbst tust: wenn du eine Sicherungsdatei teilst (z. B. per E-Mail oder in die Cloud) oder einen Ordner für die automatische Sicherung auswählst (z. B. in Google Drive). Die automatische Sicherung ist verschlüsselt; manuell gespeicherte Excel- und Datenbanksicherungen sind es nicht — bewahre sie an einem sicheren Ort auf.</p><p>Dasselbe gilt für den PDF-Bericht — du speicherst oder teilst ihn nur, wenn du es selbst möchtest.</p>"
       },
       {
-        "tytul": "5. In-App-Käufe",
-        "tresc": "<p>Der Kauf der Pro-Version wird über den Google Play Store gemäß der <a href=\"https://policies.google.com/privacy?hl=de\" rel=\"noopener\">Datenschutzerklärung von Google</a> abgewickelt. Die App übermittelt dabei keine Budgetdaten, und der Autor erhält keine Zahlungsdaten.</p>"
+        "tytul": "5. Google Play Store: Käufe und Bewertung",
+        "tresc": "<p>Der Kauf der Pro-Version wird über den Google Play Store gemäß der <a href=\"https://policies.google.com/privacy?hl=de\" rel=\"noopener\">Datenschutzerklärung von Google</a> abgewickelt. Die App übermittelt dabei keine Budgetdaten, und der Autor erhält keine Zahlungsdaten.</p><p>Nachdem du die App eine Weile genutzt hast, kann sie dich bitten, sie im Google Play Store zu bewerten. Das Bewertungsfenster wird von Google Play angezeigt und verarbeitet — die App übergibt dabei keine Budgetdaten.</p>"
       },
       {
         "tytul": "6. Berechtigungen",
-        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p>"
+        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p>"
       },
       {
         "tytul": "7. Löschen der Daten",

@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Importa dalla banca",
-        "opis": "Carica un estratto conto CSV, Excel o PDF: i movimenti finiscono da soli nelle categorie giuste, senza duplicati."
+        "opis": "Carica un estratto conto CSV, Excel o PDF, oppure condividilo con Safe Budget direttamente dalla tua banca: le transazioni finiscono da sole nelle categorie giuste, senza duplicati."
       },
       "kategorie": {
         "tytul": "Categorie automatiche",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Statistiche e andamento",
-        "opis": "I grafici delle spese per categoria e il confronto tra periodi mostrano dove vanno davvero i tuoi soldi."
+        "opis": "Grafici delle spese per categoria, confronto tra periodi e l’elenco dei posti in cui spendi di più."
       },
       "oplaty": {
         "tytul": "Spese fisse",
-        "opis": "Affitto, rate, abbonamenti: vedi subito cosa è pagato e cosa è scaduto."
+        "opis": "Affitto, rate, abbonamenti: ogni mese, ogni trimestre o una volta l’anno. Vedi cosa è pagato e un promemoria ti evita di dimenticare una scadenza."
+      },
+      "cele": {
+        "tytul": "Obiettivi di risparmio",
+        "opis": "Risparmia per le vacanze o un’auto nuova: l’app mostra i tuoi progressi e calcola quanto mettere da parte in ogni periodo."
+      },
+      "etykiety": {
+        "tytul": "Etichette",
+        "opis": "Raggruppa spese di categorie diverse, per esempio di un viaggio, e scopri quanto è costato tutto insieme."
+      },
+      "paragony": {
+        "tytul": "Foto degli scontrini",
+        "opis": "Allega a una transazione la foto di uno scontrino o di una fattura. Le foto sono conservate cifrate, insieme al tuo budget."
+      },
+      "raport": {
+        "tytul": "Report PDF",
+        "opis": "Un riepilogo del periodo in formato A4, creato sul telefono senza internet, pronto da stampare o inviare."
       },
       "firma": {
         "tytul": "Budget familiare e aziendale",
@@ -114,9 +130,17 @@
         "tytul": "Statistiche",
         "podpis": "Spese per categoria e per periodo"
       },
+      "miejsca": {
+        "tytul": "Dove spendi di più",
+        "podpis": "Spese per negozio e azienda"
+      },
       "trend": {
         "tytul": "Andamento dei periodi",
         "podpis": "Come cambiano le spese di mese in mese"
+      },
+      "cele": {
+        "tytul": "Obiettivi di risparmio",
+        "podpis": "Avanzamento dell’obiettivo e quanto mettere da parte nel periodo"
       },
       "podglad": {
         "tytul": "Importa dalla banca",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Spese fisse",
         "podpis": "Cosa è pagato e cosa è ancora da pagare"
+      },
+      "etykiety": {
+        "tytul": "Etichette",
+        "podpis": "Quanto è costato l’intero viaggio, su più categorie insieme"
       },
       "plan": {
         "tytul": "Previsto",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Impronta digitale o volto.",
-        "opis": "Quando attivi questo sblocco, la chiave dei dati viene conservata nell’archivio sicuro delle chiavi del telefono (Android Keystore) e rilasciata solo dopo il riconoscimento dell’impronta o del volto; con il volto, senza un ulteriore pulsante «Conferma». Il volto funziona sui telefoni in cui Android considera sicuro il riconoscimento facciale (come per i pagamenti); sugli altri apri l’app con l’impronta o il PIN. Il PIN resta sempre disponibile come metodo di riserva."
+        "opis": "Quando attivi questo sblocco, la chiave dei dati viene cifrata con una chiave dell’archivio sicuro delle chiavi del telefono (Android Keystore), che non può essere copiata fuori dal telefono, e l’app la legge solo dopo il riconoscimento dell’impronta o del volto; con il volto, senza un ulteriore pulsante «Conferma». Il volto funziona se il telefono consente alle app di usare il riconoscimento facciale; altrimenti usa l’impronta o il PIN. Il PIN resta sempre disponibile come metodo di riserva."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Budget e previsto",
       "Movimenti",
       "Categorie e regole",
+      "Etichette",
+      "Obiettivi di risparmio",
       "Periodi di bilancio",
       "Backup come file del database"
     ],
@@ -215,6 +245,10 @@
       "Statistiche",
       "Andamento dei periodi",
       "Spese fisse",
+      "Promemoria delle spese fisse",
+      "Promemoria per l’importazione dell’estratto conto",
+      "Foto degli scontrini",
+      "Report del periodo in PDF",
       "Backup automatico cifrato",
       "Esporta in Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "No. Safe Budget funziona completamente offline e non ha account. I tuoi dati non arrivano mai su un server dell’autore."
       },
       {
+        "pytanie": "Posso prima vedere come funziona l’app?",
+        "odpowiedz": "Sì. Alla fine della prima configurazione scegli «Prima guarda l’esempio», oppure apri in qualsiasi momento Altro → Budget di esempio. I dati di esempio non si mescolano mai con i tuoi e «Elimina i dati di esempio» chiude l’anteprima con un tocco."
+      },
+      {
         "pytanie": "Da quali banche posso importare gli estratti conto?",
-        "odpowiedz": "L’app legge gli estratti conto in formato CSV, Excel (XLSX) e PDF. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati."
+        "odpowiedz": "L’app legge gli estratti conto in formato CSV, Excel (XLSX) e PDF. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file."
       },
       {
         "pytanie": "Cosa succede se cambio telefono?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "Quanto costa l’app?",
-        "odpowiedz": "Per i primi {n} giorni tutte le funzioni sono gratuite. Poi le funzioni di base restano gratuite, e la versione Pro è un acquisto unico, senza abbonamento e senza pubblicità."
+        "odpowiedz": "Per i primi {n} giorni tutte le funzioni sono gratuite. Poi le funzioni di base restano gratuite, e la versione Pro è un acquisto unico, senza abbonamento e senza pubblicità. Il prezzo attuale della versione Pro è indicato su Google Play Store e nell’app (Altro → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Quali dati raccogliamo",
-        "tresc": "<p><b>Nessuno.</b> Safe Budget non ha account utente, server né moduli di analisi o pubblicità. Tutto ciò che inserisci o importi (movimenti, previsto, categorie, regole, impostazioni) viene salvato esclusivamente nella memoria del tuo telefono. L’autore dell’app non ha accesso a questi dati.</p>"
+        "tresc": "<p><b>Nessuno.</b> Safe Budget non ha account utente, server né moduli di analisi o pubblicità. Tutto ciò che inserisci o importi (movimenti, previsto, categorie, regole, impostazioni) viene salvato esclusivamente nella memoria del tuo telefono. L’autore dell’app non ha accesso a questi dati.</p><p>Lo stesso vale per le foto degli scontrini allegate alle transazioni: sono conservate cifrate, insieme al tuo budget.</p>"
       },
       {
         "tytul": "3. Come sono protetti i dati sul telefono",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Quando i dati lasciano il telefono",
-        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro.</p>"
+        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu.</p>"
       },
       {
-        "tytul": "5. Acquisti in-app",
-        "tresc": "<p>L’acquisto della versione Pro è gestito dal Google Play Store secondo le <a href=\"https://policies.google.com/privacy?hl=it\" rel=\"noopener\">Norme sulla privacy di Google</a>. In questa occasione l’app non trasmette alcun dato del budget e l’autore non riceve dati di pagamento.</p>"
+        "tytul": "5. Google Play Store: acquisti e valutazione",
+        "tresc": "<p>L’acquisto della versione Pro è gestito dal Google Play Store secondo le <a href=\"https://policies.google.com/privacy?hl=it\" rel=\"noopener\">Norme sulla privacy di Google</a>. In questa occasione l’app non trasmette alcun dato del budget e l’autore non riceve dati di pagamento.</p><p>Dopo un po’ di utilizzo, l’app può chiederti di valutarla su Google Play Store. La finestra di valutazione è mostrata e gestita da Google Play; l’app non le trasmette alcun dato del tuo budget.</p>"
       },
       {
         "tytul": "6. Autorizzazioni",
-        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p>"
+        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p>"
       },
       {
         "tytul": "7. Cancellazione dei dati",

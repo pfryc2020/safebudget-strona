@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Importar del banco",
-        "opis": "Carga un extracto CSV, Excel o PDF: los movimientos van solos a la categoría correcta, sin duplicados."
+        "opis": "Carga un extracto CSV, Excel o PDF, o compártelo con Safe Budget directamente desde tu banco: las transacciones se colocan solas en las categorías correctas, sin duplicados."
       },
       "kategorie": {
         "tytul": "Categorías automáticas",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Estadísticas y tendencia",
-        "opis": "Los gráficos de gastos por categoría y la comparación de periodos muestran adónde va realmente tu dinero."
+        "opis": "Gráficos de gastos por categoría, comparación de periodos y la lista de los sitios donde más gastas."
       },
       "oplaty": {
         "tytul": "Gastos fijos",
-        "opis": "Alquiler, cuotas, suscripciones: ves al instante qué está pagado y qué está vencido."
+        "opis": "Alquiler, cuotas, suscripciones: cada mes, cada trimestre o una vez al año. Ves qué está pagado, y un recordatorio evita que se te pase un vencimiento."
+      },
+      "cele": {
+        "tytul": "Objetivos de ahorro",
+        "opis": "Ahorra para las vacaciones o un coche nuevo: la app muestra tu progreso y calcula cuánto apartar en cada periodo."
+      },
+      "etykiety": {
+        "tytul": "Etiquetas",
+        "opis": "Agrupa gastos de distintas categorías —por ejemplo, de un viaje— y mira cuánto costó todo junto."
+      },
+      "paragony": {
+        "tytul": "Fotos de tiques",
+        "opis": "Adjunta a una transacción la foto de un tique o una factura. Las fotos se guardan cifradas, junto con tu presupuesto."
+      },
+      "raport": {
+        "tytul": "Informe PDF",
+        "opis": "Un resumen del periodo en formato A4, creado en el teléfono sin internet, listo para imprimir o enviar."
       },
       "firma": {
         "tytul": "Presupuesto del hogar y de empresa",
@@ -114,9 +130,17 @@
         "tytul": "Estadísticas",
         "podpis": "Gastos por categoría y por periodo"
       },
+      "miejsca": {
+        "tytul": "Dónde gastas más",
+        "podpis": "Gastos por tienda y empresa"
+      },
       "trend": {
         "tytul": "Tendencia por periodos",
         "podpis": "Cómo cambian tus gastos mes a mes"
+      },
+      "cele": {
+        "tytul": "Objetivos de ahorro",
+        "podpis": "Progreso del objetivo y cuánto apartar en el periodo"
       },
       "podglad": {
         "tytul": "Importar del banco",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Gastos fijos",
         "podpis": "Qué está pagado y qué queda pendiente"
+      },
+      "etykiety": {
+        "tytul": "Etiquetas",
+        "podpis": "Cuánto costó todo el viaje, de varias categorías a la vez"
       },
       "plan": {
         "tytul": "Plan",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Huella dactilar o rostro.",
-        "opis": "Al activar este desbloqueo, la clave de los datos se guarda en el almacén de claves seguro del teléfono (Android Keystore) y solo se libera cuando se reconoce tu huella o tu rostro; con el rostro, sin botón «Confirmar» adicional. El rostro funciona en los teléfonos en los que Android considera seguro el reconocimiento facial (como para los pagos); en los demás abres la aplicación con la huella o el PIN. El PIN siempre queda como método alternativo de desbloqueo."
+        "opis": "Al activar este desbloqueo, la clave de los datos se cifra con una clave del almacén de claves seguro del teléfono (Android Keystore), que no se puede copiar fuera del teléfono, y la aplicación solo la lee cuando se reconoce tu huella o tu rostro; con el rostro, sin botón «Confirmar» adicional. El rostro funciona si el teléfono permite a las aplicaciones usar el reconocimiento facial; si no, usa la huella o el PIN. El PIN siempre queda como método alternativo de desbloqueo."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Presupuesto y plan",
       "Movimientos",
       "Categorías y reglas",
+      "Etiquetas",
+      "Objetivos de ahorro",
       "Periodos de presupuesto",
       "Copia en archivo de base de datos"
     ],
@@ -215,6 +245,10 @@
       "Estadísticas",
       "Tendencia por periodos",
       "Gastos fijos",
+      "Recordatorios de gastos fijos",
+      "Recordatorio de importación del extracto",
+      "Fotos de tiques",
+      "Informe del periodo en PDF",
       "Copia automática cifrada",
       "Exportar a Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "No. Safe Budget funciona totalmente sin conexión y no tiene cuentas. Tus datos nunca llegan a un servidor del autor."
       },
       {
+        "pytanie": "¿Puedo ver primero cómo funciona la app?",
+        "odpowiedz": "Sí. Al final de la configuración inicial elige «Ver primero el ejemplo», o abre en cualquier momento Más → Presupuesto de ejemplo. Los datos de ejemplo nunca se mezclan con los tuyos, y «Eliminar datos de ejemplo» cierra la vista previa con un toque."
+      },
+      {
         "pytanie": "¿De qué bancos puedo importar extractos?",
-        "odpowiedz": "La app lee extractos en archivos CSV, Excel (XLSX) y PDF. La vista previa de la importación te muestra todo antes de guardar, y los movimientos ya importados se omiten."
+        "odpowiedz": "La app lee extractos en archivos CSV, Excel (XLSX) y PDF. La vista previa de la importación te muestra todo antes de guardar, y los movimientos ya importados se omiten. También puedes compartir el archivo con Safe Budget directamente desde la app de tu banco o el gestor de archivos."
       },
       {
         "pytanie": "¿Qué pasa si cambio de teléfono?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "¿Cuánto cuesta la app?",
-        "odpowiedz": "Durante los primeros {n} días todas las funciones son gratuitas. Después, las funciones básicas siguen siendo gratis y la versión Pro es una compra única, sin suscripción y sin anuncios."
+        "odpowiedz": "Durante los primeros {n} días todas las funciones son gratuitas. Después, las funciones básicas siguen siendo gratis y la versión Pro es una compra única, sin suscripción y sin anuncios. El precio actual de la versión Pro aparece en Google Play Store y en la app (Más → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Qué datos recopilamos",
-        "tresc": "<p><b>Ninguno.</b> Safe Budget no tiene cuentas de usuario, ni servidor, ni módulos de análisis o publicidad. Todo lo que introduces o importas (movimientos, plan, categorías, reglas, ajustes) se guarda únicamente en la memoria de tu teléfono. El autor de la app no tiene acceso a esos datos.</p>"
+        "tresc": "<p><b>Ninguno.</b> Safe Budget no tiene cuentas de usuario, ni servidor, ni módulos de análisis o publicidad. Todo lo que introduces o importas (movimientos, plan, categorías, reglas, ajustes) se guarda únicamente en la memoria de tu teléfono. El autor de la app no tiene acceso a esos datos.</p><p>Lo mismo ocurre con las fotos de tiques adjuntas a las transacciones: se guardan cifradas, junto con tu presupuesto.</p>"
       },
       {
         "tytul": "3. Cómo se protegen los datos en el teléfono",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Cuándo salen los datos del teléfono",
-        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro.</p>"
+        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides.</p>"
       },
       {
-        "tytul": "5. Compras en la app",
-        "tresc": "<p>La compra de la versión Pro la gestiona Google Play Store conforme a la <a href=\"https://policies.google.com/privacy?hl=es\" rel=\"noopener\">Política de Privacidad de Google</a>. La app no transmite ningún dato del presupuesto y el autor no recibe datos de pago.</p>"
+        "tytul": "5. Google Play Store: compras y valoración",
+        "tresc": "<p>La compra de la versión Pro la gestiona Google Play Store conforme a la <a href=\"https://policies.google.com/privacy?hl=es\" rel=\"noopener\">Política de Privacidad de Google</a>. La app no transmite ningún dato del presupuesto y el autor no recibe datos de pago.</p><p>Tras un tiempo de uso, la app puede pedirte que la valores en Google Play Store. La ventana de valoración la muestra y la gestiona Google Play; la app no le transmite ningún dato de tu presupuesto.</p>"
       },
       {
         "tytul": "6. Permisos",
-        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p>"
+        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p>"
       },
       {
         "tytul": "7. Eliminación de datos",

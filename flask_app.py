@@ -35,7 +35,7 @@ AUTOR = {
 # Pełny adres strony (do sitemap.xml, hreflang i podglądu linków). Przy publikacji ustawia go zmienna środowiskowa.
 ADRES_STRONY = os.environ.get("ADRES_STRONY", "https://safebudget.eu").rstrip("/")
 DNI_PROBY = 7
-DATA_POLITYKI = date(2026, 11, 19)
+DATA_POLITYKI = date(2026, 11, 23)
 DATA_WARUNKOW = date(2026, 11, 21)
 JEZYKI_WARUNKOW = ["pl", "en"]               # warunki korzystania są tylko po polsku i angielsku
 
@@ -94,9 +94,11 @@ T = wczytaj_tlumaczenia()
 # ------------------------------------------------------------------ TREŚĆ NIEZALEŻNA OD JĘZYKA
 # (identyfikator tekstu w tlumaczenia/*.json, ikona)
 FUNKCJE = [("plan", "💰"), ("import", "⬇️"), ("kategorie", "🏷️"), ("statystyki", "📊"),
-           ("oplaty", "🔁"), ("firma", "🏢"), ("okresy", "📅"), ("jezyki", "🌍")]
+           ("oplaty", "🔁"), ("cele", "🎯"), ("etykiety", "🔖"), ("paragony", "📷"),
+           ("raport", "📄"), ("firma", "🏢"), ("okresy", "📅"), ("jezyki", "🌍")]
 # zrzuty ekranu: static/img/zrzuty/<język>/<nazwa>.webp
-ZRZUTY = ["budzet", "transakcje", "statystyki", "trend", "podglad", "oplaty", "plan", "kopia", "blokada"]
+ZRZUTY = ["budzet", "transakcje", "statystyki", "miejsca", "trend", "cele", "podglad", "oplaty", "etykiety",
+          "plan", "kopia", "blokada"]
 # punkty „Bezpieczeństwo i prywatność” — teksty takie same jak w aplikacji (Więcej → O aplikacji)
 IKONY_BEZPIECZENSTWA = {"offline": "📴", "szyfrowanie": "🔐", "pamiec": "🧠", "pin": "🔢", "odcisk": "👆",
                         "zapis": "💾", "kopie": "☁️", "uprawnienia": "📱", "odzyskanie": "🗝️"}

@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Import z banku",
-        "opis": "Wczytaj wyciąg CSV, Excel lub PDF — transakcje same trafią do właściwych kategorii, bez duplikatów."
+        "opis": "Wczytaj wyciąg CSV, Excel lub PDF albo udostępnij go do Safe Budget prosto z banku — transakcje same trafią do właściwych kategorii, bez duplikatów."
       },
       "kategorie": {
         "tytul": "Automatyczne kategorie",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Statystyki i trend",
-        "opis": "Wykresy wydatków według kategorii oraz porównanie okresów pokazują, dokąd naprawdę idą pieniądze."
+        "opis": "Wykresy wydatków według kategorii, porównanie okresów i lista miejsc, w których wydajesz najwięcej."
       },
       "oplaty": {
         "tytul": "Stałe opłaty",
-        "opis": "Czynsz, raty, abonamenty — od razu widzisz, co już zapłacone, a co jest po terminie."
+        "opis": "Czynsz, raty, abonamenty — co miesiąc, co kwartał albo raz w roku. Widzisz, co już zapłacone, a przypomnienie nie pozwoli przegapić terminu."
+      },
+      "cele": {
+        "tytul": "Cele oszczędnościowe",
+        "opis": "Odkładaj na wakacje albo nowy samochód — aplikacja pokaże postęp i policzy, ile odłożyć w każdym okresie."
+      },
+      "etykiety": {
+        "tytul": "Etykiety",
+        "opis": "Połącz wydatki z różnych kategorii — np. z jednego wyjazdu — i zobacz, ile kosztowało wszystko razem."
+      },
+      "paragony": {
+        "tytul": "Zdjęcia paragonów",
+        "opis": "Dołącz do transakcji zdjęcie paragonu lub faktury. Zdjęcia są przechowywane zaszyfrowane, razem z budżetem."
+      },
+      "raport": {
+        "tytul": "Raport PDF",
+        "opis": "Podsumowanie okresu w formacie A4 — tworzone w telefonie, bez internetu, gotowe do wydruku lub wysłania."
       },
       "firma": {
         "tytul": "Budżet domowy i firmowy",
@@ -114,9 +130,17 @@
         "tytul": "Statystyki",
         "podpis": "Wydatki według kategorii i okresów"
       },
+      "miejsca": {
+        "tytul": "Gdzie wydajesz najwięcej",
+        "podpis": "Wydatki według sklepów i firm"
+      },
       "trend": {
         "tytul": "Trend okresów",
         "podpis": "Jak zmieniają się wydatki z miesiąca na miesiąc"
+      },
+      "cele": {
+        "tytul": "Cele oszczędnościowe",
+        "podpis": "Postęp celu i kwota do odłożenia w okresie"
       },
       "podglad": {
         "tytul": "Import z banku",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Stałe opłaty",
         "podpis": "Co zapłacone, a co jeszcze czeka"
+      },
+      "etykiety": {
+        "tytul": "Etykiety",
+        "podpis": "Ile kosztował cały wyjazd — z wielu kategorii naraz"
       },
       "plan": {
         "tytul": "Plan",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Odcisk palca lub twarz.",
-        "opis": "Gdy włączysz to odblokowanie, klucz do danych jest przechowywany w bezpiecznym magazynie kluczy telefonu (Android Keystore) i wydawany dopiero po rozpoznaniu odcisku palca albo twarzy — przy twarzy bez dodatkowego przycisku „Potwierdź”. Twarz działa na telefonach, na których Android uznaje jej rozpoznawanie za bezpieczne (jak przy płatnościach); na pozostałych aplikację uruchomisz odciskiem palca albo PIN-em. PIN zawsze pozostaje zapasowym sposobem odblokowania."
+        "opis": "Gdy włączysz to odblokowanie, klucz do danych jest zaszyfrowany kluczem z bezpiecznego magazynu kluczy telefonu (Android Keystore), którego nie da się z telefonu skopiować, a aplikacja odczytuje go dopiero po rozpoznaniu odcisku palca albo twarzy — przy twarzy bez dodatkowego przycisku „Potwierdź”. Twarz działa, jeśli telefon pozwala aplikacjom korzystać z rozpoznawania twarzy; jeśli nie, użyj odcisku palca albo PIN-u. PIN zawsze pozostaje zapasowym sposobem odblokowania."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Budżet i plan",
       "Transakcje",
       "Kategorie i reguły",
+      "Etykiety",
+      "Cele oszczędnościowe",
       "Okresy rozliczeniowe",
       "Kopia w pliku bazy danych"
     ],
@@ -215,6 +245,10 @@
       "Statystyki",
       "Trend okresów",
       "Stałe opłaty",
+      "Przypomnienia o stałych opłatach",
+      "Przypomnienie o imporcie wyciągu",
+      "Zdjęcia paragonów",
+      "Raport okresu w PDF",
       "Kopia automatyczna szyfrowana",
       "Eksport do Excela"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "Nie. Safe Budget działa w pełni offline i nie ma żadnych kont. Twoje dane nigdy nie trafiają na serwer autora."
       },
       {
+        "pytanie": "Czy mogę najpierw zobaczyć, jak działa aplikacja?",
+        "odpowiedz": "Tak. Na końcu pierwszej konfiguracji wybierz „Najpierw obejrzyj przykład” albo w dowolnej chwili otwórz Więcej → Przykładowy budżet. Przykładowe dane nie mieszają się z Twoimi, a „Usuń przykładowe dane” kończy podgląd jednym dotknięciem."
+      },
+      {
         "pytanie": "Z jakich banków mogę importować wyciągi?",
-        "odpowiedz": "Aplikacja czyta pliki CSV, Excel (XLSX) i PDF z wyciągami. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane."
+        "odpowiedz": "Aplikacja czyta pliki CSV, Excel (XLSX) i PDF z wyciągami. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików."
       },
       {
         "pytanie": "Co się stanie, gdy zmienię telefon?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "Ile kosztuje aplikacja?",
-        "odpowiedz": "Przez pierwsze {n} dni wszystkie funkcje są dostępne za darmo. Potem podstawowe funkcje pozostają darmowe, a wersja Pro to jednorazowy zakup — bez subskrypcji i bez reklam."
+        "odpowiedz": "Przez pierwsze {n} dni wszystkie funkcje są dostępne za darmo. Potem podstawowe funkcje pozostają darmowe, a wersja Pro to jednorazowy zakup — bez subskrypcji i bez reklam. Aktualną cenę wersji Pro zobaczysz w Sklepie Google Play i w aplikacji (Więcej → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Jakie dane zbieramy",
-        "tresc": "<p><b>Żadnych.</b> Safe Budget nie ma kont użytkowników, serwera ani modułów analitycznych i reklamowych. Wszystko, co wpiszesz lub zaimportujesz (transakcje, plan, kategorie, reguły, ustawienia), jest zapisywane wyłącznie w pamięci Twojego telefonu. Autor aplikacji nie ma do tych danych dostępu.</p>"
+        "tresc": "<p><b>Żadnych.</b> Safe Budget nie ma kont użytkowników, serwera ani modułów analitycznych i reklamowych. Wszystko, co wpiszesz lub zaimportujesz (transakcje, plan, kategorie, reguły, ustawienia), jest zapisywane wyłącznie w pamięci Twojego telefonu. Autor aplikacji nie ma do tych danych dostępu.</p><p>Dotyczy to także zdjęć paragonów dołączonych do transakcji — są przechowywane zaszyfrowane, razem z budżetem.</p>"
       },
       {
         "tytul": "3. Jak chronione są dane w telefonie",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Kiedy dane opuszczają telefon",
-        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu.</p>"
+        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie.</p>"
       },
       {
-        "tytul": "5. Zakupy w aplikacji",
-        "tresc": "<p>Zakup wersji Pro obsługuje Sklep Google Play zgodnie z <a href=\"https://policies.google.com/privacy?hl=pl\" rel=\"noopener\">Polityką prywatności Google</a>. Aplikacja nie przekazuje przy tym żadnych danych z budżetu, a autor nie otrzymuje danych płatniczych.</p>"
+        "tytul": "5. Sklep Google Play: zakupy i ocena",
+        "tresc": "<p>Zakup wersji Pro obsługuje Sklep Google Play zgodnie z <a href=\"https://policies.google.com/privacy?hl=pl\" rel=\"noopener\">Polityką prywatności Google</a>. Aplikacja nie przekazuje przy tym żadnych danych z budżetu, a autor nie otrzymuje danych płatniczych.</p><p>Po pewnym czasie korzystania aplikacja może poprosić o ocenę w Sklepie Google Play. Okno oceny wyświetla i obsługuje Google Play — aplikacja nie przekazuje mu żadnych danych z budżetu.</p>"
       },
       {
         "tytul": "6. Uprawnienia",
-        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p>"
+        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p>"
       },
       {
         "tytul": "7. Usunięcie danych",

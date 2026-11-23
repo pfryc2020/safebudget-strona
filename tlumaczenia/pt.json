@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Importar do banco",
-        "opis": "Carregue um extrato em CSV, Excel ou PDF — as transações vão sozinhas para as categorias certas, sem duplicatas."
+        "opis": "Carregue um extrato em CSV, Excel ou PDF, ou compartilhe-o com o Safe Budget direto do app do banco — as transações vão sozinhas para as categorias certas, sem duplicatas."
       },
       "kategorie": {
         "tytul": "Categorias automáticas",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Estatísticas e tendência",
-        "opis": "Gráficos de gastos por categoria e a comparação entre períodos mostram para onde o seu dinheiro realmente vai."
+        "opis": "Gráficos de gastos por categoria, comparação entre períodos e a lista dos lugares onde você mais gasta."
       },
       "oplaty": {
         "tytul": "Contas fixas",
-        "opis": "Aluguel, parcelas, assinaturas — veja na hora o que está pago e o que está atrasado."
+        "opis": "Aluguel, parcelas, assinaturas — todo mês, a cada trimestre ou uma vez por ano. Veja o que está pago, e um lembrete garante que você não perca nenhum vencimento."
+      },
+      "cele": {
+        "tytul": "Metas de poupança",
+        "opis": "Junte dinheiro para as férias ou um carro novo — o app mostra seu progresso e calcula quanto guardar em cada período."
+      },
+      "etykiety": {
+        "tytul": "Etiquetas",
+        "opis": "Agrupe gastos de categorias diferentes — por exemplo, de uma viagem — e veja quanto custou tudo junto."
+      },
+      "paragony": {
+        "tytul": "Fotos de cupons",
+        "opis": "Anexe a uma transação a foto de um cupom fiscal ou de uma nota. As fotos ficam guardadas criptografadas, junto com o seu orçamento."
+      },
+      "raport": {
+        "tytul": "Relatório PDF",
+        "opis": "Um resumo do período em formato A4 — criado no celular, sem internet, pronto para imprimir ou enviar."
       },
       "firma": {
         "tytul": "Orçamento doméstico e empresarial",
@@ -114,9 +130,17 @@
         "tytul": "Estatísticas",
         "podpis": "Gastos por categoria e por período"
       },
+      "miejsca": {
+        "tytul": "Onde você mais gasta",
+        "podpis": "Gastos por loja e empresa"
+      },
       "trend": {
         "tytul": "Tendência dos períodos",
         "podpis": "Como seus gastos mudam mês a mês"
+      },
+      "cele": {
+        "tytul": "Metas de poupança",
+        "podpis": "Progresso da meta e quanto guardar no período"
       },
       "podglad": {
         "tytul": "Importar do banco",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Contas fixas",
         "podpis": "O que está pago e o que ainda falta pagar"
+      },
+      "etykiety": {
+        "tytul": "Etiquetas",
+        "podpis": "Quanto custou a viagem inteira — de várias categorias ao mesmo tempo"
       },
       "plan": {
         "tytul": "Previsto",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Impressão digital ou rosto.",
-        "opis": "Ao ativar esse desbloqueio, a chave dos dados é guardada no armazenamento seguro de chaves do celular (Android Keystore) e liberada só depois que a sua digital ou o seu rosto são reconhecidos — com o rosto, sem botão “Confirmar” adicional. O rosto funciona nos celulares em que o Android considera seguro o reconhecimento facial (como nos pagamentos); nos demais, você abre o app com a digital ou o PIN. O PIN continua sempre como forma alternativa de desbloqueio."
+        "opis": "Ao ativar esse desbloqueio, a chave dos dados é criptografada com uma chave do armazenamento seguro de chaves do celular (Android Keystore), que não pode ser copiada para fora do celular, e o app só a lê depois que a sua digital ou o seu rosto são reconhecidos — com o rosto, sem botão “Confirmar” adicional. O rosto funciona se o celular permitir que os apps usem o reconhecimento facial; caso contrário, use a digital ou o PIN. O PIN continua sempre como forma alternativa de desbloqueio."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Orçamento e previsto",
       "Transações",
       "Categorias e regras",
+      "Etiquetas",
+      "Metas de poupança",
       "Períodos de apuração",
       "Backup em arquivo de banco de dados"
     ],
@@ -215,6 +245,10 @@
       "Estatísticas",
       "Tendência dos períodos",
       "Contas fixas",
+      "Lembretes das contas fixas",
+      "Lembrete de importação do extrato",
+      "Fotos de cupons",
+      "Relatório do período em PDF",
       "Backup automático criptografado",
       "Exportar para Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "Não. O Safe Budget funciona totalmente offline e não tem contas. Seus dados nunca chegam a um servidor do autor."
       },
       {
+        "pytanie": "Posso ver primeiro como o app funciona?",
+        "odpowiedz": "Sim. No fim da configuração inicial, escolha “Ver o exemplo primeiro” ou abra a qualquer momento Mais → Orçamento de exemplo. Os dados de exemplo nunca se misturam com os seus, e “Remover dados de exemplo” encerra a prévia com um toque."
+      },
+      {
         "pytanie": "De quais bancos posso importar extratos?",
-        "odpowiedz": "O app lê extratos em arquivos CSV, Excel (XLSX) e PDF. A prévia da importação mostra tudo antes de salvar, e as transações já importadas são ignoradas."
+        "odpowiedz": "O app lê extratos em arquivos CSV, Excel (XLSX) e PDF. A prévia da importação mostra tudo antes de salvar, e as transações já importadas são ignoradas. Você também pode compartilhar o arquivo com o Safe Budget direto do app do banco ou do gerenciador de arquivos."
       },
       {
         "pytanie": "O que acontece se eu trocar de celular?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "Quanto custa o app?",
-        "odpowiedz": "Nos primeiros {n} dias todos os recursos são gratuitos. Depois, os recursos básicos continuam grátis, e a versão Pro é uma compra única — sem assinatura e sem anúncios."
+        "odpowiedz": "Nos primeiros {n} dias todos os recursos são gratuitos. Depois, os recursos básicos continuam grátis, e a versão Pro é uma compra única — sem assinatura e sem anúncios. O preço atual da versão Pro aparece na Google Play Store e no app (Mais → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Quais dados coletamos",
-        "tresc": "<p><b>Nenhum.</b> O Safe Budget não tem contas de usuário, servidor nem módulos de análise ou publicidade. Tudo o que você digita ou importa (transações, previsto, categorias, regras, configurações) fica salvo apenas na memória do seu celular. O autor do app não tem acesso a esses dados.</p>"
+        "tresc": "<p><b>Nenhum.</b> O Safe Budget não tem contas de usuário, servidor nem módulos de análise ou publicidade. Tudo o que você digita ou importa (transações, previsto, categorias, regras, configurações) fica salvo apenas na memória do seu celular. O autor do app não tem acesso a esses dados.</p><p>O mesmo vale para as fotos de cupons anexadas às transações — elas ficam guardadas criptografadas, junto com o seu orçamento.</p>"
       },
       {
         "tytul": "3. Como os dados são protegidos no celular",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Quando os dados saem do celular",
-        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro.</p>"
+        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser.</p>"
       },
       {
-        "tytul": "5. Compras no app",
-        "tresc": "<p>A compra da versão Pro é processada pela Google Play Store de acordo com a <a href=\"https://policies.google.com/privacy?hl=pt-BR\" rel=\"noopener\">Política de Privacidade do Google</a>. O app não envia nenhum dado do orçamento nesse processo, e o autor não recebe dados de pagamento.</p>"
+        "tytul": "5. Google Play Store: compras e avaliação",
+        "tresc": "<p>A compra da versão Pro é processada pela Google Play Store de acordo com a <a href=\"https://policies.google.com/privacy?hl=pt-BR\" rel=\"noopener\">Política de Privacidade do Google</a>. O app não envia nenhum dado do orçamento nesse processo, e o autor não recebe dados de pagamento.</p><p>Depois de algum tempo de uso, o app pode pedir que você o avalie na Google Play Store. A janela de avaliação é exibida e gerenciada pelo Google Play — o app não repassa a ela nenhum dado do seu orçamento.</p>"
       },
       {
         "tytul": "6. Permissões",
-        "tresc": "<p>O app não usa seus contatos, localização, câmera nem microfone. A impressão digital e o rosto são reconhecidos pelo sistema Android — e só se você ativar o desbloqueio por impressão digital ou rosto. O app recebe apenas a informação de que o reconhecimento deu certo ou não; a digital ou a imagem do seu rosto nunca chegam a ele.</p>"
+        "tresc": "<p>O app não usa seus contatos, localização, câmera nem microfone. A impressão digital e o rosto são reconhecidos pelo sistema Android — e só se você ativar o desbloqueio por impressão digital ou rosto. O app recebe apenas a informação de que o reconhecimento deu certo ou não; a digital ou a imagem do seu rosto nunca chegam a ele.</p><p>A foto de um cupom é tirada pelo app de câmera do celular ou escolhida na galeria — sempre a seu pedido. Os lembretes (versão Pro) são notificações criadas pelo próprio celular, sem internet. Eles precisam de permissão para mostrar notificações, que você pode retirar a qualquer momento nas configurações do celular, e o conteúdo deles fica oculto na tela de bloqueio.</p>"
       },
       {
         "tytul": "7. Exclusão dos dados",

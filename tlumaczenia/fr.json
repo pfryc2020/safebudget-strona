@@ -54,7 +54,7 @@
       },
       "import": {
         "tytul": "Import bancaire",
-        "opis": "Chargez un relevé CSV, Excel ou PDF : les transactions sont classées automatiquement dans les bonnes catégories, sans doublons."
+        "opis": "Chargez un relevé CSV, Excel ou PDF, ou partagez-le avec Safe Budget directement depuis votre banque : les transactions se rangent d’elles-mêmes dans les bonnes catégories, sans doublons."
       },
       "kategorie": {
         "tytul": "Catégories automatiques",
@@ -62,11 +62,27 @@
       },
       "statystyki": {
         "tytul": "Statistiques et tendance",
-        "opis": "Les graphiques des dépenses par catégorie et la comparaison des périodes montrent où va réellement votre argent."
+        "opis": "Graphiques des dépenses par catégorie, comparaison des périodes et liste des endroits où vous dépensez le plus."
       },
       "oplaty": {
         "tytul": "Dépenses fixes",
-        "opis": "Loyer, mensualités, abonnements : vous voyez tout de suite ce qui est payé et ce qui est en retard."
+        "opis": "Loyer, mensualités, abonnements : chaque mois, chaque trimestre ou une fois par an. Vous voyez ce qui est payé, et un rappel vous évite de manquer une échéance."
+      },
+      "cele": {
+        "tytul": "Objectifs d’épargne",
+        "opis": "Épargnez pour des vacances ou une nouvelle voiture : l’application montre votre progression et calcule combien mettre de côté à chaque période."
+      },
+      "etykiety": {
+        "tytul": "Étiquettes",
+        "opis": "Regroupez des dépenses de différentes catégories — par exemple celles d’un voyage — et voyez combien le tout a coûté."
+      },
+      "paragony": {
+        "tytul": "Photos de tickets",
+        "opis": "Joignez à une transaction la photo d’un ticket ou d’une facture. Les photos sont stockées chiffrées, avec votre budget."
+      },
+      "raport": {
+        "tytul": "Rapport PDF",
+        "opis": "Un résumé de la période au format A4, créé sur le téléphone hors ligne, prêt à imprimer ou à envoyer."
       },
       "firma": {
         "tytul": "Budget familial et professionnel",
@@ -114,9 +130,17 @@
         "tytul": "Statistiques",
         "podpis": "Dépenses par catégorie et par période"
       },
+      "miejsca": {
+        "tytul": "Où vous dépensez le plus",
+        "podpis": "Dépenses par magasin et par entreprise"
+      },
       "trend": {
         "tytul": "Tendance des périodes",
         "podpis": "L’évolution de vos dépenses de mois en mois"
+      },
+      "cele": {
+        "tytul": "Objectifs d’épargne",
+        "podpis": "Progression de l’objectif et montant à mettre de côté sur la période"
       },
       "podglad": {
         "tytul": "Import bancaire",
@@ -125,6 +149,10 @@
       "oplaty": {
         "tytul": "Dépenses fixes",
         "podpis": "Ce qui est payé et ce qui reste à payer"
+      },
+      "etykiety": {
+        "tytul": "Étiquettes",
+        "podpis": "Ce qu’a coûté tout le voyage, sur plusieurs catégories à la fois"
       },
       "plan": {
         "tytul": "Prévu",
@@ -169,7 +197,7 @@
       {
         "id": "odcisk",
         "tytul": "Empreinte digitale ou visage.",
-        "opis": "Une fois ce déverrouillage activé, la clé des données est conservée dans le magasin de clés sécurisé du téléphone (Android Keystore) et n’est libérée qu’après la reconnaissance de votre empreinte ou de votre visage — pour le visage, sans bouton « Confirmer » supplémentaire. Le visage fonctionne sur les téléphones où Android considère la reconnaissance faciale comme sûre (comme pour les paiements) ; sur les autres, vous ouvrez l’application avec l’empreinte ou le code PIN. Le code PIN reste toujours disponible comme solution de secours."
+        "opis": "Une fois ce déverrouillage activé, la clé des données est chiffrée avec une clé du magasin de clés sécurisé du téléphone (Android Keystore), impossible à copier hors du téléphone, et l’application ne la lit qu’après la reconnaissance de votre empreinte ou de votre visage — pour le visage, sans bouton « Confirmer » supplémentaire. Le visage fonctionne si le téléphone permet aux applications d’utiliser la reconnaissance faciale ; sinon, utilisez l’empreinte ou le code PIN. Le code PIN reste toujours disponible comme solution de secours."
       },
       {
         "id": "zapis",
@@ -206,6 +234,8 @@
       "Budget et prévisions",
       "Transactions",
       "Catégories et règles",
+      "Étiquettes",
+      "Objectifs d’épargne",
       "Périodes budgétaires",
       "Sauvegarde en fichier de base de données"
     ],
@@ -215,6 +245,10 @@
       "Statistiques",
       "Tendance des périodes",
       "Dépenses fixes",
+      "Rappels des dépenses fixes",
+      "Rappel d’import du relevé bancaire",
+      "Photos de tickets",
+      "Rapport de période en PDF",
       "Sauvegarde automatique chiffrée",
       "Export vers Excel"
     ],
@@ -229,8 +263,12 @@
         "odpowiedz": "Non. Safe Budget fonctionne entièrement hors ligne et n’a aucun compte. Vos données n’arrivent jamais sur un serveur de l’auteur."
       },
       {
+        "pytanie": "Puis-je d’abord voir comment fonctionne l’application ?",
+        "odpowiedz": "Oui. À la fin de la première configuration, choisissez « Voir d’abord l’exemple », ou ouvrez à tout moment Plus → Budget d’exemple. Les données d’exemple ne se mélangent jamais aux vôtres, et « Supprimer les données d’exemple » termine l’aperçu d’un seul geste."
+      },
+      {
         "pytanie": "De quelles banques puis-je importer des relevés ?",
-        "odpowiedz": "L’application lit les relevés aux formats CSV, Excel (XLSX) et PDF. L’aperçu de l’import vous montre tout avant l’enregistrement, et les transactions déjà importées sont ignorées."
+        "odpowiedz": "L’application lit les relevés aux formats CSV, Excel (XLSX) et PDF. L’aperçu de l’import vous montre tout avant l’enregistrement, et les transactions déjà importées sont ignorées. Vous pouvez aussi partager le fichier avec Safe Budget directement depuis l’application de votre banque ou le gestionnaire de fichiers."
       },
       {
         "pytanie": "Que se passe-t-il si je change de téléphone ?",
@@ -242,7 +280,7 @@
       },
       {
         "pytanie": "Combien coûte l’application ?",
-        "odpowiedz": "Pendant les {n} premiers jours, toutes les fonctions sont gratuites. Ensuite, les fonctions de base restent gratuites, et la version Pro est un achat unique — sans abonnement et sans publicité."
+        "odpowiedz": "Pendant les {n} premiers jours, toutes les fonctions sont gratuites. Ensuite, les fonctions de base restent gratuites, et la version Pro est un achat unique — sans abonnement et sans publicité. Le prix actuel de la version Pro est indiqué sur le Google Play Store et dans l’application (Plus → Safe Budget Pro)."
       }
     ]
   },
@@ -269,7 +307,7 @@
       },
       {
         "tytul": "2. Données collectées",
-        "tresc": "<p><b>Aucune.</b> Safe Budget n’a ni comptes utilisateur, ni serveur, ni modules d’analyse ou de publicité. Tout ce que vous saisissez ou importez (transactions, prévisions, catégories, règles, paramètres) est enregistré uniquement dans la mémoire de votre téléphone. L’auteur de l’application n’a pas accès à ces données.</p>"
+        "tresc": "<p><b>Aucune.</b> Safe Budget n’a ni comptes utilisateur, ni serveur, ni modules d’analyse ou de publicité. Tout ce que vous saisissez ou importez (transactions, prévisions, catégories, règles, paramètres) est enregistré uniquement dans la mémoire de votre téléphone. L’auteur de l’application n’a pas accès à ces données.</p><p>Cela vaut aussi pour les photos de tickets jointes aux transactions : elles sont stockées chiffrées, avec votre budget.</p>"
       },
       {
         "tytul": "3. Protection des données sur le téléphone",
@@ -277,15 +315,15 @@
       },
       {
         "tytul": "4. Quand les données quittent le téléphone",
-        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr.</p>"
+        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez.</p>"
       },
       {
-        "tytul": "5. Achats intégrés",
-        "tresc": "<p>L’achat de la version Pro est géré par le Google Play Store conformément aux <a href=\"https://policies.google.com/privacy?hl=fr\" rel=\"noopener\">Règles de confidentialité de Google</a>. L’application ne transmet à cette occasion aucune donnée de budget, et l’auteur ne reçoit aucune donnée de paiement.</p>"
+        "tytul": "5. Google Play Store : achats et évaluation",
+        "tresc": "<p>L’achat de la version Pro est géré par le Google Play Store conformément aux <a href=\"https://policies.google.com/privacy?hl=fr\" rel=\"noopener\">Règles de confidentialité de Google</a>. L’application ne transmet à cette occasion aucune donnée de budget, et l’auteur ne reçoit aucune donnée de paiement.</p><p>Après un certain temps d’utilisation, l’application peut vous proposer de la noter sur le Google Play Store. La fenêtre d’évaluation est affichée et gérée par Google Play ; l’application ne lui transmet aucune donnée de votre budget.</p>"
       },
       {
         "tytul": "6. Autorisations",
-        "tresc": "<p>L’application n’utilise ni vos contacts, ni votre position, ni l’appareil photo, ni le micro. Votre empreinte digitale et votre visage sont reconnus par le système Android — et uniquement si vous activez le déverrouillage par empreinte digitale ou visage. L’application sait seulement si la reconnaissance a réussi ; l’empreinte ou l’image de votre visage ne lui parvient jamais.</p>"
+        "tresc": "<p>L’application n’utilise ni vos contacts, ni votre position, ni l’appareil photo, ni le micro. Votre empreinte digitale et votre visage sont reconnus par le système Android — et uniquement si vous activez le déverrouillage par empreinte digitale ou visage. L’application sait seulement si la reconnaissance a réussi ; l’empreinte ou l’image de votre visage ne lui parvient jamais.</p><p>La photo d’un ticket est prise par l’application appareil photo du téléphone ou choisie dans votre galerie, toujours à votre demande. Les rappels (version Pro) sont des notifications créées par le téléphone lui-même, sans Internet. Ils nécessitent l’autorisation d’afficher des notifications, que vous pouvez retirer à tout moment dans les réglages du téléphone, et leur contenu est masqué sur l’écran de verrouillage.</p>"
       },
       {
         "tytul": "7. Suppression des données",
