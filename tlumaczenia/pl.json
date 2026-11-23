@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "Z jakich banków mogę importować wyciągi?",
-        "odpowiedz": "Aplikacja czyta pliki CSV, Excel (XLSX) i PDF z wyciągami. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików."
+        "odpowiedz": "Aplikacja czyta pliki CSV, Excel (XLSX) i PDF z wyciągami. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików. Każdy import trafia na listę „Ostatnie importy” — jego transakcje możesz pokazać albo usunąć (np. gdy plik trafił do niewłaściwego budżetu), a usunięcie da się cofnąć."
       },
       {
         "pytanie": "Co się stanie, gdy zmienię telefon?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Kiedy dane opuszczają telefon",
-        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu. Kopia pliku bazy zawiera także zdjęcia paragonów.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie.</p>"
+        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu. Kopia pliku bazy zawiera także zdjęcia paragonów.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie. Zdjęcie paragonu zapisane przyciskiem „Zapisz w telefonie” trafia do galerii telefonu, do albumu Safe Budget, jako zwykły, niezaszyfrowany plik.</p>"
       },
       {
         "tytul": "5. Sklep Google Play: zakupy i ocena",

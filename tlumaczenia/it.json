@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "Da quali banche posso importare gli estratti conto?",
-        "odpowiedz": "L’app legge gli estratti conto in formato CSV, Excel (XLSX) e PDF. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file."
+        "odpowiedz": "L’app legge gli estratti conto in formato CSV, Excel (XLSX) e PDF. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file. Ogni importazione compare nell’elenco «Ultime importazioni»: puoi mostrarne o eliminarne le transazioni (ad esempio se il file è finito nel budget sbagliato) e l’eliminazione si può annullare."
       },
       {
         "pytanie": "Cosa succede se cambio telefono?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Quando i dati lasciano il telefono",
-        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu.</p>"
+        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu. La foto di uno scontrino salvata con il pulsante «Salva sul telefono» finisce nella galleria del telefono, nell’album Safe Budget, come normale file non cifrato.</p>"
       },
       {
         "tytul": "5. Google Play Store: acquisti e valutazione",

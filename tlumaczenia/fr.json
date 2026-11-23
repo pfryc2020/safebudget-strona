@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "De quelles banques puis-je importer des relevés ?",
-        "odpowiedz": "L’application lit les relevés aux formats CSV, Excel (XLSX) et PDF. L’aperçu de l’import vous montre tout avant l’enregistrement, et les transactions déjà importées sont ignorées. Vous pouvez aussi partager le fichier avec Safe Budget directement depuis l’application de votre banque ou le gestionnaire de fichiers."
+        "odpowiedz": "L’application lit les relevés aux formats CSV, Excel (XLSX) et PDF. L’aperçu de l’import vous montre tout avant l’enregistrement, et les transactions déjà importées sont ignorées. Vous pouvez aussi partager le fichier avec Safe Budget directement depuis l’application de votre banque ou le gestionnaire de fichiers. Chaque import apparaît dans la liste « Derniers imports » : vous pouvez afficher ou supprimer ses transactions (par exemple si le fichier est allé dans le mauvais budget), et la suppression peut être annulée."
       },
       {
         "pytanie": "Que se passe-t-il si je change de téléphone ?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Quand les données quittent le téléphone",
-        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr. La sauvegarde de la base de données contient aussi les photos de tickets.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez.</p>"
+        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr. La sauvegarde de la base de données contient aussi les photos de tickets.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez. Une photo de ticket enregistrée avec le bouton « Enregistrer sur le téléphone » va dans la galerie du téléphone, dans l’album Safe Budget, sous forme de fichier ordinaire non chiffré.</p>"
       },
       {
         "tytul": "5. Google Play Store : achats et évaluation",

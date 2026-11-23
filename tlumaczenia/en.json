@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "Which banks can I import statements from?",
-        "odpowiedz": "The app reads statements as CSV, Excel (XLSX) and PDF files. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager."
+        "odpowiedz": "The app reads statements as CSV, Excel (XLSX) and PDF files. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager. Every import appears in the “Recent imports” list — you can show or delete its transactions (e.g. if the file went into the wrong budget), and the deletion can be undone."
       },
       {
         "pytanie": "What happens when I change phones?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. When data leaves the phone",
-        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to.</p>"
+        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to. A receipt photo saved with the “Save to phone” button goes to your phone’s gallery, in the Safe Budget album, as a regular unencrypted file.</p>"
       },
       {
         "tytul": "5. Google Play Store: purchases and ratings",

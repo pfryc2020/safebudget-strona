@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "¿De qué bancos puedo importar extractos?",
-        "odpowiedz": "La app lee extractos en archivos CSV, Excel (XLSX) y PDF. La vista previa de la importación te muestra todo antes de guardar, y los movimientos ya importados se omiten. También puedes compartir el archivo con Safe Budget directamente desde la app de tu banco o el gestor de archivos."
+        "odpowiedz": "La app lee extractos en archivos CSV, Excel (XLSX) y PDF. La vista previa de la importación te muestra todo antes de guardar, y los movimientos ya importados se omiten. También puedes compartir el archivo con Safe Budget directamente desde la app de tu banco o el gestor de archivos. Cada importación aparece en la lista «Últimas importaciones»: puedes ver o eliminar sus transacciones (por ejemplo, si el archivo fue al presupuesto equivocado), y la eliminación se puede deshacer."
       },
       {
         "pytanie": "¿Qué pasa si cambio de teléfono?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Cuándo salen los datos del teléfono",
-        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides.</p>"
+        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides. La foto de un tique guardada con el botón «Guardar en el teléfono» va a la galería del teléfono, al álbum Safe Budget, como un archivo normal sin cifrar.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras y valoración",

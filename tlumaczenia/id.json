@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "Dari bank mana saja saya bisa mengimpor mutasi rekening?",
-        "odpowiedz": "Aplikasi membaca mutasi rekening dalam berkas CSV, Excel (XLSX), dan PDF. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas."
+        "odpowiedz": "Aplikasi membaca mutasi rekening dalam berkas CSV, Excel (XLSX), dan PDF. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas. Setiap impor muncul di daftar “Impor terakhir” — Anda dapat menampilkan atau menghapus transaksinya (misalnya jika berkas masuk ke anggaran yang salah), dan penghapusan bisa dibatalkan."
       },
       {
         "pytanie": "Bagaimana jika saya ganti ponsel?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Kapan data meninggalkan ponsel",
-        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman. Cadangan berkas basis data juga berisi foto struk.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan.</p>"
+        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman. Cadangan berkas basis data juga berisi foto struk.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan. Foto struk yang disimpan dengan tombol “Simpan di ponsel” masuk ke galeri ponsel, di album Safe Budget, sebagai berkas biasa yang tidak terenkripsi.</p>"
       },
       {
         "tytul": "5. Google Play Store: pembelian dan penilaian",

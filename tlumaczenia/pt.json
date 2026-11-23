@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "De quais bancos posso importar extratos?",
-        "odpowiedz": "O app lê extratos em arquivos CSV, Excel (XLSX) e PDF. A prévia da importação mostra tudo antes de salvar, e as transações já importadas são ignoradas. Você também pode compartilhar o arquivo com o Safe Budget direto do app do banco ou do gerenciador de arquivos."
+        "odpowiedz": "O app lê extratos em arquivos CSV, Excel (XLSX) e PDF. A prévia da importação mostra tudo antes de salvar, e as transações já importadas são ignoradas. Você também pode compartilhar o arquivo com o Safe Budget direto do app do banco ou do gerenciador de arquivos. Cada importação aparece na lista “Últimas importações” — você pode ver ou excluir as transações dela (por exemplo, se o arquivo foi para o orçamento errado), e a exclusão pode ser desfeita."
       },
       {
         "pytanie": "O que acontece se eu trocar de celular?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Quando os dados saem do celular",
-        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser.</p>"
+        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser. A foto de um cupom salva com o botão “Salvar no celular” vai para a galeria do celular, no álbum Safe Budget, como um arquivo comum, sem criptografia.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras e avaliação",

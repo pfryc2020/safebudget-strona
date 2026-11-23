@@ -268,7 +268,7 @@
       },
       {
         "pytanie": "Von welchen Banken kann ich Auszüge importieren?",
-        "odpowiedz": "Die App liest Kontoauszüge als CSV-, Excel- (XLSX) und PDF-Dateien. In der Importvorschau siehst du alles vor dem Speichern, und bereits importierte Buchungen werden übersprungen. Du kannst die Datei auch direkt aus deiner Banking-App oder dem Dateimanager mit Safe Budget teilen."
+        "odpowiedz": "Die App liest Kontoauszüge als CSV-, Excel- (XLSX) und PDF-Dateien. In der Importvorschau siehst du alles vor dem Speichern, und bereits importierte Buchungen werden übersprungen. Du kannst die Datei auch direkt aus deiner Banking-App oder dem Dateimanager mit Safe Budget teilen. Jeder Import erscheint in der Liste „Letzte Importe“ — du kannst seine Buchungen anzeigen oder löschen (z. B. wenn die Datei im falschen Budget gelandet ist), und das Löschen lässt sich rückgängig machen."
       },
       {
         "pytanie": "Was passiert, wenn ich das Handy wechsle?",
@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Wann Daten das Handy verlassen",
-        "tresc": "<p>Nur wenn du es selbst tust: wenn du eine Sicherungsdatei teilst (z. B. per E-Mail oder in die Cloud) oder einen Ordner für die automatische Sicherung auswählst (z. B. in Google Drive). Die automatische Sicherung ist verschlüsselt; manuell gespeicherte Excel- und Datenbanksicherungen sind es nicht — bewahre sie an einem sicheren Ort auf. Die Datenbanksicherung enthält auch die Fotos der Kassenbons.</p><p>Dasselbe gilt für den PDF-Bericht — du speicherst oder teilst ihn nur, wenn du es selbst möchtest.</p>"
+        "tresc": "<p>Nur wenn du es selbst tust: wenn du eine Sicherungsdatei teilst (z. B. per E-Mail oder in die Cloud) oder einen Ordner für die automatische Sicherung auswählst (z. B. in Google Drive). Die automatische Sicherung ist verschlüsselt; manuell gespeicherte Excel- und Datenbanksicherungen sind es nicht — bewahre sie an einem sicheren Ort auf. Die Datenbanksicherung enthält auch die Fotos der Kassenbons.</p><p>Dasselbe gilt für den PDF-Bericht — du speicherst oder teilst ihn nur, wenn du es selbst möchtest. Ein Foto vom Kassenbon, das du mit „Auf dem Handy speichern“ speicherst, landet in der Galerie des Handys, im Album Safe Budget, als normale, unverschlüsselte Datei.</p>"
       },
       {
         "tytul": "5. Google Play Store: Käufe und Bewertung",
