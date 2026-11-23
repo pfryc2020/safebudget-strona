@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Quando os dados saem do celular",
-        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser.</p>"
+        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras e avaliação",

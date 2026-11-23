@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Quando i dati lasciano il telefono",
-        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu.</p>"
+        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu.</p>"
       },
       {
         "tytul": "5. Google Play Store: acquisti e valutazione",

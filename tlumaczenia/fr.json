@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Quand les données quittent le téléphone",
-        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez.</p>"
+        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr. La sauvegarde de la base de données contient aussi les photos de tickets.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez.</p>"
       },
       {
         "tytul": "5. Google Play Store : achats et évaluation",

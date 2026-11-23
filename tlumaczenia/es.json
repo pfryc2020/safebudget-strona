@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. Cuándo salen los datos del teléfono",
-        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides.</p>"
+        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras y valoración",

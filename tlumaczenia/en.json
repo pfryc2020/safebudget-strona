@@ -315,7 +315,7 @@
       },
       {
         "tytul": "4. When data leaves the phone",
-        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place.</p><p>The same goes for the PDF report — you save or share it only when you choose to.</p>"
+        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to.</p>"
       },
       {
         "tytul": "5. Google Play Store: purchases and ratings",
