@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Previsto ed effettivo",
-        "opis": "Pianifica entrate e uscite del periodo: l’app ti mostra in ogni momento quanto hai già speso e quanto ti resta."
+        "opis": "Pianifica entrate, uscite e risparmi del periodo: l’app ti mostra in ogni momento quanto hai già speso e quanto ti resta."
       },
       "import": {
         "tytul": "Importa dalla banca",
-        "opis": "Carica un estratto conto CSV, Excel o PDF, oppure condividilo con Safe Budget direttamente dalla tua banca: le transazioni finiscono da sole nelle categorie giuste, senza duplicati."
+        "opis": "Estratti conto di banche di qualsiasi paese — CSV, Excel, PDF, OFX, MT940 e altri — anche condivisi direttamente dall’app della banca. Le transazioni finiscono da sole nelle categorie giuste, senza duplicati."
       },
       "kategorie": {
         "tytul": "Categorie automatiche",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Statistiche e andamento",
-        "opis": "Grafici delle spese per categoria, confronto tra periodi e l’elenco dei posti in cui spendi di più."
+        "opis": "Grafici delle spese per categoria, risparmi a parte, confronto tra periodi e l’elenco dei posti in cui spendi di più."
       },
       "oplaty": {
         "tytul": "Spese fisse",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "Report PDF",
-        "opis": "Un riepilogo del periodo in formato A4, creato sul telefono senza internet, pronto da stampare o inviare."
+        "opis": "Un report del periodo e un riepilogo dell’anno in formato A4, creati sul telefono senza internet, pronti da stampare o inviare."
+      },
+      "powiadomienia": {
+        "tytul": "Avvisi sul budget",
+        "opis": "Il telefono ti avvisa quando le spese di una categoria arrivano al 90% del previsto e quando lo superano. Gli avvisi nascono sul telefono, senza internet."
+      },
+      "widzet": {
+        "tytul": "Widget nella schermata Home",
+        "opis": "Quanto ti resta da spendere nel periodo, direttamente nella schermata Home; «+» apre una nuova transazione. Puoi nascondere gli importi."
+      },
+      "kopia": {
+        "tytul": "Backup",
+        "opis": "Copia Excel, file del database o backup automatico cifrato in una cartella a tua scelta, che puoi proteggere con una tua password."
       },
       "firma": {
         "tytul": "Budget familiare e aziendale",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Periodi su misura",
         "opis": "Il periodo di bilancio può iniziare il giorno dello stipendio invece che il primo del mese."
+      },
+      "przyklad": {
+        "tytul": "Budget di esempio",
+        "opis": "Guarda tutte le schermate con dati di esempio prima di inserire i tuoi, poi torna al tuo budget con un tocco."
       },
       "jezyki": {
         "tytul": "12 lingue",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Carica l’estratto conto",
-        "opis": "CSV, Excel o PDF: le categorie si assegnano da sole."
+        "opis": "CSV, Excel, PDF, OFX e altri: le categorie si assegnano da sole."
       },
       {
         "tytul": "Guarda crescere i tuoi risparmi",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Backup.",
-        "opis": "Il backup automatico è cifrato e finisce solo nella cartella che scegli tu: l’app ha accesso solo a quella. Su un altro telefono si apre solo con il PIN impostato al momento del salvataggio. Le copie Excel e del file database salvate manualmente non sono cifrate: conservale in un luogo sicuro."
+        "opis": "Il backup automatico è cifrato e finisce solo nella cartella che scegli tu: l’app ha accesso solo a quella. Su un altro telefono si apre con il PIN impostato al momento del salvataggio oppure con la password dei backup, se la imposti. Le copie Excel e del file database salvate manualmente non sono cifrate: conservale in un luogo sicuro."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Foto degli scontrini",
       "Report del periodo in PDF",
       "Backup automatico cifrato",
-      "Esporta in Excel"
+      "Esporta in Excel",
+      "Riepilogo dell’anno in PDF",
+      "Avvisi sul budget",
+      "Widget nella schermata Home"
     ],
     "plik_instrukcji": "SafeBudget-Guida.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "Da quali banche posso importare gli estratti conto?",
-        "odpowiedz": "L’app legge gli estratti conto in formato CSV, Excel (XLSX) e PDF. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file. Ogni importazione compare nell’elenco «Ultime importazioni»: puoi mostrarne o eliminarne le transazioni (ad esempio se il file è finito nel budget sbagliato) e l’eliminazione si può annullare."
+        "odpowiedz": "Da banche di molti paesi. L’app legge estratti conto CSV, TXT, Excel (XLS, XLSX), ODS e PDF e i formati bancari standard: OFX/QFX, QIF, MT940, CAMT.053 e Norma 43. Riconosce da sola le colonne di data, importo e descrizione, dai loro nomi in molte lingue e dal contenuto. Il PDF deve provenire dall’home banking, non da una scansione. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file. Ogni importazione compare nell’elenco «Ultime importazioni»: puoi mostrarne o eliminarne le transazioni (ad esempio se il file è finito nel budget sbagliato) e l’eliminazione si può annullare."
       },
       {
         "pytanie": "Cosa succede se cambio telefono?",
-        "odpowiedz": "Salva un backup budzet_domowy.db oppure attiva il backup automatico cifrato in una cartella a tua scelta (ad esempio su Google Drive). Sul nuovo telefono lo ripristini con un solo pulsante."
+        "odpowiedz": "Salva un backup budzet_domowy.db oppure attiva il backup automatico cifrato in una cartella a tua scelta (ad esempio su Google Drive). Sul nuovo telefono lo ripristini con un solo pulsante. Lì il backup automatico si apre con il PIN impostato al momento del salvataggio o con la password dei backup, se l’hai impostata."
       },
       {
         "pytanie": "E se dimentico il PIN?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Autorizzazioni",
-        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p>"
+        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p><p>Anche gli avvisi sul budget (versione Pro) — quando le spese di una categoria arrivano al 90% del previsto e quando lo superano — li crea il telefono stesso, senza internet, con lo stesso permesso per le notifiche. Il widget nella schermata Home (versione Pro) mostra senza PIN quanto resta da spendere nel periodo corrente (o il saldo del periodo); l’app salva questo testo nella propria memoria sul telefono. In Impostazioni puoi nascondere gli importi: il widget mostra allora un lucchetto e nessun importo viene salvato.</p>"
       },
       {
         "tytul": "7. Cancellazione dei dati",

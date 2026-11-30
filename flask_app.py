@@ -35,7 +35,7 @@ AUTOR = {
 # Pełny adres strony (do sitemap.xml, hreflang i podglądu linków). Przy publikacji ustawia go zmienna środowiskowa.
 ADRES_STRONY = os.environ.get("ADRES_STRONY", "https://safebudget.eu").rstrip("/")
 DNI_PROBY = 7
-DATA_POLITYKI = date(2026, 11, 23)
+DATA_POLITYKI = date(2026, 11, 30)
 DATA_WARUNKOW = date(2026, 11, 21)
 JEZYKI_WARUNKOW = ["pl", "en"]               # warunki korzystania są tylko po polsku i angielsku
 
@@ -95,7 +95,8 @@ T = wczytaj_tlumaczenia()
 # (identyfikator tekstu w tlumaczenia/*.json, ikona)
 FUNKCJE = [("plan", "💰"), ("import", "⬇️"), ("kategorie", "🏷️"), ("statystyki", "📊"),
            ("oplaty", "🔁"), ("cele", "🎯"), ("etykiety", "🔖"), ("paragony", "📷"),
-           ("raport", "📄"), ("firma", "🏢"), ("okresy", "📅"), ("jezyki", "🌍")]
+           ("raport", "📄"), ("powiadomienia", "🔔"), ("widzet", "📲"), ("kopia", "💾"),
+           ("firma", "🏢"), ("okresy", "📅"), ("przyklad", "👀"), ("jezyki", "🌍")]
 # zrzuty ekranu: static/img/zrzuty/<język>/<nazwa>.webp
 ZRZUTY = ["budzet", "transakcje", "statystyki", "miejsca", "trend", "cele", "podglad", "oplaty", "etykiety",
           "plan", "kopia", "blokada"]

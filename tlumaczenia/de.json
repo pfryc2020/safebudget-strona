@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Plan und Ist",
-        "opis": "Plane Einnahmen und Ausgaben für den Zeitraum — die App zeigt dir jederzeit, wie viel du schon ausgegeben hast und wie viel übrig ist."
+        "opis": "Plane Einnahmen, Ausgaben und Ersparnisse für den Zeitraum — die App zeigt dir jederzeit, wie viel du schon ausgegeben hast und wie viel übrig ist."
       },
       "import": {
         "tytul": "Bankimport",
-        "opis": "Lade einen Kontoauszug als CSV, Excel oder PDF oder teile ihn direkt aus deiner Banking-App mit Safe Budget — die Buchungen landen von selbst in den richtigen Kategorien, ohne Duplikate."
+        "opis": "Kontoauszüge von Banken aus jedem Land — CSV, Excel, PDF, OFX, MT940 und mehr — auch direkt aus der Banking-App geteilt. Die Buchungen landen von selbst in den richtigen Kategorien, ohne Duplikate."
       },
       "kategorie": {
         "tytul": "Automatische Kategorien",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Statistik und Trend",
-        "opis": "Ausgabendiagramme nach Kategorien, ein Vergleich der Zeiträume und eine Liste der Orte, an denen du am meisten ausgibst."
+        "opis": "Ausgabendiagramme nach Kategorien, Ersparnisse separat, ein Vergleich der Zeiträume und eine Liste der Orte, an denen du am meisten ausgibst."
       },
       "oplaty": {
         "tytul": "Fixkosten",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "PDF-Bericht",
-        "opis": "Eine Zusammenfassung des Zeitraums im A4-Format — direkt auf dem Handy erstellt, offline, bereit zum Drucken oder Versenden."
+        "opis": "Zeitraumbericht und Jahresübersicht im A4-Format — direkt auf dem Handy erstellt, offline, bereit zum Drucken oder Versenden."
+      },
+      "powiadomienia": {
+        "tytul": "Plan-Benachrichtigungen",
+        "opis": "Das Handy meldet sich, wenn die Ausgaben einer Kategorie 90 % des Plans erreichen und wenn sie ihn überschreiten. Die Benachrichtigungen entstehen auf dem Handy, ohne Internet."
+      },
+      "widzet": {
+        "tytul": "Widget auf dem Startbildschirm",
+        "opis": "Wie viel in diesem Zeitraum noch übrig ist — direkt auf dem Startbildschirm, und „+“ öffnet eine neue Buchung. Die Beträge lassen sich ausblenden."
+      },
+      "kopia": {
+        "tytul": "Datensicherung",
+        "opis": "Excel-Kopie, Datenbankdatei oder verschlüsselte automatische Sicherung in einen Ordner deiner Wahl, die du mit einem eigenen Passwort schützen kannst."
       },
       "firma": {
         "tytul": "Haushalts- und Geschäftsbudget",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Eigene Zeiträume",
         "opis": "Der Abrechnungszeitraum kann am Zahltag beginnen statt am Monatsersten."
+      },
+      "przyklad": {
+        "tytul": "Beispielbudget",
+        "opis": "Sieh dir alle Bildschirme mit Beispieldaten an, bevor du deine eigenen einträgst — und kehre dann mit einem Tippen zu deinem Budget zurück."
       },
       "jezyki": {
         "tytul": "12 Sprachen",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Kontoauszug laden",
-        "opis": "CSV, Excel oder PDF — die Kategorien werden automatisch zugeordnet."
+        "opis": "CSV, Excel, PDF, OFX und mehr — die Kategorien werden automatisch zugeordnet."
       },
       {
         "tytul": "Zusehen, wie die Ersparnisse wachsen",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Sicherungen.",
-        "opis": "Die automatische Sicherung ist verschlüsselt und landet nur in dem Ordner, den du selbst wählst – die App hat ausschließlich auf ihn Zugriff. Auf einem anderen Telefon lässt sie sich nur mit der PIN öffnen, die beim Speichern der Sicherung galt. Manuell gespeicherte Excel- und Datenbankkopien sind nicht verschlüsselt – bewahre sie an einem sicheren Ort auf."
+        "opis": "Die automatische Sicherung ist verschlüsselt und landet nur in dem Ordner, den du selbst wählst – die App hat ausschließlich auf ihn Zugriff. Auf einem anderen Telefon lässt sie sich mit der PIN öffnen, die beim Speichern der Sicherung galt, oder mit dem Sicherungspasswort, wenn du eines festlegst. Manuell gespeicherte Excel- und Datenbankkopien sind nicht verschlüsselt – bewahre sie an einem sicheren Ort auf."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Fotos von Kassenbons",
       "Zeitraumbericht als PDF",
       "Automatische verschlüsselte Sicherung",
-      "Export nach Excel"
+      "Export nach Excel",
+      "Jahresübersicht als PDF",
+      "Plan-Benachrichtigungen",
+      "Widget auf dem Startbildschirm"
     ],
     "plik_instrukcji": "SafeBudget-Anleitung.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "Von welchen Banken kann ich Auszüge importieren?",
-        "odpowiedz": "Die App liest Kontoauszüge als CSV-, Excel- (XLSX) und PDF-Dateien. In der Importvorschau siehst du alles vor dem Speichern, und bereits importierte Buchungen werden übersprungen. Du kannst die Datei auch direkt aus deiner Banking-App oder dem Dateimanager mit Safe Budget teilen. Jeder Import erscheint in der Liste „Letzte Importe“ — du kannst seine Buchungen anzeigen oder löschen (z. B. wenn die Datei im falschen Budget gelandet ist), und das Löschen lässt sich rückgängig machen."
+        "odpowiedz": "Von Banken in vielen Ländern. Die App liest Kontoauszüge als CSV, TXT, Excel (XLS, XLSX), ODS und PDF sowie Standardformate der Banken: OFX/QFX, QIF, MT940, CAMT.053 und Norma 43. Die Spalten mit Datum, Betrag und Beschreibung erkennt sie selbst — an ihren Namen in vielen Sprachen und am Inhalt. Ein PDF muss aus dem Online-Banking stammen, nicht aus einem Scan. In der Importvorschau siehst du alles vor dem Speichern, und bereits importierte Buchungen werden übersprungen. Du kannst die Datei auch direkt aus deiner Banking-App oder dem Dateimanager mit Safe Budget teilen. Jeder Import erscheint in der Liste „Letzte Importe“ — du kannst seine Buchungen anzeigen oder löschen (z. B. wenn die Datei im falschen Budget gelandet ist), und das Löschen lässt sich rückgängig machen."
       },
       {
         "pytanie": "Was passiert, wenn ich das Handy wechsle?",
-        "odpowiedz": "Speichere eine Sicherung budzet_domowy.db oder aktiviere die verschlüsselte automatische Sicherung in einen Ordner deiner Wahl (z. B. in Google Drive). Auf dem neuen Handy stellst du sie mit einem Knopfdruck wieder her."
+        "odpowiedz": "Speichere eine Sicherung budzet_domowy.db oder aktiviere die verschlüsselte automatische Sicherung in einen Ordner deiner Wahl (z. B. in Google Drive). Auf dem neuen Handy stellst du sie mit einem Knopfdruck wieder her. Die automatische Sicherung öffnest du dort mit der PIN, die beim Speichern galt, oder mit dem Sicherungspasswort, falls du eines festgelegt hast."
       },
       {
         "pytanie": "Was ist, wenn ich meine PIN vergesse?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Berechtigungen",
-        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p>"
+        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p><p>Plan-Benachrichtigungen (Pro-Version) — wenn die Ausgaben einer Kategorie 90 % des Plans erreichen und wenn sie ihn überschreiten — erstellt das Handy ebenfalls selbst, ohne Internet, mit derselben Erlaubnis für Benachrichtigungen. Das Widget auf dem Startbildschirm (Pro-Version) zeigt ohne PIN, wie viel im aktuellen Zeitraum noch übrig ist (oder den Saldo des Zeitraums); die App speichert diesen Text in ihrem eigenen Speicher auf dem Handy. In den Einstellungen kannst du die Beträge ausblenden — das Widget zeigt dann ein Schloss, und es werden keine Beträge gespeichert.</p>"
       },
       {
         "tytul": "7. Löschen der Daten",

@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Rencana dan realisasi",
-        "opis": "Rencanakan pemasukan dan pengeluaran untuk periode ini, dan aplikasi akan selalu menunjukkan berapa yang sudah terpakai dan berapa yang tersisa."
+        "opis": "Rencanakan pemasukan, pengeluaran, dan tabungan untuk periode ini, dan aplikasi akan selalu menunjukkan berapa yang sudah terpakai dan berapa yang tersisa."
       },
       "import": {
         "tytul": "Impor dari bank",
-        "opis": "Muat mutasi rekening CSV, Excel, atau PDF, atau bagikan langsung dari aplikasi bank ke Safe Budget — transaksi otomatis masuk ke kategori yang tepat, tanpa duplikat."
+        "opis": "Mutasi rekening dari bank di negara mana pun — CSV, Excel, PDF, OFX, MT940, dan lainnya — juga dibagikan langsung dari aplikasi bank. Transaksi otomatis masuk ke kategori yang tepat, tanpa duplikat."
       },
       "kategorie": {
         "tytul": "Kategori otomatis",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Statistik dan tren",
-        "opis": "Grafik pengeluaran per kategori, perbandingan antarperiode, dan daftar tempat Anda paling banyak berbelanja."
+        "opis": "Grafik pengeluaran per kategori, tabungan ditampilkan terpisah, perbandingan antarperiode, dan daftar tempat Anda paling banyak berbelanja."
       },
       "oplaty": {
         "tytul": "Tagihan rutin",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "Laporan PDF",
-        "opis": "Ringkasan periode dalam format A4 — dibuat di ponsel tanpa internet, siap dicetak atau dikirim."
+        "opis": "Laporan periode dan ringkasan tahun dalam format A4 — dibuat di ponsel tanpa internet, siap dicetak atau dikirim."
+      },
+      "powiadomienia": {
+        "tytul": "Notifikasi rencana",
+        "opis": "Ponsel memberi tahu saat pengeluaran suatu kategori mencapai 90% dari rencana dan saat melampauinya. Notifikasi dibuat di ponsel, tanpa internet."
+      },
+      "widzet": {
+        "tytul": "Widget di layar utama",
+        "opis": "Sisa yang bisa dibelanjakan periode ini langsung terlihat di layar utama, dan “+” membuka transaksi baru. Jumlahnya bisa disembunyikan."
+      },
+      "kopia": {
+        "tytul": "Cadangan",
+        "opis": "Salinan Excel, berkas basis data, atau cadangan otomatis terenkripsi ke folder pilihan Anda, yang bisa Anda lindungi dengan kata sandi sendiri."
       },
       "firma": {
         "tytul": "Anggaran rumah tangga dan usaha",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Periode sesuai kebutuhan",
         "opis": "Periode anggaran bisa dimulai pada hari gajian, bukan pada tanggal 1 setiap bulan."
+      },
+      "przyklad": {
+        "tytul": "Anggaran contoh",
+        "opis": "Lihat semua layar dengan data contoh sebelum memasukkan data Anda — lalu kembali ke anggaran Anda dengan satu ketukan."
       },
       "jezyki": {
         "tytul": "12 bahasa",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Muat mutasi rekening bank",
-        "opis": "CSV, Excel, atau PDF — kategori terisi secara otomatis."
+        "opis": "CSV, Excel, PDF, OFX, dan lainnya — kategori terisi secara otomatis."
       },
       {
         "tytul": "Saksikan tabungan Anda bertambah",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Cadangan.",
-        "opis": "Cadangan otomatis dienkripsi dan hanya disimpan di folder yang Anda pilih sendiri — aplikasi hanya punya akses ke folder itu. Di ponsel lain, cadangan hanya bisa dibuka dengan PIN yang berlaku saat cadangan disimpan. Salinan Excel dan berkas basis data yang disimpan secara manual tidak dienkripsi — simpan di tempat yang aman."
+        "opis": "Cadangan otomatis dienkripsi dan hanya disimpan di folder yang Anda pilih sendiri — aplikasi hanya punya akses ke folder itu. Di ponsel lain, cadangan dibuka dengan PIN yang berlaku saat cadangan disimpan, atau dengan kata sandi cadangan jika Anda mengaturnya. Salinan Excel dan berkas basis data yang disimpan secara manual tidak dienkripsi — simpan di tempat yang aman."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Foto struk",
       "Laporan periode dalam PDF",
       "Cadangan otomatis terenkripsi",
-      "Ekspor ke Excel"
+      "Ekspor ke Excel",
+      "Ringkasan tahun dalam PDF",
+      "Notifikasi rencana",
+      "Widget di layar utama"
     ],
     "plik_instrukcji": "SafeBudget-Panduan.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "Dari bank mana saja saya bisa mengimpor mutasi rekening?",
-        "odpowiedz": "Aplikasi membaca mutasi rekening dalam berkas CSV, Excel (XLSX), dan PDF. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas. Setiap impor muncul di daftar “Impor terakhir” — Anda dapat menampilkan atau menghapus transaksinya (misalnya jika berkas masuk ke anggaran yang salah), dan penghapusan bisa dibatalkan."
+        "odpowiedz": "Dari bank di banyak negara. Aplikasi membaca mutasi rekening CSV, TXT, Excel (XLS, XLSX), ODS, dan PDF, serta format standar bank: OFX/QFX, QIF, MT940, CAMT.053, dan Norma 43. Kolom tanggal, jumlah, dan keterangan dikenali sendiri — dari namanya dalam banyak bahasa dan dari isinya. PDF harus berasal dari internet banking, bukan hasil pindaian. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas. Setiap impor muncul di daftar “Impor terakhir” — Anda dapat menampilkan atau menghapus transaksinya (misalnya jika berkas masuk ke anggaran yang salah), dan penghapusan bisa dibatalkan."
       },
       {
         "pytanie": "Bagaimana jika saya ganti ponsel?",
-        "odpowiedz": "Simpan cadangan budzet_domowy.db atau aktifkan cadangan otomatis terenkripsi ke folder pilihan Anda (misalnya di Google Drive). Di ponsel baru, Anda memulihkannya dengan satu tombol."
+        "odpowiedz": "Simpan cadangan budzet_domowy.db atau aktifkan cadangan otomatis terenkripsi ke folder pilihan Anda (misalnya di Google Drive). Di ponsel baru, Anda memulihkannya dengan satu tombol. Di sana, cadangan otomatis dibuka dengan PIN yang berlaku saat cadangan disimpan, atau dengan kata sandi cadangan jika Anda membuatnya."
       },
       {
         "pytanie": "Bagaimana jika saya lupa PIN?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Izin",
-        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p>"
+        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p><p>Notifikasi rencana (versi Pro) — saat pengeluaran suatu kategori mencapai 90% dari rencana dan saat melampauinya — juga dibuat oleh ponsel itu sendiri, tanpa internet, dengan izin notifikasi yang sama. Widget di layar utama (versi Pro) menampilkan tanpa PIN sisa yang bisa dibelanjakan pada periode berjalan (atau saldo periode); aplikasi menyimpan teks ini di penyimpanannya sendiri di ponsel. Di Pengaturan Anda dapat menyembunyikan jumlahnya — widget lalu menampilkan gembok dan tidak ada jumlah yang disimpan.</p>"
       },
       {
         "tytul": "7. Menghapus data",

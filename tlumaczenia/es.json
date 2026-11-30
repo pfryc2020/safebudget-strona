@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Plan y real",
-        "opis": "Planifica los ingresos y gastos del periodo y la app te mostrará en todo momento cuánto has gastado y cuánto te queda."
+        "opis": "Planifica los ingresos, gastos y ahorros del periodo y la app te mostrará en todo momento cuánto has gastado y cuánto te queda."
       },
       "import": {
         "tytul": "Importar del banco",
-        "opis": "Carga un extracto CSV, Excel o PDF, o compártelo con Safe Budget directamente desde tu banco: las transacciones se colocan solas en las categorías correctas, sin duplicados."
+        "opis": "Extractos de bancos de cualquier país —CSV, Excel, PDF, OFX, MT940 y más—, también compartidos directamente desde la app de tu banco. Las transacciones se colocan solas en las categorías correctas, sin duplicados."
       },
       "kategorie": {
         "tytul": "Categorías automáticas",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Estadísticas y tendencia",
-        "opis": "Gráficos de gastos por categoría, comparación de periodos y la lista de los sitios donde más gastas."
+        "opis": "Gráficos de gastos por categoría, el ahorro por separado, comparación de periodos y la lista de los sitios donde más gastas."
       },
       "oplaty": {
         "tytul": "Gastos fijos",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "Informe PDF",
-        "opis": "Un resumen del periodo en formato A4, creado en el teléfono sin internet, listo para imprimir o enviar."
+        "opis": "Un informe del periodo y un resumen del año en formato A4, creados en el teléfono sin internet, listos para imprimir o enviar."
+      },
+      "powiadomienia": {
+        "tytul": "Avisos del plan",
+        "opis": "El teléfono te avisa cuando los gastos de una categoría llegan al 90 % del plan y cuando lo superan. Los avisos se crean en el propio teléfono, sin internet."
+      },
+      "widzet": {
+        "tytul": "Widget en la pantalla de inicio",
+        "opis": "Cuánto te queda por gastar en el periodo, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
+      },
+      "kopia": {
+        "tytul": "Copia de seguridad",
+        "opis": "Copia en Excel, archivo de base de datos o copia automática cifrada en la carpeta que elijas, que puedes proteger con tu propia contraseña."
       },
       "firma": {
         "tytul": "Presupuesto del hogar y de empresa",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Periodos a tu medida",
         "opis": "El periodo de presupuesto puede empezar el día de cobro en lugar del primer día del mes."
+      },
+      "przyklad": {
+        "tytul": "Presupuesto de ejemplo",
+        "opis": "Mira todas las pantallas con datos de ejemplo antes de introducir los tuyos y vuelve a tu presupuesto con un toque."
       },
       "jezyki": {
         "tytul": "12 idiomas",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Carga el extracto de tu banco",
-        "opis": "CSV, Excel o PDF: las categorías se asignan solas."
+        "opis": "CSV, Excel, PDF, OFX y más: las categorías se asignan solas."
       },
       {
         "tytul": "Mira cómo crecen tus ahorros",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Copias de seguridad.",
-        "opis": "La copia automática está cifrada y se guarda solo en la carpeta que tú elijas; la aplicación solo tiene acceso a ella. En otro teléfono solo se abre con el PIN que estaba configurado al guardar la copia. Las copias de Excel y del archivo de base de datos guardadas a mano no están cifradas: guárdalas en un lugar seguro."
+        "opis": "La copia automática está cifrada y se guarda solo en la carpeta que tú elijas; la aplicación solo tiene acceso a ella. En otro teléfono se abre con el PIN que estaba configurado al guardar la copia o con la contraseña de las copias, si la estableces. Las copias de Excel y del archivo de base de datos guardadas a mano no están cifradas: guárdalas en un lugar seguro."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Fotos de tiques",
       "Informe del periodo en PDF",
       "Copia automática cifrada",
-      "Exportar a Excel"
+      "Exportar a Excel",
+      "Resumen del año en PDF",
+      "Avisos del plan",
+      "Widget en la pantalla de inicio"
     ],
     "plik_instrukcji": "SafeBudget-Guía-de-uso.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "¿De qué bancos puedo importar extractos?",
-        "odpowiedz": "La app lee extractos en archivos CSV, Excel (XLSX) y PDF. La vista previa de la importación te muestra todo antes de guardar, y los movimientos ya importados se omiten. También puedes compartir el archivo con Safe Budget directamente desde la app de tu banco o el gestor de archivos. Cada importación aparece en la lista «Últimas importaciones»: puedes ver o eliminar sus transacciones (por ejemplo, si el archivo fue al presupuesto equivocado), y la eliminación se puede deshacer."
+        "odpowiedz": "De bancos de muchos países. La app lee extractos CSV, TXT, Excel (XLS, XLSX), ODS y PDF, además de los formatos bancarios estándar: OFX/QFX, QIF, MT940, CAMT.053 y Norma 43. Reconoce sola las columnas de fecha, importe y concepto, por sus nombres en muchos idiomas y por su contenido. El PDF debe venir de la banca en línea, no de un escaneo. La vista previa de la importación te muestra todo antes de guardar, y los movimientos ya importados se omiten. También puedes compartir el archivo con Safe Budget directamente desde la app de tu banco o el gestor de archivos. Cada importación aparece en la lista «Últimas importaciones»: puedes ver o eliminar sus transacciones (por ejemplo, si el archivo fue al presupuesto equivocado), y la eliminación se puede deshacer."
       },
       {
         "pytanie": "¿Qué pasa si cambio de teléfono?",
-        "odpowiedz": "Guarda una copia budzet_domowy.db o activa la copia automática cifrada en la carpeta que elijas (por ejemplo, en Google Drive). En el teléfono nuevo la restauras con un solo botón."
+        "odpowiedz": "Guarda una copia budzet_domowy.db o activa la copia automática cifrada en la carpeta que elijas (por ejemplo, en Google Drive). En el teléfono nuevo la restauras con un solo botón. Allí la copia automática se abre con el PIN que tenías al guardarla o con la contraseña de las copias, si la has configurado."
       },
       {
         "pytanie": "¿Y si olvido el PIN?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Permisos",
-        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p>"
+        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p><p>Los avisos del plan (versión Pro) —cuando los gastos de una categoría llegan al 90 % del plan y cuando lo superan— también los crea el propio teléfono, sin internet, con el mismo permiso de notificaciones. El widget en la pantalla de inicio (versión Pro) muestra sin PIN cuánto queda por gastar en el periodo actual (o el saldo del periodo); la app guarda ese texto en su propio almacenamiento del teléfono. En Ajustes puedes ocultar los importes: el widget muestra entonces un candado y no se guarda ningún importe.</p>"
       },
       {
         "tytul": "7. Eliminación de datos",

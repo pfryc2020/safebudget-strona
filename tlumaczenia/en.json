@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Plan and actual",
-        "opis": "Plan your income and expenses for the period, and the app shows at any moment how much you have spent and how much is left."
+        "opis": "Plan your income, expenses and savings for the period, and the app shows at any moment how much you have spent and how much is left."
       },
       "import": {
         "tytul": "Bank import",
-        "opis": "Load a CSV, Excel or PDF statement, or share it to Safe Budget straight from your bank — transactions land in the right categories on their own, with no duplicates."
+        "opis": "A statement from a bank in any country — CSV, Excel, PDF, OFX, MT940 and more — even shared straight from your banking app. Transactions land in the right categories on their own, with no duplicates."
       },
       "kategorie": {
         "tytul": "Automatic categories",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Statistics and trend",
-        "opis": "Spending charts by category, a comparison of periods and a list of the places where you spend the most."
+        "opis": "Spending charts by category, savings shown separately, a comparison of periods and a list of the places where you spend the most."
       },
       "oplaty": {
         "tytul": "Recurring bills",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "PDF report",
-        "opis": "A summary of the period in A4 format — created on your phone, offline, ready to print or send."
+        "opis": "A period report and a year summary in A4 format — created on your phone, offline, ready to print or send."
+      },
+      "powiadomienia": {
+        "tytul": "Plan alerts",
+        "opis": "Your phone lets you know when spending in a category reaches 90% of the plan and when it goes over. The alerts are created on the phone, without the internet."
+      },
+      "widzet": {
+        "tytul": "Home screen widget",
+        "opis": "How much is left to spend this period — right on your home screen, and “+” opens a new transaction. You can hide the amounts."
+      },
+      "kopia": {
+        "tytul": "Backup",
+        "opis": "An Excel copy, a database file or an encrypted automatic backup to a folder you choose, which you can protect with your own password."
       },
       "firma": {
         "tytul": "Home and business budget",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Your own periods",
         "opis": "A budget period can start on payday instead of the first day of the month."
+      },
+      "przyklad": {
+        "tytul": "Sample budget",
+        "opis": "See every screen with sample data before you enter your own — then go back to your budget with a single tap."
       },
       "jezyki": {
         "tytul": "12 languages",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Load your bank statement",
-        "opis": "CSV, Excel or PDF — categories are assigned automatically."
+        "opis": "CSV, Excel, PDF, OFX and more — categories are assigned automatically."
       },
       {
         "tytul": "Watch your savings grow",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Backups.",
-        "opis": "The automatic backup is encrypted and goes only to the folder you choose — the app can access that folder and nothing else. On another phone it opens only with the PIN that was set when the backup was saved. Excel and database-file copies saved manually are not encrypted — keep them somewhere safe."
+        "opis": "The automatic backup is encrypted and goes only to the folder you choose — the app can access that folder and nothing else. On another phone it opens with the PIN that was set when the backup was saved, or with the backup password if you set one. Excel and database-file copies saved manually are not encrypted — keep them somewhere safe."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Receipt photos",
       "Period report as PDF",
       "Encrypted automatic backup",
-      "Export to Excel"
+      "Export to Excel",
+      "Year summary as PDF",
+      "Plan alerts",
+      "Home screen widget"
     ],
     "plik_instrukcji": "SafeBudget-User-guide.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "Which banks can I import statements from?",
-        "odpowiedz": "The app reads statements as CSV, Excel (XLSX) and PDF files. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager. Every import appears in the “Recent imports” list — you can show or delete its transactions (e.g. if the file went into the wrong budget), and the deletion can be undone."
+        "odpowiedz": "From banks in many countries. The app reads CSV, TXT, Excel (XLS, XLSX), ODS and PDF statements as well as standard bank formats: OFX/QFX, QIF, MT940, CAMT.053 and Norma 43. It recognises the date, amount and description columns by itself — from their names in many languages and from their content. A PDF has to come from online banking, not from a scan. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager. Every import appears in the “Recent imports” list — you can show or delete its transactions (e.g. if the file went into the wrong budget), and the deletion can be undone."
       },
       {
         "pytanie": "What happens when I change phones?",
-        "odpowiedz": "Save a budzet_domowy.db backup or turn on the encrypted automatic backup to a folder of your choice (e.g. in Google Drive). On the new phone you restore it with a single button."
+        "odpowiedz": "Save a budzet_domowy.db backup or turn on the encrypted automatic backup to a folder of your choice (e.g. in Google Drive). On the new phone you restore it with a single button. There, the automatic backup opens with the PIN set when it was saved, or with your backup password if you set one."
       },
       {
         "pytanie": "What if I forget my PIN?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Permissions",
-        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p>"
+        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p><p>Plan alerts (Pro version) — when spending in a category reaches 90% of the plan and when it goes over — are also created by the phone itself, without the internet, under the same notification permission. The home screen widget (Pro version) shows, without the PIN, how much is left to spend in the current period (or the period balance); the app stores this text in its own storage on the phone. In Settings you can hide the amounts — the widget then shows a padlock and no amounts are stored.</p>"
       },
       {
         "tytul": "7. Deleting data",

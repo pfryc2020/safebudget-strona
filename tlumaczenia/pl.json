@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Plan i wykonanie",
-        "opis": "Zaplanuj wpływy i wydatki na okres, a aplikacja na bieżąco pokaże, ile już wydałeś i ile zostało."
+        "opis": "Zaplanuj wpływy, wydatki i oszczędności na okres, a aplikacja na bieżąco pokaże, ile już wydałeś i ile zostało."
       },
       "import": {
         "tytul": "Import z banku",
-        "opis": "Wczytaj wyciąg CSV, Excel lub PDF albo udostępnij go do Safe Budget prosto z banku — transakcje same trafią do właściwych kategorii, bez duplikatów."
+        "opis": "Wyciąg z banku w dowolnym kraju — CSV, Excel, PDF, OFX, MT940 i inne — także udostępniony prosto z aplikacji banku. Transakcje same trafią do właściwych kategorii, bez duplikatów."
       },
       "kategorie": {
         "tytul": "Automatyczne kategorie",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Statystyki i trend",
-        "opis": "Wykresy wydatków według kategorii, porównanie okresów i lista miejsc, w których wydajesz najwięcej."
+        "opis": "Wykresy wydatków według kategorii, oszczędności osobno, porównanie okresów i lista miejsc, w których wydajesz najwięcej."
       },
       "oplaty": {
         "tytul": "Stałe opłaty",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "Raport PDF",
-        "opis": "Podsumowanie okresu w formacie A4 — tworzone w telefonie, bez internetu, gotowe do wydruku lub wysłania."
+        "opis": "Raport okresu i podsumowanie roku w formacie A4 — tworzone w telefonie, bez internetu, gotowe do wydruku lub wysłania."
+      },
+      "powiadomienia": {
+        "tytul": "Powiadomienia o planie",
+        "opis": "Telefon da znać, gdy wydatki kategorii dojdą do 90% planu i gdy go przekroczą. Powiadomienia powstają w telefonie, bez internetu."
+      },
+      "widzet": {
+        "tytul": "Widżet na ekranie głównym",
+        "opis": "Ile zostało do wydania w tym okresie — widać od razu na ekranie głównym, a „+” otwiera dodawanie transakcji. Kwoty możesz ukryć."
+      },
+      "kopia": {
+        "tytul": "Kopia zapasowa",
+        "opis": "Kopia Excel, plik bazy albo szyfrowana kopia automatyczna do wybranego folderu, którą możesz chronić własnym hasłem."
       },
       "firma": {
         "tytul": "Budżet domowy i firmowy",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Własne okresy",
         "opis": "Okres rozliczeniowy może zaczynać się w dniu wypłaty, a nie pierwszego dnia miesiąca."
+      },
+      "przyklad": {
+        "tytul": "Przykładowy budżet",
+        "opis": "Zobacz wszystkie ekrany na przykładowych danych, zanim wpiszesz swoje — a potem jednym dotknięciem wróć do swojego budżetu."
       },
       "jezyki": {
         "tytul": "12 języków",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Wczytaj wyciąg z banku",
-        "opis": "CSV, Excel lub PDF — kategorie nadadzą się same."
+        "opis": "CSV, Excel, PDF, OFX i inne — kategorie nadadzą się same."
       },
       {
         "tytul": "Patrz, jak rosną oszczędności",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Kopie zapasowe.",
-        "opis": "Kopia automatyczna jest zaszyfrowana i trafia tylko do folderu, który sam wybierzesz — aplikacja ma dostęp wyłącznie do niego. Na innym telefonie otworzysz ją tylko PIN-em z chwili zapisu kopii. Kopie Excel i pliku bazy zapisane ręcznie nie są zaszyfrowane — przechowuj je w bezpiecznym miejscu."
+        "opis": "Kopia automatyczna jest zaszyfrowana i trafia tylko do folderu, który sam wybierzesz — aplikacja ma dostęp wyłącznie do niego. Na innym telefonie otworzysz ją PIN-em z chwili zapisu kopii albo hasłem do kopii, jeśli je ustawisz. Kopie Excel i pliku bazy zapisane ręcznie nie są zaszyfrowane — przechowuj je w bezpiecznym miejscu."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Zdjęcia paragonów",
       "Raport okresu w PDF",
       "Kopia automatyczna szyfrowana",
-      "Eksport do Excela"
+      "Eksport do Excela",
+      "Podsumowanie roku w PDF",
+      "Powiadomienia o planie",
+      "Widżet na ekranie głównym"
     ],
     "plik_instrukcji": "SafeBudget-Instrukcja.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "Z jakich banków mogę importować wyciągi?",
-        "odpowiedz": "Aplikacja czyta pliki CSV, Excel (XLSX) i PDF z wyciągami. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików. Każdy import trafia na listę „Ostatnie importy” — jego transakcje możesz pokazać albo usunąć (np. gdy plik trafił do niewłaściwego budżetu), a usunięcie da się cofnąć."
+        "odpowiedz": "Z banków w wielu krajach. Aplikacja czyta wyciągi CSV, TXT, Excel (XLS, XLSX), ODS i PDF oraz standardowe formaty banków: OFX/QFX, QIF, MT940, CAMT.053 i Norma 43. Kolumny z datą, kwotą i opisem rozpoznaje sama — po nazwach w wielu językach i po zawartości. PDF musi pochodzić z bankowości internetowej, nie ze skanu. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików. Każdy import trafia na listę „Ostatnie importy” — jego transakcje możesz pokazać albo usunąć (np. gdy plik trafił do niewłaściwego budżetu), a usunięcie da się cofnąć."
       },
       {
         "pytanie": "Co się stanie, gdy zmienię telefon?",
-        "odpowiedz": "Zapisz kopię budzet_domowy.db albo włącz szyfrowaną kopię automatyczną do wybranego folderu (np. w Dysku Google). Na nowym telefonie wczytasz ją jednym przyciskiem."
+        "odpowiedz": "Zapisz kopię budzet_domowy.db albo włącz szyfrowaną kopię automatyczną do wybranego folderu (np. w Dysku Google). Na nowym telefonie wczytasz ją jednym przyciskiem. Kopię automatyczną otworzysz tam PIN-em z chwili jej zapisu albo hasłem do kopii, jeśli je ustawisz."
       },
       {
         "pytanie": "Co jeśli zapomnę PIN?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Uprawnienia",
-        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p>"
+        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p><p>Powiadomienia o planie (wersja Pro) — gdy wydatki kategorii dojdą do 90% planu i gdy go przekroczą — telefon też tworzy sam, bez internetu, na podstawie tej samej zgody na powiadomienia. Widżet na ekranie głównym (wersja Pro) pokazuje bez PIN-u, ile zostało do wydania w bieżącym okresie (albo saldo okresu); aplikacja zapisuje ten tekst w swojej pamięci w telefonie. W Ustawieniach możesz ukryć kwoty — widżet pokaże wtedy kłódkę, a kwoty nie będą nigdzie zapisywane.</p>"
       },
       {
         "tytul": "7. Usunięcie danych",

@@ -50,11 +50,11 @@
     "funkcje": {
       "plan": {
         "tytul": "Prévu et réel",
-        "opis": "Prévoyez vos revenus et vos dépenses pour la période : l’application vous montre à tout moment ce que vous avez dépensé et ce qu’il vous reste."
+        "opis": "Prévoyez vos revenus, vos dépenses et votre épargne pour la période : l’application vous montre à tout moment ce que vous avez dépensé et ce qu’il vous reste."
       },
       "import": {
         "tytul": "Import bancaire",
-        "opis": "Chargez un relevé CSV, Excel ou PDF, ou partagez-le avec Safe Budget directement depuis votre banque : les transactions se rangent d’elles-mêmes dans les bonnes catégories, sans doublons."
+        "opis": "Un relevé d’une banque de n’importe quel pays — CSV, Excel, PDF, OFX, MT940 et plus — même partagé directement depuis l’application de votre banque. Les transactions se rangent d’elles-mêmes dans les bonnes catégories, sans doublons."
       },
       "kategorie": {
         "tytul": "Catégories automatiques",
@@ -62,7 +62,7 @@
       },
       "statystyki": {
         "tytul": "Statistiques et tendance",
-        "opis": "Graphiques des dépenses par catégorie, comparaison des périodes et liste des endroits où vous dépensez le plus."
+        "opis": "Graphiques des dépenses par catégorie, épargne à part, comparaison des périodes et liste des endroits où vous dépensez le plus."
       },
       "oplaty": {
         "tytul": "Dépenses fixes",
@@ -82,7 +82,19 @@
       },
       "raport": {
         "tytul": "Rapport PDF",
-        "opis": "Un résumé de la période au format A4, créé sur le téléphone hors ligne, prêt à imprimer ou à envoyer."
+        "opis": "Un rapport de période et un bilan de l’année au format A4, créés sur le téléphone hors ligne, prêts à imprimer ou à envoyer."
+      },
+      "powiadomienia": {
+        "tytul": "Alertes de budget",
+        "opis": "Le téléphone vous prévient quand les dépenses d’une catégorie atteignent 90 % du montant prévu et quand elles le dépassent. Les alertes sont créées sur le téléphone, sans Internet."
+      },
+      "widzet": {
+        "tytul": "Widget sur l’écran d’accueil",
+        "opis": "Ce qu’il vous reste à dépenser sur la période, directement sur l’écran d’accueil ; « + » ouvre l’ajout d’une transaction. Les montants peuvent être masqués."
+      },
+      "kopia": {
+        "tytul": "Sauvegarde",
+        "opis": "Copie Excel, fichier de base de données ou sauvegarde automatique chiffrée dans le dossier de votre choix, que vous pouvez protéger par votre propre mot de passe."
       },
       "firma": {
         "tytul": "Budget familial et professionnel",
@@ -91,6 +103,10 @@
       "okresy": {
         "tytul": "Vos propres périodes",
         "opis": "La période budgétaire peut commencer le jour de la paie plutôt que le premier du mois."
+      },
+      "przyklad": {
+        "tytul": "Budget d’exemple",
+        "opis": "Découvrez tous les écrans avec des données d’exemple avant de saisir les vôtres, puis revenez à votre budget d’un seul geste."
       },
       "jezyki": {
         "tytul": "12 langues",
@@ -104,7 +120,7 @@
       },
       {
         "tytul": "Chargez votre relevé bancaire",
-        "opis": "CSV, Excel ou PDF : les catégories s’attribuent toutes seules."
+        "opis": "CSV, Excel, PDF, OFX et plus : les catégories s’attribuent toutes seules."
       },
       {
         "tytul": "Regardez votre épargne grandir",
@@ -207,7 +223,7 @@
       {
         "id": "kopie",
         "tytul": "Sauvegardes.",
-        "opis": "La sauvegarde automatique est chiffrée et n’est enregistrée que dans le dossier que vous choisissez — l’application n’a accès qu’à ce dossier. Sur un autre téléphone, elle ne s’ouvre qu’avec le code PIN défini au moment de la sauvegarde. Les copies Excel et de la base enregistrées manuellement ne sont pas chiffrées — conservez-les en lieu sûr."
+        "opis": "La sauvegarde automatique est chiffrée et n’est enregistrée que dans le dossier que vous choisissez — l’application n’a accès qu’à ce dossier. Sur un autre téléphone, elle s’ouvre avec le code PIN défini au moment de la sauvegarde, ou avec le mot de passe des sauvegardes si vous en avez défini un. Les copies Excel et de la base enregistrées manuellement ne sont pas chiffrées — conservez-les en lieu sûr."
       },
       {
         "id": "uprawnienia",
@@ -250,7 +266,10 @@
       "Photos de tickets",
       "Rapport de période en PDF",
       "Sauvegarde automatique chiffrée",
-      "Export vers Excel"
+      "Export vers Excel",
+      "Bilan de l’année en PDF",
+      "Alertes de budget",
+      "Widget sur l’écran d’accueil"
     ],
     "plik_instrukcji": "SafeBudget-Mode-d-emploi.pdf"
   },
@@ -268,11 +287,11 @@
       },
       {
         "pytanie": "De quelles banques puis-je importer des relevés ?",
-        "odpowiedz": "L’application lit les relevés aux formats CSV, Excel (XLSX) et PDF. L’aperçu de l’import vous montre tout avant l’enregistrement, et les transactions déjà importées sont ignorées. Vous pouvez aussi partager le fichier avec Safe Budget directement depuis l’application de votre banque ou le gestionnaire de fichiers. Chaque import apparaît dans la liste « Derniers imports » : vous pouvez afficher ou supprimer ses transactions (par exemple si le fichier est allé dans le mauvais budget), et la suppression peut être annulée."
+        "odpowiedz": "Des banques de nombreux pays. L’application lit les relevés CSV, TXT, Excel (XLS, XLSX), ODS et PDF ainsi que les formats bancaires standard : OFX/QFX, QIF, MT940, CAMT.053 et Norma 43. Elle reconnaît seule les colonnes de date, de montant et de libellé, d’après leurs noms dans de nombreuses langues et leur contenu. Un PDF doit provenir de la banque en ligne, pas d’un scan. L’aperçu de l’import vous montre tout avant l’enregistrement, et les transactions déjà importées sont ignorées. Vous pouvez aussi partager le fichier avec Safe Budget directement depuis l’application de votre banque ou le gestionnaire de fichiers. Chaque import apparaît dans la liste « Derniers imports » : vous pouvez afficher ou supprimer ses transactions (par exemple si le fichier est allé dans le mauvais budget), et la suppression peut être annulée."
       },
       {
         "pytanie": "Que se passe-t-il si je change de téléphone ?",
-        "odpowiedz": "Enregistrez une sauvegarde budzet_domowy.db ou activez la sauvegarde automatique chiffrée dans le dossier de votre choix (par exemple dans Google Drive). Sur le nouveau téléphone, vous la restaurez d’un seul bouton."
+        "odpowiedz": "Enregistrez une sauvegarde budzet_domowy.db ou activez la sauvegarde automatique chiffrée dans le dossier de votre choix (par exemple dans Google Drive). Sur le nouveau téléphone, vous la restaurez d’un seul bouton. La sauvegarde automatique s’y ouvre avec le code PIN en vigueur lors de son enregistrement, ou avec le mot de passe des sauvegardes si vous en avez défini un."
       },
       {
         "pytanie": "Et si j’oublie mon code PIN ?",
@@ -323,7 +342,7 @@
       },
       {
         "tytul": "6. Autorisations",
-        "tresc": "<p>L’application n’utilise ni vos contacts, ni votre position, ni l’appareil photo, ni le micro. Votre empreinte digitale et votre visage sont reconnus par le système Android — et uniquement si vous activez le déverrouillage par empreinte digitale ou visage. L’application sait seulement si la reconnaissance a réussi ; l’empreinte ou l’image de votre visage ne lui parvient jamais.</p><p>La photo d’un ticket est prise par l’application appareil photo du téléphone ou choisie dans votre galerie, toujours à votre demande. Les rappels (version Pro) sont des notifications créées par le téléphone lui-même, sans Internet. Ils nécessitent l’autorisation d’afficher des notifications, que vous pouvez retirer à tout moment dans les réglages du téléphone, et leur contenu est masqué sur l’écran de verrouillage.</p>"
+        "tresc": "<p>L’application n’utilise ni vos contacts, ni votre position, ni l’appareil photo, ni le micro. Votre empreinte digitale et votre visage sont reconnus par le système Android — et uniquement si vous activez le déverrouillage par empreinte digitale ou visage. L’application sait seulement si la reconnaissance a réussi ; l’empreinte ou l’image de votre visage ne lui parvient jamais.</p><p>La photo d’un ticket est prise par l’application appareil photo du téléphone ou choisie dans votre galerie, toujours à votre demande. Les rappels (version Pro) sont des notifications créées par le téléphone lui-même, sans Internet. Ils nécessitent l’autorisation d’afficher des notifications, que vous pouvez retirer à tout moment dans les réglages du téléphone, et leur contenu est masqué sur l’écran de verrouillage.</p><p>Les alertes de budget (version Pro) — quand les dépenses d’une catégorie atteignent 90 % du montant prévu et quand elles le dépassent — sont elles aussi créées par le téléphone lui-même, sans Internet, avec la même autorisation de notifications. Le widget sur l’écran d’accueil (version Pro) affiche sans code PIN ce qu’il reste à dépenser sur la période en cours (ou le solde de la période) ; l’application enregistre ce texte dans son propre espace de stockage sur le téléphone. Dans les Paramètres, vous pouvez masquer les montants : le widget affiche alors un cadenas et aucun montant n’est enregistré.</p>"
       },
       {
         "tytul": "7. Suppression des données",
