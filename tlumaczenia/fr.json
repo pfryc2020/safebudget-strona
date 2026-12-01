@@ -92,6 +92,10 @@
         "tytul": "Widget sur l’écran d’accueil",
         "opis": "Ce qu’il vous reste à dépenser sur la période, directement sur l’écran d’accueil ; « + » ouvre l’ajout d’une transaction. Les montants peuvent être masqués."
       },
+      "wspolny": {
+        "tytul": "Budget partagé dans le cloud",
+        "opis": "Tenez un même budget sur plusieurs téléphones, par exemple à deux. Le fichier chiffré reste dans votre cloud, et les modifications des téléphones se fusionnent toutes seules."
+      },
       "kopia": {
         "tytul": "Sauvegarde",
         "opis": "Copie Excel, fichier de base de données ou sauvegarde automatique chiffrée dans le dossier de votre choix, que vous pouvez protéger par votre propre mot de passe."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Vos propres périodes",
         "opis": "La période budgétaire peut commencer le jour de la paie plutôt que le premier du mois."
-      },
-      "przyklad": {
-        "tytul": "Budget d’exemple",
-        "opis": "Découvrez tous les écrans avec des données d’exemple avant de saisir les vôtres, puis revenez à votre budget d’un seul geste."
       },
       "jezyki": {
         "tytul": "12 langues",
@@ -178,6 +178,10 @@
         "tytul": "Sauvegarde",
         "podpis": "Excel, fichier de base de données et sauvegarde automatique chiffrée"
       },
+      "chmura": {
+        "tytul": "Budget partagé dans le cloud",
+        "podpis": "Plusieurs téléphones, un seul fichier chiffré dans votre cloud"
+      },
       "blokada": {
         "tytul": "Verrouillage par code PIN",
         "podpis": "Code PIN, empreinte digitale ou visage à chaque ouverture"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Empreinte digitale ou visage.",
         "opis": "Une fois ce déverrouillage activé, la clé des données est chiffrée avec une clé du magasin de clés sécurisé du téléphone (Android Keystore), impossible à copier hors du téléphone, et l’application ne la lit qu’après la reconnaissance de votre empreinte ou de votre visage — pour le visage, sans bouton « Confirmer » supplémentaire. Le visage fonctionne si le téléphone permet aux applications d’utiliser la reconnaissance faciale ; sinon, utilisez l’empreinte ou le code PIN. Le code PIN reste toujours disponible comme solution de secours."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Budget partagé dans le cloud.",
+        "opis": "Lorsque vous l’activez, le budget chiffré (AES-256-GCM) est enregistré dans un fichier du cloud que vous choisissez (par ex. dans Google Drive), et l’application du cloud le transfère entre les téléphones — Safe Budget ne se connecte à aucun serveur. La clé de ce fichier est protégée par le mot de passe du budget partagé (PBKDF2-SHA-256, 600&nbsp;000 itérations) — sans lui, personne ne peut lire les données, pas même le fournisseur du cloud."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Photos de tickets",
       "Rapport de période en PDF",
       "Sauvegarde automatique chiffrée",
+      "Budget partagé dans le cloud",
       "Export vers Excel",
       "Bilan de l’année en PDF",
       "Alertes de budget",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "L’application nécessite-t-elle un compte ou Internet ?",
-        "odpowiedz": "Non. Safe Budget fonctionne entièrement hors ligne et n’a aucun compte. Vos données n’arrivent jamais sur un serveur de l’auteur."
+        "odpowiedz": "Non. Safe Budget fonctionne entièrement hors ligne et n’a aucun compte. Vos données n’arrivent jamais sur un serveur de l’auteur. Internet n’est nécessaire que pour acheter la version Pro et pour le budget partagé dans le cloud, si vous l’activez : le fichier est alors transféré par l’application de votre cloud."
       },
       {
         "pytanie": "Puis-je d’abord voir comment fonctionne l’application ?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "Que se passe-t-il si je change de téléphone ?",
         "odpowiedz": "Enregistrez une sauvegarde budzet_domowy.db ou activez la sauvegarde automatique chiffrée dans le dossier de votre choix (par exemple dans Google Drive). Sur le nouveau téléphone, vous la restaurez d’un seul bouton. La sauvegarde automatique s’y ouvre avec le code PIN en vigueur lors de son enregistrement, ou avec le mot de passe des sauvegardes si vous en avez défini un."
+      },
+      {
+        "pytanie": "Puis-je tenir un budget à plusieurs, sur plusieurs téléphones ?",
+        "odpowiedz": "Oui, dans la version Pro : Plus → Paramètres → Budget partagé dans le cloud. Tous les téléphones utilisent un seul fichier chiffré dans votre cloud (par exemple Google Drive, OneDrive, Dropbox), et les modifications de plusieurs téléphones se fusionnent toutes seules. Seul le mot de passe du budget partagé ouvre le fichier : sans lui, personne ne peut le lire, pas même le fournisseur du cloud. Chaque téléphone garde son propre code PIN."
       },
       {
         "pytanie": "Et si j’oublie mon code PIN ?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Quand les données quittent le téléphone",
-        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr. La sauvegarde de la base de données contient aussi les photos de tickets.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez. Une photo de ticket enregistrée avec le bouton « Enregistrer sur le téléphone » va dans la galerie du téléphone, dans l’album Safe Budget, sous forme de fichier ordinaire non chiffré.</p>"
+        "tresc": "<p>Uniquement lorsque vous le faites vous-même : en partageant un fichier de sauvegarde (par exemple par e-mail ou dans le cloud) ou en choisissant un dossier pour la sauvegarde automatique (par exemple dans Google Drive). La sauvegarde automatique est chiffrée ; les sauvegardes Excel et de la base de données enregistrées manuellement ne le sont pas — conservez-les en lieu sûr. La sauvegarde de la base de données contient aussi les photos de tickets.</p><p>Il en va de même pour le rapport PDF : vous l’enregistrez ou le partagez uniquement si vous le décidez. Une photo de ticket enregistrée avec le bouton « Enregistrer sur le téléphone » va dans la galerie du téléphone, dans l’album Safe Budget, sous forme de fichier ordinaire non chiffré.</p><p><b>Budget partagé dans le cloud (version Pro).</b> Lorsque vous l’activez, l’application enregistre le budget chiffré (AES-256-GCM, photos de tickets comprises) dans un seul fichier que vous choisissez dans votre cloud (par exemple Google Drive, OneDrive ou Dropbox), et le lit pour charger les modifications faites sur les autres téléphones. Le fichier est transféré entre les téléphones par l’application de ce cloud, selon les conditions de son fournisseur ; Safe Budget ne se connecte à aucun serveur. La clé du fichier est protégée par le mot de passe du budget partagé, que l’application n’enregistre pas ; sans lui, personne ne peut lire les données, pas même le fournisseur du cloud. Seules les informations techniques nécessaires à la synchronisation ne sont pas chiffrées : le type de budget, la version du fichier, le nom du téléphone qui l’a enregistré et l’heure de l’enregistrement. Déconnecter un téléphone met fin à l’accès de l’application au fichier ; vous supprimez le fichier lui-même dans votre cloud.</p>"
       },
       {
         "tytul": "5. Google Play Store : achats et évaluation",

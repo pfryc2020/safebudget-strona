@@ -92,6 +92,10 @@
         "tytul": "Widget en la pantalla de inicio",
         "opis": "Cuánto te queda por gastar en el periodo, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
       },
+      "wspolny": {
+        "tytul": "Presupuesto compartido en la nube",
+        "opis": "Lleva un mismo presupuesto en varios teléfonos, por ejemplo en pareja. El archivo cifrado está en tu nube y los cambios de los teléfonos se combinan solos."
+      },
       "kopia": {
         "tytul": "Copia de seguridad",
         "opis": "Copia en Excel, archivo de base de datos o copia automática cifrada en la carpeta que elijas, que puedes proteger con tu propia contraseña."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Periodos a tu medida",
         "opis": "El periodo de presupuesto puede empezar el día de cobro en lugar del primer día del mes."
-      },
-      "przyklad": {
-        "tytul": "Presupuesto de ejemplo",
-        "opis": "Mira todas las pantallas con datos de ejemplo antes de introducir los tuyos y vuelve a tu presupuesto con un toque."
       },
       "jezyki": {
         "tytul": "12 idiomas",
@@ -178,6 +178,10 @@
         "tytul": "Copia de seguridad",
         "podpis": "Excel, archivo de base de datos y copia automática cifrada"
       },
+      "chmura": {
+        "tytul": "Presupuesto compartido en la nube",
+        "podpis": "Varios teléfonos, un solo archivo cifrado en tu nube"
+      },
       "blokada": {
         "tytul": "Bloqueo con PIN",
         "podpis": "PIN, huella dactilar o rostro cada vez que abres la app"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Huella dactilar o rostro.",
         "opis": "Al activar este desbloqueo, la clave de los datos se cifra con una clave del almacén de claves seguro del teléfono (Android Keystore), que no se puede copiar fuera del teléfono, y la aplicación solo la lee cuando se reconoce tu huella o tu rostro; con el rostro, sin botón «Confirmar» adicional. El rostro funciona si el teléfono permite a las aplicaciones usar el reconocimiento facial; si no, usa la huella o el PIN. El PIN siempre queda como método alternativo de desbloqueo."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Presupuesto compartido en la nube.",
+        "opis": "Al activarlo, el presupuesto cifrado (AES-256-GCM) se guarda en un archivo de la nube que tú eliges (p. ej., en Google Drive) y la aplicación de la nube lo transfiere entre los teléfonos; Safe Budget no se conecta a ningún servidor. La clave de este archivo está protegida por la contraseña del presupuesto compartido (PBKDF2-SHA-256, 600&nbsp;000 iteraciones): sin ella nadie puede leer los datos, ni siquiera el proveedor de la nube."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Fotos de tiques",
       "Informe del periodo en PDF",
       "Copia automática cifrada",
+      "Presupuesto compartido en la nube",
       "Exportar a Excel",
       "Resumen del año en PDF",
       "Avisos del plan",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "¿La app necesita una cuenta o internet?",
-        "odpowiedz": "No. Safe Budget funciona totalmente sin conexión y no tiene cuentas. Tus datos nunca llegan a un servidor del autor."
+        "odpowiedz": "No. Safe Budget funciona totalmente sin conexión y no tiene cuentas. Tus datos nunca llegan a un servidor del autor. Internet solo hace falta para comprar la versión Pro y para el presupuesto compartido en la nube, si lo activas: el archivo lo transfiere entonces la app de tu nube."
       },
       {
         "pytanie": "¿Puedo ver primero cómo funciona la app?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "¿Qué pasa si cambio de teléfono?",
         "odpowiedz": "Guarda una copia budzet_domowy.db o activa la copia automática cifrada en la carpeta que elijas (por ejemplo, en Google Drive). En el teléfono nuevo la restauras con un solo botón. Allí la copia automática se abre con el PIN que tenías al guardarla o con la contraseña de las copias, si la has configurado."
+      },
+      {
+        "pytanie": "¿Puedo llevar un presupuesto con mi familia en varios teléfonos?",
+        "odpowiedz": "Sí, en la versión Pro: Más → Ajustes → Presupuesto compartido en la nube. Todos los teléfonos usan un único archivo cifrado en tu nube (por ejemplo, Google Drive, OneDrive o Dropbox) y los cambios de varios teléfonos se combinan solos. Solo la contraseña del presupuesto compartido abre el archivo: sin ella nadie puede leerlo, ni siquiera el proveedor de la nube. Cada teléfono conserva su propio PIN."
       },
       {
         "pytanie": "¿Y si olvido el PIN?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Cuándo salen los datos del teléfono",
-        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides. La foto de un tique guardada con el botón «Guardar en el teléfono» va a la galería del teléfono, al álbum Safe Budget, como un archivo normal sin cifrar.</p>"
+        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides. La foto de un tique guardada con el botón «Guardar en el teléfono» va a la galería del teléfono, al álbum Safe Budget, como un archivo normal sin cifrar.</p><p><b>Presupuesto compartido en la nube (versión Pro).</b> Cuando lo activas, la app guarda el presupuesto cifrado (AES-256-GCM, con las fotos de los tiques) en un único archivo que eliges en tu nube (por ejemplo, Google Drive, OneDrive o Dropbox) y lo lee para cargar los cambios hechos en otros teléfonos. El archivo lo transfiere entre los teléfonos la app de esa nube, según las condiciones de su proveedor; Safe Budget no se conecta a ningún servidor. La clave del archivo está protegida por la contraseña del presupuesto compartido, que la app no guarda; sin ella nadie puede leer los datos, ni siquiera el proveedor de la nube. Solo quedan sin cifrar los datos técnicos necesarios para sincronizar: el tipo de presupuesto, la versión del archivo, el nombre del teléfono que lo guardó y la hora en que se guardó. Desconectar un teléfono pone fin al acceso de la app al archivo; el archivo en sí lo eliminas en tu nube.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras y valoración",

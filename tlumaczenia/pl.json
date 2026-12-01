@@ -92,6 +92,10 @@
         "tytul": "Widżet na ekranie głównym",
         "opis": "Ile zostało do wydania w tym okresie — widać od razu na ekranie głównym, a „+” otwiera dodawanie transakcji. Kwoty możesz ukryć."
       },
+      "wspolny": {
+        "tytul": "Wspólny budżet w chmurze",
+        "opis": "Prowadź jeden budżet na kilku telefonach — np. we dwoje. Zaszyfrowany plik leży w Twojej chmurze, a zmiany z telefonów łączą się same."
+      },
       "kopia": {
         "tytul": "Kopia zapasowa",
         "opis": "Kopia Excel, plik bazy albo szyfrowana kopia automatyczna do wybranego folderu, którą możesz chronić własnym hasłem."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Własne okresy",
         "opis": "Okres rozliczeniowy może zaczynać się w dniu wypłaty, a nie pierwszego dnia miesiąca."
-      },
-      "przyklad": {
-        "tytul": "Przykładowy budżet",
-        "opis": "Zobacz wszystkie ekrany na przykładowych danych, zanim wpiszesz swoje — a potem jednym dotknięciem wróć do swojego budżetu."
       },
       "jezyki": {
         "tytul": "12 języków",
@@ -178,6 +178,10 @@
         "tytul": "Kopia zapasowa",
         "podpis": "Excel, plik bazy i szyfrowana kopia automatyczna"
       },
+      "chmura": {
+        "tytul": "Wspólny budżet w chmurze",
+        "podpis": "Kilka telefonów, jeden zaszyfrowany plik w Twojej chmurze"
+      },
       "blokada": {
         "tytul": "Blokada PIN-em",
         "podpis": "PIN, odcisk palca lub twarz przy każdym uruchomieniu"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Odcisk palca lub twarz.",
         "opis": "Gdy włączysz to odblokowanie, klucz do danych jest zaszyfrowany kluczem z bezpiecznego magazynu kluczy telefonu (Android Keystore), którego nie da się z telefonu skopiować, a aplikacja odczytuje go dopiero po rozpoznaniu odcisku palca albo twarzy — przy twarzy bez dodatkowego przycisku „Potwierdź”. Twarz działa, jeśli telefon pozwala aplikacjom korzystać z rozpoznawania twarzy; jeśli nie, użyj odcisku palca albo PIN-u. PIN zawsze pozostaje zapasowym sposobem odblokowania."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Wspólny budżet w chmurze.",
+        "opis": "Gdy go włączysz, zaszyfrowany budżet (AES-256-GCM) trafia do jednego pliku w chmurze, który wskażesz (np. w Dysku Google), a między telefonami przesyła go aplikacja tej chmury — Safe Budget nie łączy się z żadnym serwerem. Klucz do tego pliku chroni hasło wspólnego budżetu (PBKDF2-SHA-256, 600&nbsp;000 powtórzeń) — bez niego nikt nie odczyta danych, także dostawca chmury."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Zdjęcia paragonów",
       "Raport okresu w PDF",
       "Kopia automatyczna szyfrowana",
+      "Wspólny budżet w chmurze",
       "Eksport do Excela",
       "Podsumowanie roku w PDF",
       "Powiadomienia o planie",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "Czy aplikacja wymaga konta lub internetu?",
-        "odpowiedz": "Nie. Safe Budget działa w pełni offline i nie ma żadnych kont. Twoje dane nigdy nie trafiają na serwer autora."
+        "odpowiedz": "Nie. Safe Budget działa w pełni offline i nie ma żadnych kont. Twoje dane nigdy nie trafiają na serwer autora. Internet jest potrzebny tylko do zakupu wersji Pro oraz do wspólnego budżetu w chmurze, jeśli go włączysz — plik przesyła wtedy aplikacja Twojej chmury."
       },
       {
         "pytanie": "Czy mogę najpierw zobaczyć, jak działa aplikacja?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "Co się stanie, gdy zmienię telefon?",
         "odpowiedz": "Zapisz kopię budzet_domowy.db albo włącz szyfrowaną kopię automatyczną do wybranego folderu (np. w Dysku Google). Na nowym telefonie wczytasz ją jednym przyciskiem. Kopię automatyczną otworzysz tam PIN-em z chwili jej zapisu albo hasłem do kopii, jeśli je ustawisz."
+      },
+      {
+        "pytanie": "Czy mogę prowadzić budżet razem z bliskimi na kilku telefonach?",
+        "odpowiedz": "Tak, w wersji Pro: Więcej → Ustawienia → Wspólny budżet w chmurze. Wszystkie telefony korzystają z jednego zaszyfrowanego pliku w Twojej chmurze (np. Dysk Google, OneDrive, Dropbox), a zmiany z kilku telefonów łączą się same. Plik otwiera tylko hasło wspólnego budżetu — bez niego nikt go nie odczyta, także dostawca chmury. Każdy telefon ma własny PIN."
       },
       {
         "pytanie": "Co jeśli zapomnę PIN?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Kiedy dane opuszczają telefon",
-        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu. Kopia pliku bazy zawiera także zdjęcia paragonów.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie. Zdjęcie paragonu zapisane przyciskiem „Zapisz w telefonie” trafia do galerii telefonu, do albumu Safe Budget, jako zwykły, niezaszyfrowany plik.</p>"
+        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu. Kopia pliku bazy zawiera także zdjęcia paragonów.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie. Zdjęcie paragonu zapisane przyciskiem „Zapisz w telefonie” trafia do galerii telefonu, do albumu Safe Budget, jako zwykły, niezaszyfrowany plik.</p><p><b>Wspólny budżet w chmurze (wersja Pro).</b> Gdy go włączysz, aplikacja zapisuje zaszyfrowany budżet (AES-256-GCM, razem ze zdjęciami paragonów) w jednym pliku, który wskażesz w swojej chmurze (np. w Dysku Google, OneDrive albo Dropboxie), i odczytuje go, żeby wczytać zmiany z innych telefonów. Plik między telefonami przesyła aplikacja tej chmury, na zasadach jej dostawcy — Safe Budget nie łączy się z żadnym serwerem. Klucz do pliku chroni hasło wspólnego budżetu, którego aplikacja nie zapisuje; bez niego nikt nie odczyta danych, także dostawca chmury. Jawne są tylko informacje techniczne potrzebne do synchronizacji: rodzaj budżetu, wersja pliku, nazwa telefonu, który go zapisał, i czas zapisu. Odłączenie telefonu kończy dostęp aplikacji do pliku; sam plik usuwasz w swojej chmurze.</p>"
       },
       {
         "tytul": "5. Sklep Google Play: zakupy i ocena",

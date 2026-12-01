@@ -92,6 +92,10 @@
         "tytul": "Widget nella schermata Home",
         "opis": "Quanto ti resta da spendere nel periodo, direttamente nella schermata Home; «+» apre una nuova transazione. Puoi nascondere gli importi."
       },
+      "wspolny": {
+        "tytul": "Budget condiviso nel cloud",
+        "opis": "Gestisci un unico budget su più telefoni, ad esempio in coppia. Il file cifrato resta nel tuo cloud e le modifiche dei telefoni si uniscono da sole."
+      },
       "kopia": {
         "tytul": "Backup",
         "opis": "Copia Excel, file del database o backup automatico cifrato in una cartella a tua scelta, che puoi proteggere con una tua password."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Periodi su misura",
         "opis": "Il periodo di bilancio può iniziare il giorno dello stipendio invece che il primo del mese."
-      },
-      "przyklad": {
-        "tytul": "Budget di esempio",
-        "opis": "Guarda tutte le schermate con dati di esempio prima di inserire i tuoi, poi torna al tuo budget con un tocco."
       },
       "jezyki": {
         "tytul": "12 lingue",
@@ -178,6 +178,10 @@
         "tytul": "Backup",
         "podpis": "Excel, file del database e backup automatico cifrato"
       },
+      "chmura": {
+        "tytul": "Budget condiviso nel cloud",
+        "podpis": "Più telefoni, un solo file cifrato nel tuo cloud"
+      },
       "blokada": {
         "tytul": "Blocco con PIN",
         "podpis": "PIN, impronta digitale o volto a ogni avvio"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Impronta digitale o volto.",
         "opis": "Quando attivi questo sblocco, la chiave dei dati viene cifrata con una chiave dell’archivio sicuro delle chiavi del telefono (Android Keystore), che non può essere copiata fuori dal telefono, e l’app la legge solo dopo il riconoscimento dell’impronta o del volto; con il volto, senza un ulteriore pulsante «Conferma». Il volto funziona se il telefono consente alle app di usare il riconoscimento facciale; altrimenti usa l’impronta o il PIN. Il PIN resta sempre disponibile come metodo di riserva."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Budget condiviso nel cloud.",
+        "opis": "Quando lo attivi, il budget cifrato (AES-256-GCM) viene salvato in un file del cloud che scegli tu (ad es. in Google Drive) e l’app del cloud lo trasferisce tra i telefoni: Safe Budget non si collega a nessun server. La chiave di questo file è protetta dalla password del budget condiviso (PBKDF2-SHA-256, 600.000 iterazioni): senza di essa nessuno può leggere i dati, nemmeno il fornitore del cloud."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Foto degli scontrini",
       "Report del periodo in PDF",
       "Backup automatico cifrato",
+      "Budget condiviso nel cloud",
       "Esporta in Excel",
       "Riepilogo dell’anno in PDF",
       "Avvisi sul budget",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "L’app richiede un account o internet?",
-        "odpowiedz": "No. Safe Budget funziona completamente offline e non ha account. I tuoi dati non arrivano mai su un server dell’autore."
+        "odpowiedz": "No. Safe Budget funziona completamente offline e non ha account. I tuoi dati non arrivano mai su un server dell’autore. Internet serve solo per acquistare la versione Pro e per il budget condiviso nel cloud, se lo attivi: il file viene poi trasferito dall’app del tuo cloud."
       },
       {
         "pytanie": "Posso prima vedere come funziona l’app?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "Cosa succede se cambio telefono?",
         "odpowiedz": "Salva un backup budzet_domowy.db oppure attiva il backup automatico cifrato in una cartella a tua scelta (ad esempio su Google Drive). Sul nuovo telefono lo ripristini con un solo pulsante. Lì il backup automatico si apre con il PIN impostato al momento del salvataggio o con la password dei backup, se l’hai impostata."
+      },
+      {
+        "pytanie": "Posso gestire un budget con la famiglia su più telefoni?",
+        "odpowiedz": "Sì, nella versione Pro: Altro → Impostazioni → Budget condiviso nel cloud. Tutti i telefoni usano un unico file cifrato nel tuo cloud (ad esempio Google Drive, OneDrive, Dropbox) e le modifiche di più telefoni si uniscono da sole. Solo la password del budget condiviso apre il file: senza di essa nessuno può leggerlo, nemmeno il fornitore del cloud. Ogni telefono mantiene il proprio PIN."
       },
       {
         "pytanie": "E se dimentico il PIN?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Quando i dati lasciano il telefono",
-        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu. La foto di uno scontrino salvata con il pulsante «Salva sul telefono» finisce nella galleria del telefono, nell’album Safe Budget, come normale file non cifrato.</p>"
+        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu. La foto di uno scontrino salvata con il pulsante «Salva sul telefono» finisce nella galleria del telefono, nell’album Safe Budget, come normale file non cifrato.</p><p><b>Budget condiviso nel cloud (versione Pro).</b> Quando lo attivi, l’app salva il budget cifrato (AES-256-GCM, foto degli scontrini comprese) in un unico file che scegli nel tuo cloud (ad esempio Google Drive, OneDrive o Dropbox) e lo legge per caricare le modifiche fatte sugli altri telefoni. Il file viene trasferito tra i telefoni dall’app di quel cloud, alle condizioni del suo fornitore: Safe Budget non si collega ad alcun server. La chiave del file è protetta dalla password del budget condiviso, che l’app non salva; senza di essa nessuno può leggere i dati, nemmeno il fornitore del cloud. Restano in chiaro solo le informazioni tecniche necessarie alla sincronizzazione: il tipo di budget, la versione del file, il nome del telefono che l’ha salvato e l’ora del salvataggio. Scollegare un telefono pone fine all’accesso dell’app al file; il file stesso lo elimini nel tuo cloud.</p>"
       },
       {
         "tytul": "5. Google Play Store: acquisti e valutazione",

@@ -92,6 +92,10 @@
         "tytul": "Widget na tela inicial",
         "opis": "Quanto ainda dá para gastar no período, direto na tela inicial; “+” abre uma nova transação. Você pode ocultar os valores."
       },
+      "wspolny": {
+        "tytul": "Orçamento compartilhado na nuvem",
+        "opis": "Mantenha um só orçamento em vários celulares — por exemplo, a dois. O arquivo criptografado fica na sua nuvem, e as alterações dos celulares se juntam sozinhas."
+      },
       "kopia": {
         "tytul": "Backup",
         "opis": "Cópia em Excel, arquivo de banco de dados ou backup automático criptografado na pasta que você escolher, que você pode proteger com sua própria senha."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Períodos do seu jeito",
         "opis": "O período de apuração pode começar no dia do pagamento, e não no primeiro dia do mês."
-      },
-      "przyklad": {
-        "tytul": "Orçamento de exemplo",
-        "opis": "Veja todas as telas com dados de exemplo antes de inserir os seus — depois volte ao seu orçamento com um toque."
       },
       "jezyki": {
         "tytul": "12 idiomas",
@@ -178,6 +178,10 @@
         "tytul": "Backup",
         "podpis": "Excel, arquivo de banco de dados e backup automático criptografado"
       },
+      "chmura": {
+        "tytul": "Orçamento compartilhado na nuvem",
+        "podpis": "Vários celulares, um só arquivo criptografado na sua nuvem"
+      },
       "blokada": {
         "tytul": "Bloqueio por PIN",
         "podpis": "PIN, impressão digital ou rosto sempre que o app é aberto"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Impressão digital ou rosto.",
         "opis": "Ao ativar esse desbloqueio, a chave dos dados é criptografada com uma chave do armazenamento seguro de chaves do celular (Android Keystore), que não pode ser copiada para fora do celular, e o app só a lê depois que a sua digital ou o seu rosto são reconhecidos — com o rosto, sem botão “Confirmar” adicional. O rosto funciona se o celular permitir que os apps usem o reconhecimento facial; caso contrário, use a digital ou o PIN. O PIN continua sempre como forma alternativa de desbloqueio."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Orçamento compartilhado na nuvem.",
+        "opis": "Ao ativá-lo, o orçamento criptografado (AES-256-GCM) vai para um arquivo na nuvem que você escolher (por exemplo, no Google Drive), e o aplicativo da nuvem o transfere entre os celulares — o Safe Budget não se conecta a nenhum servidor. A chave desse arquivo é protegida pela senha do orçamento compartilhado (PBKDF2-SHA-256, 600.000 iterações) — sem ela ninguém consegue ler os dados, nem o provedor da nuvem."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Fotos de cupons",
       "Relatório do período em PDF",
       "Backup automático criptografado",
+      "Orçamento compartilhado na nuvem",
       "Exportar para Excel",
       "Resumo do ano em PDF",
       "Alertas da previsão",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "O app precisa de conta ou de internet?",
-        "odpowiedz": "Não. O Safe Budget funciona totalmente offline e não tem contas. Seus dados nunca chegam a um servidor do autor."
+        "odpowiedz": "Não. O Safe Budget funciona totalmente offline e não tem contas. Seus dados nunca chegam a um servidor do autor. A internet só é necessária para comprar a versão Pro e para o orçamento compartilhado na nuvem, se você ativá-lo — o arquivo é então transferido pelo app da sua nuvem."
       },
       {
         "pytanie": "Posso ver primeiro como o app funciona?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "O que acontece se eu trocar de celular?",
         "odpowiedz": "Salve um backup budzet_domowy.db ou ative o backup automático criptografado em uma pasta de sua escolha (por exemplo, no Google Drive). No celular novo, você o restaura com um só botão. Lá, o backup automático abre com o PIN definido quando ele foi salvo ou com a senha dos backups, se você tiver definido uma."
+      },
+      {
+        "pytanie": "Posso controlar um orçamento com a família em vários celulares?",
+        "odpowiedz": "Sim, na versão Pro: Mais → Configurações → Orçamento compartilhado na nuvem. Todos os celulares usam um único arquivo criptografado na sua nuvem (por exemplo, Google Drive, OneDrive, Dropbox), e as alterações de vários celulares se juntam sozinhas. Só a senha do orçamento compartilhado abre o arquivo — sem ela, ninguém consegue lê-lo, nem o provedor da nuvem. Cada celular mantém o próprio PIN."
       },
       {
         "pytanie": "E se eu esquecer o PIN?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Quando os dados saem do celular",
-        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser. A foto de um cupom salva com o botão “Salvar no celular” vai para a galeria do celular, no álbum Safe Budget, como um arquivo comum, sem criptografia.</p>"
+        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser. A foto de um cupom salva com o botão “Salvar no celular” vai para a galeria do celular, no álbum Safe Budget, como um arquivo comum, sem criptografia.</p><p><b>Orçamento compartilhado na nuvem (versão Pro).</b> Quando você o ativa, o app salva o orçamento criptografado (AES-256-GCM, incluindo as fotos de cupons) em um único arquivo que você escolhe na sua nuvem (por exemplo, Google Drive, OneDrive ou Dropbox) e o lê para carregar as alterações feitas em outros celulares. O arquivo é transferido entre os celulares pelo app dessa nuvem, nos termos do provedor — o Safe Budget não se conecta a nenhum servidor. A chave do arquivo é protegida pela senha do orçamento compartilhado, que o app não guarda; sem ela, ninguém consegue ler os dados, nem o provedor da nuvem. Ficam sem criptografia apenas as informações técnicas necessárias para a sincronização: o tipo de orçamento, a versão do arquivo, o nome do celular que o salvou e a hora em que foi salvo. Desconectar um celular encerra o acesso do app ao arquivo; o arquivo em si você exclui na sua nuvem.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras e avaliação",

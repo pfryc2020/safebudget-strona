@@ -92,6 +92,10 @@
         "tytul": "Widget di layar utama",
         "opis": "Sisa yang bisa dibelanjakan periode ini langsung terlihat di layar utama, dan “+” membuka transaksi baru. Jumlahnya bisa disembunyikan."
       },
+      "wspolny": {
+        "tytul": "Anggaran bersama di cloud",
+        "opis": "Kelola satu anggaran di beberapa ponsel — misalnya berdua. Berkas terenkripsi tersimpan di cloud Anda, dan perubahan dari ponsel-ponsel digabungkan otomatis."
+      },
       "kopia": {
         "tytul": "Cadangan",
         "opis": "Salinan Excel, berkas basis data, atau cadangan otomatis terenkripsi ke folder pilihan Anda, yang bisa Anda lindungi dengan kata sandi sendiri."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Periode sesuai kebutuhan",
         "opis": "Periode anggaran bisa dimulai pada hari gajian, bukan pada tanggal 1 setiap bulan."
-      },
-      "przyklad": {
-        "tytul": "Anggaran contoh",
-        "opis": "Lihat semua layar dengan data contoh sebelum memasukkan data Anda — lalu kembali ke anggaran Anda dengan satu ketukan."
       },
       "jezyki": {
         "tytul": "12 bahasa",
@@ -178,6 +178,10 @@
         "tytul": "Cadangan",
         "podpis": "Excel, berkas basis data, dan cadangan otomatis terenkripsi"
       },
+      "chmura": {
+        "tytul": "Anggaran bersama di cloud",
+        "podpis": "Beberapa ponsel, satu berkas terenkripsi di cloud Anda"
+      },
       "blokada": {
         "tytul": "Kunci PIN",
         "podpis": "PIN, sidik jari, atau wajah setiap kali aplikasi dibuka"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Sidik jari atau wajah.",
         "opis": "Jika cara buka kunci ini diaktifkan, kunci data dienkripsi dengan kunci dari penyimpanan kunci aman ponsel (Android Keystore) yang tidak dapat disalin keluar dari ponsel, dan aplikasi baru membacanya setelah sidik jari atau wajah Anda dikenali — untuk wajah tanpa tombol “Konfirmasi” tambahan. Wajah berfungsi jika ponsel mengizinkan aplikasi memakai pengenalan wajah; jika tidak, gunakan sidik jari atau PIN. PIN selalu tersedia sebagai cara cadangan untuk membuka kunci."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Anggaran bersama di cloud.",
+        "opis": "Saat diaktifkan, anggaran terenkripsi (AES-256-GCM) disimpan di satu berkas di cloud yang Anda pilih (mis. di Google Drive), dan aplikasi cloud mengirimkannya antarponsel — Safe Budget tidak terhubung ke server mana pun. Kunci berkas ini dilindungi kata sandi anggaran bersama (PBKDF2-SHA-256, 600.000 iterasi) — tanpanya tidak ada yang bisa membaca data, termasuk penyedia cloud."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Foto struk",
       "Laporan periode dalam PDF",
       "Cadangan otomatis terenkripsi",
+      "Anggaran bersama di cloud",
       "Ekspor ke Excel",
       "Ringkasan tahun dalam PDF",
       "Notifikasi rencana",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "Apakah aplikasi ini memerlukan akun atau internet?",
-        "odpowiedz": "Tidak. Safe Budget bekerja sepenuhnya offline dan tidak memiliki akun. Data Anda tidak pernah sampai ke server milik pembuatnya."
+        "odpowiedz": "Tidak. Safe Budget bekerja sepenuhnya offline dan tidak memiliki akun. Data Anda tidak pernah sampai ke server milik pembuatnya. Internet hanya diperlukan untuk membeli versi Pro dan untuk anggaran bersama di cloud, jika Anda mengaktifkannya — berkasnya lalu dikirim oleh aplikasi cloud Anda."
       },
       {
         "pytanie": "Bisakah saya melihat cara kerja aplikasi terlebih dahulu?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "Bagaimana jika saya ganti ponsel?",
         "odpowiedz": "Simpan cadangan budzet_domowy.db atau aktifkan cadangan otomatis terenkripsi ke folder pilihan Anda (misalnya di Google Drive). Di ponsel baru, Anda memulihkannya dengan satu tombol. Di sana, cadangan otomatis dibuka dengan PIN yang berlaku saat cadangan disimpan, atau dengan kata sandi cadangan jika Anda membuatnya."
+      },
+      {
+        "pytanie": "Bisakah saya mengelola anggaran bersama keluarga di beberapa ponsel?",
+        "odpowiedz": "Bisa, di versi Pro: Lainnya → Pengaturan → Anggaran bersama di cloud. Semua ponsel memakai satu berkas terenkripsi di cloud Anda (misalnya Google Drive, OneDrive, Dropbox), dan perubahan dari beberapa ponsel digabungkan otomatis. Hanya kata sandi anggaran bersama yang bisa membuka berkas itu — tanpanya tidak ada yang bisa membacanya, termasuk penyedia cloud. Setiap ponsel tetap punya PIN sendiri."
       },
       {
         "pytanie": "Bagaimana jika saya lupa PIN?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Kapan data meninggalkan ponsel",
-        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman. Cadangan berkas basis data juga berisi foto struk.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan. Foto struk yang disimpan dengan tombol “Simpan di ponsel” masuk ke galeri ponsel, di album Safe Budget, sebagai berkas biasa yang tidak terenkripsi.</p>"
+        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman. Cadangan berkas basis data juga berisi foto struk.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan. Foto struk yang disimpan dengan tombol “Simpan di ponsel” masuk ke galeri ponsel, di album Safe Budget, sebagai berkas biasa yang tidak terenkripsi.</p><p><b>Anggaran bersama di cloud (versi Pro).</b> Jika Anda mengaktifkannya, aplikasi menyimpan anggaran terenkripsi (AES-256-GCM, termasuk foto struk) dalam satu berkas yang Anda pilih di cloud Anda (misalnya Google Drive, OneDrive, atau Dropbox), dan membacanya untuk memuat perubahan dari ponsel lain. Berkas dipindahkan antarponsel oleh aplikasi cloud tersebut, sesuai ketentuan penyedianya — Safe Budget tidak terhubung ke server mana pun. Kunci berkas dilindungi kata sandi anggaran bersama, yang tidak disimpan oleh aplikasi; tanpanya tidak ada yang bisa membaca data, termasuk penyedia cloud. Yang tidak terenkripsi hanyalah informasi teknis yang diperlukan untuk sinkronisasi: jenis anggaran, versi berkas, nama ponsel yang menyimpannya, dan waktu penyimpanan. Memutuskan sambungan ponsel mengakhiri akses aplikasi ke berkas; berkas itu sendiri Anda hapus di cloud Anda.</p>"
       },
       {
         "tytul": "5. Google Play Store: pembelian dan penilaian",

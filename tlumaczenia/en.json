@@ -92,6 +92,10 @@
         "tytul": "Home screen widget",
         "opis": "How much is left to spend this period — right on your home screen, and “+” opens a new transaction. You can hide the amounts."
       },
+      "wspolny": {
+        "tytul": "Shared budget in the cloud",
+        "opis": "Run one budget on several phones — e.g. as a couple. The encrypted file sits in your own cloud storage, and changes from the phones merge on their own."
+      },
       "kopia": {
         "tytul": "Backup",
         "opis": "An Excel copy, a database file or an encrypted automatic backup to a folder you choose, which you can protect with your own password."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Your own periods",
         "opis": "A budget period can start on payday instead of the first day of the month."
-      },
-      "przyklad": {
-        "tytul": "Sample budget",
-        "opis": "See every screen with sample data before you enter your own — then go back to your budget with a single tap."
       },
       "jezyki": {
         "tytul": "12 languages",
@@ -178,6 +178,10 @@
         "tytul": "Backup",
         "podpis": "Excel, database file and encrypted automatic backup"
       },
+      "chmura": {
+        "tytul": "Shared budget in the cloud",
+        "podpis": "Several phones, one encrypted file in your cloud"
+      },
       "blokada": {
         "tytul": "PIN lock",
         "podpis": "PIN, fingerprint or face every time you open the app"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Fingerprint or face.",
         "opis": "When you turn this unlock on, the data key is encrypted with a key from the phone’s secure key store (Android Keystore) that cannot be copied off the phone, and the app reads it only after your fingerprint or face is recognized — with face, there is no extra “Confirm” button. Face works if the phone lets apps use face recognition; if not, use your fingerprint or PIN. The PIN always remains available as a fallback."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Shared budget in the cloud.",
+        "opis": "When you turn it on, the encrypted budget (AES-256-GCM) goes to one file in the cloud that you choose (e.g. in Google Drive), and the cloud app transfers it between the phones — Safe Budget does not connect to any server. The key to this file is protected by the shared budget password (PBKDF2-SHA-256, 600,000 iterations) — without it no one can read the data, not even the cloud provider."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Receipt photos",
       "Period report as PDF",
       "Encrypted automatic backup",
+      "Shared budget in the cloud",
       "Export to Excel",
       "Year summary as PDF",
       "Plan alerts",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "Does the app need an account or the internet?",
-        "odpowiedz": "No. Safe Budget works fully offline and has no accounts at all. Your data never reaches the author's server."
+        "odpowiedz": "No. Safe Budget works fully offline and has no accounts at all. Your data never reaches the author's server. The internet is needed only to buy the Pro version and for the shared budget in the cloud, if you turn it on — the file is then transferred by your cloud app."
       },
       {
         "pytanie": "Can I see how the app works first?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "What happens when I change phones?",
         "odpowiedz": "Save a budzet_domowy.db backup or turn on the encrypted automatic backup to a folder of your choice (e.g. in Google Drive). On the new phone you restore it with a single button. There, the automatic backup opens with the PIN set when it was saved, or with your backup password if you set one."
+      },
+      {
+        "pytanie": "Can I share a budget with my family on several phones?",
+        "odpowiedz": "Yes, in the Pro version: More → Settings → Shared budget in the cloud. All phones use one encrypted file in your cloud storage (e.g. Google Drive, OneDrive, Dropbox), and changes from several phones merge on their own. Only the shared budget password opens the file — without it no one can read it, not even the cloud provider. Each phone keeps its own PIN."
       },
       {
         "pytanie": "What if I forget my PIN?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. When data leaves the phone",
-        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to. A receipt photo saved with the “Save to phone” button goes to your phone’s gallery, in the Safe Budget album, as a regular unencrypted file.</p>"
+        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to. A receipt photo saved with the “Save to phone” button goes to your phone’s gallery, in the Safe Budget album, as a regular unencrypted file.</p><p><b>Shared budget in the cloud (Pro version).</b> When you turn it on, the app saves the encrypted budget (AES-256-GCM, including receipt photos) in a single file that you choose in your cloud storage (e.g. Google Drive, OneDrive or Dropbox), and reads it to load changes made on other phones. The cloud app transfers the file between the phones, under its provider’s terms — Safe Budget does not connect to any server. The key to the file is protected by the shared budget password, which the app never stores; without it no one can read the data, not even the cloud provider. Only technical information needed for syncing is unencrypted: the budget type, the file version, the name of the phone that saved it and the time it was saved. Disconnecting a phone ends the app’s access to the file; you delete the file itself in your cloud storage.</p>"
       },
       {
         "tytul": "5. Google Play Store: purchases and ratings",

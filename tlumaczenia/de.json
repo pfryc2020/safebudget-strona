@@ -92,6 +92,10 @@
         "tytul": "Widget auf dem Startbildschirm",
         "opis": "Wie viel in diesem Zeitraum noch übrig ist — direkt auf dem Startbildschirm, und „+“ öffnet eine neue Buchung. Die Beträge lassen sich ausblenden."
       },
+      "wspolny": {
+        "tytul": "Gemeinsames Budget in der Cloud",
+        "opis": "Führe ein Budget auf mehreren Handys — z. B. zu zweit. Die verschlüsselte Datei liegt in deiner Cloud, und Änderungen von den Handys werden automatisch zusammengeführt."
+      },
       "kopia": {
         "tytul": "Datensicherung",
         "opis": "Excel-Kopie, Datenbankdatei oder verschlüsselte automatische Sicherung in einen Ordner deiner Wahl, die du mit einem eigenen Passwort schützen kannst."
@@ -103,10 +107,6 @@
       "okresy": {
         "tytul": "Eigene Zeiträume",
         "opis": "Der Abrechnungszeitraum kann am Zahltag beginnen statt am Monatsersten."
-      },
-      "przyklad": {
-        "tytul": "Beispielbudget",
-        "opis": "Sieh dir alle Bildschirme mit Beispieldaten an, bevor du deine eigenen einträgst — und kehre dann mit einem Tippen zu deinem Budget zurück."
       },
       "jezyki": {
         "tytul": "12 Sprachen",
@@ -178,6 +178,10 @@
         "tytul": "Datensicherung",
         "podpis": "Excel, Datenbankdatei und verschlüsselte automatische Sicherung"
       },
+      "chmura": {
+        "tytul": "Gemeinsames Budget in der Cloud",
+        "podpis": "Mehrere Handys, eine verschlüsselte Datei in deiner Cloud"
+      },
       "blokada": {
         "tytul": "PIN-Sperre",
         "podpis": "PIN, Fingerabdruck oder Gesicht bei jedem Start"
@@ -214,6 +218,11 @@
         "id": "odcisk",
         "tytul": "Fingerabdruck oder Gesicht.",
         "opis": "Wenn du diese Entsperrung einschaltest, wird der Datenschlüssel mit einem Schlüssel aus dem sicheren Schlüsselspeicher des Telefons (Android Keystore) verschlüsselt, der sich nicht vom Telefon kopieren lässt, und die App liest ihn erst, wenn dein Fingerabdruck oder dein Gesicht erkannt wurde – beim Gesicht ohne zusätzliche Taste „Bestätigen“. Das Gesicht funktioniert, wenn das Telefon Apps die Gesichtserkennung nutzen lässt; sonst verwende Fingerabdruck oder PIN. Die PIN bleibt immer als Ersatzmethode verfügbar."
+      },
+      {
+        "id": "wspolny",
+        "tytul": "Gemeinsames Budget in der Cloud.",
+        "opis": "Wenn du es einschaltest, landet das verschlüsselte Budget (AES-256-GCM) in einer Datei in der Cloud, die du auswählst (z. B. in Google Drive), und die Cloud-App überträgt sie zwischen den Handys – Safe Budget verbindet sich mit keinem Server. Den Schlüssel zu dieser Datei schützt das Passwort des gemeinsamen Budgets (PBKDF2-SHA-256, 600.000 Durchläufe) – ohne es kann niemand die Daten lesen, auch nicht der Cloud-Anbieter."
       },
       {
         "id": "zapis",
@@ -266,6 +275,7 @@
       "Fotos von Kassenbons",
       "Zeitraumbericht als PDF",
       "Automatische verschlüsselte Sicherung",
+      "Gemeinsames Budget in der Cloud",
       "Export nach Excel",
       "Jahresübersicht als PDF",
       "Plan-Benachrichtigungen",
@@ -279,7 +289,7 @@
     "lista": [
       {
         "pytanie": "Brauche ich ein Konto oder Internet?",
-        "odpowiedz": "Nein. Safe Budget funktioniert vollständig offline und hat keine Konten. Deine Daten gelangen nie auf einen Server des Autors."
+        "odpowiedz": "Nein. Safe Budget funktioniert vollständig offline und hat keine Konten. Deine Daten gelangen nie auf einen Server des Autors. Internet brauchst du nur für den Kauf der Pro-Version und für das gemeinsame Budget in der Cloud, falls du es einschaltest — die Datei überträgt dann die App deines Cloud-Dienstes."
       },
       {
         "pytanie": "Kann ich mir zuerst ansehen, wie die App funktioniert?",
@@ -292,6 +302,10 @@
       {
         "pytanie": "Was passiert, wenn ich das Handy wechsle?",
         "odpowiedz": "Speichere eine Sicherung budzet_domowy.db oder aktiviere die verschlüsselte automatische Sicherung in einen Ordner deiner Wahl (z. B. in Google Drive). Auf dem neuen Handy stellst du sie mit einem Knopfdruck wieder her. Die automatische Sicherung öffnest du dort mit der PIN, die beim Speichern galt, oder mit dem Sicherungspasswort, falls du eines festgelegt hast."
+      },
+      {
+        "pytanie": "Kann ich ein Budget mit meiner Familie auf mehreren Handys führen?",
+        "odpowiedz": "Ja, in der Pro-Version: Mehr → Einstellungen → Gemeinsames Budget in der Cloud. Alle Handys nutzen eine verschlüsselte Datei in deiner Cloud (z. B. Google Drive, OneDrive, Dropbox), und Änderungen von mehreren Handys werden automatisch zusammengeführt. Die Datei öffnet nur das Passwort des gemeinsamen Budgets — ohne es kann niemand sie lesen, auch nicht der Cloud-Anbieter. Jedes Handy behält seine eigene PIN."
       },
       {
         "pytanie": "Was ist, wenn ich meine PIN vergesse?",
@@ -334,7 +348,7 @@
       },
       {
         "tytul": "4. Wann Daten das Handy verlassen",
-        "tresc": "<p>Nur wenn du es selbst tust: wenn du eine Sicherungsdatei teilst (z. B. per E-Mail oder in die Cloud) oder einen Ordner für die automatische Sicherung auswählst (z. B. in Google Drive). Die automatische Sicherung ist verschlüsselt; manuell gespeicherte Excel- und Datenbanksicherungen sind es nicht — bewahre sie an einem sicheren Ort auf. Die Datenbanksicherung enthält auch die Fotos der Kassenbons.</p><p>Dasselbe gilt für den PDF-Bericht — du speicherst oder teilst ihn nur, wenn du es selbst möchtest. Ein Foto vom Kassenbon, das du mit „Auf dem Handy speichern“ speicherst, landet in der Galerie des Handys, im Album Safe Budget, als normale, unverschlüsselte Datei.</p>"
+        "tresc": "<p>Nur wenn du es selbst tust: wenn du eine Sicherungsdatei teilst (z. B. per E-Mail oder in die Cloud) oder einen Ordner für die automatische Sicherung auswählst (z. B. in Google Drive). Die automatische Sicherung ist verschlüsselt; manuell gespeicherte Excel- und Datenbanksicherungen sind es nicht — bewahre sie an einem sicheren Ort auf. Die Datenbanksicherung enthält auch die Fotos der Kassenbons.</p><p>Dasselbe gilt für den PDF-Bericht — du speicherst oder teilst ihn nur, wenn du es selbst möchtest. Ein Foto vom Kassenbon, das du mit „Auf dem Handy speichern“ speicherst, landet in der Galerie des Handys, im Album Safe Budget, als normale, unverschlüsselte Datei.</p><p><b>Gemeinsames Budget in der Cloud (Pro-Version).</b> Wenn du es einschaltest, speichert die App das verschlüsselte Budget (AES-256-GCM, samt Fotos der Kassenbons) in einer einzigen Datei, die du in deiner Cloud auswählst (z. B. in Google Drive, OneDrive oder Dropbox), und liest sie, um Änderungen von anderen Handys zu laden. Die Datei überträgt die App des Cloud-Dienstes zwischen den Handys, nach den Bedingungen ihres Anbieters — Safe Budget verbindet sich mit keinem Server. Der Schlüssel zur Datei ist durch das Passwort des gemeinsamen Budgets geschützt, das die App nicht speichert; ohne es kann niemand die Daten lesen, auch nicht der Cloud-Anbieter. Unverschlüsselt sind nur technische Angaben, die für die Synchronisierung nötig sind: Art des Budgets, Dateiversion, Name des Handys, das sie gespeichert hat, und Zeitpunkt des Speicherns. Das Trennen eines Handys beendet den Zugriff der App auf die Datei; die Datei selbst löschst du in deiner Cloud.</p>"
       },
       {
         "tytul": "5. Google Play Store: Käufe und Bewertung",
