@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Backup",
-        "opis": "Cópia em Excel, arquivo de banco de dados ou backup automático criptografado na pasta que você escolher, que você pode proteger com sua própria senha."
+        "opis": "Cópia do arquivo de banco de dados ou backup automático criptografado na pasta que você escolher (por exemplo, no Google Drive), que você pode proteger com sua própria senha."
       },
       "firma": {
         "tytul": "Orçamento doméstico e empresarial",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Backup",
-        "podpis": "Excel, arquivo de banco de dados e backup automático criptografado"
+        "podpis": "Arquivo de banco de dados e backup automático criptografado"
       },
       "chmura": {
         "tytul": "Orçamento compartilhado na nuvem",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Posso controlar um orçamento com a família em vários celulares?",
-        "odpowiedz": "Sim, na versão Pro: Mais → Configurações → Orçamento compartilhado na nuvem. Todos os celulares usam um único arquivo criptografado na sua nuvem (por exemplo, Google Drive, OneDrive, Dropbox), e as alterações de vários celulares se juntam sozinhas. Só a senha do orçamento compartilhado abre o arquivo — sem ela, ninguém consegue lê-lo, nem o provedor da nuvem. Cada celular mantém o próprio PIN."
+        "odpowiedz": "Sim, na versão Pro: Mais → Configurações → Orçamento compartilhado na nuvem. Todos os celulares usam um único arquivo criptografado na sua nuvem (por exemplo, Google Drive, OneDrive, Dropbox), e as alterações de vários celulares se juntam sozinhas. Só a senha do orçamento compartilhado abre o arquivo — sem ela, ninguém consegue lê-lo, nem o provedor da nuvem. Cada celular mantém o próprio PIN. As alterações costumam chegar aos outros celulares em alguns segundos ou poucos minutos — o ritmo depende do app da nuvem, e a sincronização funciona com o app aberto."
       },
       {
         "pytanie": "E se eu esquecer o PIN?",

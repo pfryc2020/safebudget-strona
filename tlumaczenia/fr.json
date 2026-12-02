@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Sauvegarde",
-        "opis": "Copie Excel, fichier de base de données ou sauvegarde automatique chiffrée dans le dossier de votre choix, que vous pouvez protéger par votre propre mot de passe."
+        "opis": "Copie du fichier de base de données ou sauvegarde automatique chiffrée dans le dossier de votre choix (par exemple dans Google Drive), que vous pouvez protéger par votre propre mot de passe."
       },
       "firma": {
         "tytul": "Budget familial et professionnel",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Sauvegarde",
-        "podpis": "Excel, fichier de base de données et sauvegarde automatique chiffrée"
+        "podpis": "Fichier de base de données et sauvegarde automatique chiffrée"
       },
       "chmura": {
         "tytul": "Budget partagé dans le cloud",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Puis-je tenir un budget à plusieurs, sur plusieurs téléphones ?",
-        "odpowiedz": "Oui, dans la version Pro : Plus → Paramètres → Budget partagé dans le cloud. Tous les téléphones utilisent un seul fichier chiffré dans votre cloud (par exemple Google Drive, OneDrive, Dropbox), et les modifications de plusieurs téléphones se fusionnent toutes seules. Seul le mot de passe du budget partagé ouvre le fichier : sans lui, personne ne peut le lire, pas même le fournisseur du cloud. Chaque téléphone garde son propre code PIN."
+        "odpowiedz": "Oui, dans la version Pro : Plus → Paramètres → Budget partagé dans le cloud. Tous les téléphones utilisent un seul fichier chiffré dans votre cloud (par exemple Google Drive, OneDrive, Dropbox), et les modifications de plusieurs téléphones se fusionnent toutes seules. Seul le mot de passe du budget partagé ouvre le fichier : sans lui, personne ne peut le lire, pas même le fournisseur du cloud. Chaque téléphone garde son propre code PIN. Les modifications arrivent en général sur les autres téléphones en quelques secondes à quelques minutes : le rythme dépend de l’application du cloud, et la synchronisation fonctionne lorsque l’application est ouverte."
       },
       {
         "pytanie": "Et si j’oublie mon code PIN ?",

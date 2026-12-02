@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Cadangan",
-        "opis": "Salinan Excel, berkas basis data, atau cadangan otomatis terenkripsi ke folder pilihan Anda, yang bisa Anda lindungi dengan kata sandi sendiri."
+        "opis": "Salinan berkas basis data atau cadangan otomatis terenkripsi ke folder pilihan Anda (misalnya di Google Drive), yang bisa Anda lindungi dengan kata sandi sendiri."
       },
       "firma": {
         "tytul": "Anggaran rumah tangga dan usaha",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Cadangan",
-        "podpis": "Excel, berkas basis data, dan cadangan otomatis terenkripsi"
+        "podpis": "Berkas basis data dan cadangan otomatis terenkripsi"
       },
       "chmura": {
         "tytul": "Anggaran bersama di cloud",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Bisakah saya mengelola anggaran bersama keluarga di beberapa ponsel?",
-        "odpowiedz": "Bisa, di versi Pro: Lainnya → Pengaturan → Anggaran bersama di cloud. Semua ponsel memakai satu berkas terenkripsi di cloud Anda (misalnya Google Drive, OneDrive, Dropbox), dan perubahan dari beberapa ponsel digabungkan otomatis. Hanya kata sandi anggaran bersama yang bisa membuka berkas itu — tanpanya tidak ada yang bisa membacanya, termasuk penyedia cloud. Setiap ponsel tetap punya PIN sendiri."
+        "odpowiedz": "Bisa, di versi Pro: Lainnya → Pengaturan → Anggaran bersama di cloud. Semua ponsel memakai satu berkas terenkripsi di cloud Anda (misalnya Google Drive, OneDrive, Dropbox), dan perubahan dari beberapa ponsel digabungkan otomatis. Hanya kata sandi anggaran bersama yang bisa membuka berkas itu — tanpanya tidak ada yang bisa membacanya, termasuk penyedia cloud. Setiap ponsel tetap punya PIN sendiri. Perubahan biasanya sampai ke ponsel lain dalam beberapa detik hingga beberapa menit — kecepatannya bergantung pada aplikasi cloud, dan sinkronisasi berjalan saat aplikasi terbuka."
       },
       {
         "pytanie": "Bagaimana jika saya lupa PIN?",

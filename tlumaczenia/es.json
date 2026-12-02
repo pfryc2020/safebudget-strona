@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Copia de seguridad",
-        "opis": "Copia en Excel, archivo de base de datos o copia automática cifrada en la carpeta que elijas, que puedes proteger con tu propia contraseña."
+        "opis": "Copia del archivo de base de datos o copia automática cifrada en la carpeta que elijas (por ejemplo, en Google Drive), que puedes proteger con tu propia contraseña."
       },
       "firma": {
         "tytul": "Presupuesto del hogar y de empresa",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Copia de seguridad",
-        "podpis": "Excel, archivo de base de datos y copia automática cifrada"
+        "podpis": "Archivo de base de datos y copia automática cifrada"
       },
       "chmura": {
         "tytul": "Presupuesto compartido en la nube",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "¿Puedo llevar un presupuesto con mi familia en varios teléfonos?",
-        "odpowiedz": "Sí, en la versión Pro: Más → Ajustes → Presupuesto compartido en la nube. Todos los teléfonos usan un único archivo cifrado en tu nube (por ejemplo, Google Drive, OneDrive o Dropbox) y los cambios de varios teléfonos se combinan solos. Solo la contraseña del presupuesto compartido abre el archivo: sin ella nadie puede leerlo, ni siquiera el proveedor de la nube. Cada teléfono conserva su propio PIN."
+        "odpowiedz": "Sí, en la versión Pro: Más → Ajustes → Presupuesto compartido en la nube. Todos los teléfonos usan un único archivo cifrado en tu nube (por ejemplo, Google Drive, OneDrive o Dropbox) y los cambios de varios teléfonos se combinan solos. Solo la contraseña del presupuesto compartido abre el archivo: sin ella nadie puede leerlo, ni siquiera el proveedor de la nube. Cada teléfono conserva su propio PIN. Los cambios suelen llegar a los otros teléfonos en unos segundos o pocos minutos: el ritmo depende de la app de la nube, y la sincronización funciona mientras la app está abierta."
       },
       {
         "pytanie": "¿Y si olvido el PIN?",

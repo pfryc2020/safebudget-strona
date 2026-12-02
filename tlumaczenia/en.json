@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Backup",
-        "opis": "An Excel copy, a database file or an encrypted automatic backup to a folder you choose, which you can protect with your own password."
+        "opis": "A database file copy or an encrypted automatic backup to a folder you choose (e.g. in Google Drive), which you can protect with your own password."
       },
       "firma": {
         "tytul": "Home and business budget",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Backup",
-        "podpis": "Excel, database file and encrypted automatic backup"
+        "podpis": "Database file and encrypted automatic backup"
       },
       "chmura": {
         "tytul": "Shared budget in the cloud",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Can I share a budget with my family on several phones?",
-        "odpowiedz": "Yes, in the Pro version: More → Settings → Shared budget in the cloud. All phones use one encrypted file in your cloud storage (e.g. Google Drive, OneDrive, Dropbox), and changes from several phones merge on their own. Only the shared budget password opens the file — without it no one can read it, not even the cloud provider. Each phone keeps its own PIN."
+        "odpowiedz": "Yes, in the Pro version: More → Settings → Shared budget in the cloud. All phones use one encrypted file in your cloud storage (e.g. Google Drive, OneDrive, Dropbox), and changes from several phones merge on their own. Only the shared budget password opens the file — without it no one can read it, not even the cloud provider. Each phone keeps its own PIN. Changes usually reach the other phones within a few seconds to a few minutes — the pace depends on the cloud app, and syncing works while the app is open."
       },
       {
         "pytanie": "What if I forget my PIN?",

@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Kopia zapasowa",
-        "opis": "Kopia Excel, plik bazy albo szyfrowana kopia automatyczna do wybranego folderu, którą możesz chronić własnym hasłem."
+        "opis": "Kopia pliku bazy albo szyfrowana kopia automatyczna do wybranego folderu (np. w Dysku Google), którą możesz chronić własnym hasłem."
       },
       "firma": {
         "tytul": "Budżet domowy i firmowy",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Kopia zapasowa",
-        "podpis": "Excel, plik bazy i szyfrowana kopia automatyczna"
+        "podpis": "Plik bazy i szyfrowana kopia automatyczna"
       },
       "chmura": {
         "tytul": "Wspólny budżet w chmurze",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Czy mogę prowadzić budżet razem z bliskimi na kilku telefonach?",
-        "odpowiedz": "Tak, w wersji Pro: Więcej → Ustawienia → Wspólny budżet w chmurze. Wszystkie telefony korzystają z jednego zaszyfrowanego pliku w Twojej chmurze (np. Dysk Google, OneDrive, Dropbox), a zmiany z kilku telefonów łączą się same. Plik otwiera tylko hasło wspólnego budżetu — bez niego nikt go nie odczyta, także dostawca chmury. Każdy telefon ma własny PIN."
+        "odpowiedz": "Tak, w wersji Pro: Więcej → Ustawienia → Wspólny budżet w chmurze. Wszystkie telefony korzystają z jednego zaszyfrowanego pliku w Twojej chmurze (np. Dysk Google, OneDrive, Dropbox), a zmiany z kilku telefonów łączą się same. Plik otwiera tylko hasło wspólnego budżetu — bez niego nikt go nie odczyta, także dostawca chmury. Każdy telefon ma własny PIN. Zmiany docierają na inne telefony zwykle w kilka sekund do kilku minut — tempo zależy od aplikacji chmury, a synchronizacja działa, gdy aplikacja jest otwarta."
       },
       {
         "pytanie": "Co jeśli zapomnę PIN?",

@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Backup",
-        "opis": "Copia Excel, file del database o backup automatico cifrato in una cartella a tua scelta, che puoi proteggere con una tua password."
+        "opis": "Copia del file del database o backup automatico cifrato in una cartella a tua scelta (ad esempio su Google Drive), che puoi proteggere con una tua password."
       },
       "firma": {
         "tytul": "Budget familiare e aziendale",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Backup",
-        "podpis": "Excel, file del database e backup automatico cifrato"
+        "podpis": "File del database e backup automatico cifrato"
       },
       "chmura": {
         "tytul": "Budget condiviso nel cloud",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Posso gestire un budget con la famiglia su più telefoni?",
-        "odpowiedz": "Sì, nella versione Pro: Altro → Impostazioni → Budget condiviso nel cloud. Tutti i telefoni usano un unico file cifrato nel tuo cloud (ad esempio Google Drive, OneDrive, Dropbox) e le modifiche di più telefoni si uniscono da sole. Solo la password del budget condiviso apre il file: senza di essa nessuno può leggerlo, nemmeno il fornitore del cloud. Ogni telefono mantiene il proprio PIN."
+        "odpowiedz": "Sì, nella versione Pro: Altro → Impostazioni → Budget condiviso nel cloud. Tutti i telefoni usano un unico file cifrato nel tuo cloud (ad esempio Google Drive, OneDrive, Dropbox) e le modifiche di più telefoni si uniscono da sole. Solo la password del budget condiviso apre il file: senza di essa nessuno può leggerlo, nemmeno il fornitore del cloud. Ogni telefono mantiene il proprio PIN. Le modifiche arrivano sugli altri telefoni di solito in pochi secondi o qualche minuto: il ritmo dipende dall’app del cloud e la sincronizzazione funziona quando l’app è aperta."
       },
       {
         "pytanie": "E se dimentico il PIN?",

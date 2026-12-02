@@ -98,7 +98,7 @@
       },
       "kopia": {
         "tytul": "Datensicherung",
-        "opis": "Excel-Kopie, Datenbankdatei oder verschlüsselte automatische Sicherung in einen Ordner deiner Wahl, die du mit einem eigenen Passwort schützen kannst."
+        "opis": "Kopie der Datenbankdatei oder verschlüsselte automatische Sicherung in einen Ordner deiner Wahl (z. B. in Google Drive), die du mit einem eigenen Passwort schützen kannst."
       },
       "firma": {
         "tytul": "Haushalts- und Geschäftsbudget",
@@ -176,7 +176,7 @@
       },
       "kopia": {
         "tytul": "Datensicherung",
-        "podpis": "Excel, Datenbankdatei und verschlüsselte automatische Sicherung"
+        "podpis": "Datenbankdatei und verschlüsselte automatische Sicherung"
       },
       "chmura": {
         "tytul": "Gemeinsames Budget in der Cloud",
@@ -305,7 +305,7 @@
       },
       {
         "pytanie": "Kann ich ein Budget mit meiner Familie auf mehreren Handys führen?",
-        "odpowiedz": "Ja, in der Pro-Version: Mehr → Einstellungen → Gemeinsames Budget in der Cloud. Alle Handys nutzen eine verschlüsselte Datei in deiner Cloud (z. B. Google Drive, OneDrive, Dropbox), und Änderungen von mehreren Handys werden automatisch zusammengeführt. Die Datei öffnet nur das Passwort des gemeinsamen Budgets — ohne es kann niemand sie lesen, auch nicht der Cloud-Anbieter. Jedes Handy behält seine eigene PIN."
+        "odpowiedz": "Ja, in der Pro-Version: Mehr → Einstellungen → Gemeinsames Budget in der Cloud. Alle Handys nutzen eine verschlüsselte Datei in deiner Cloud (z. B. Google Drive, OneDrive, Dropbox), und Änderungen von mehreren Handys werden automatisch zusammengeführt. Die Datei öffnet nur das Passwort des gemeinsamen Budgets — ohne es kann niemand sie lesen, auch nicht der Cloud-Anbieter. Jedes Handy behält seine eigene PIN. Änderungen erreichen die anderen Handys meist in wenigen Sekunden bis einigen Minuten — das Tempo hängt von der Cloud-App ab, und die Synchronisierung läuft, solange die App geöffnet ist."
       },
       {
         "pytanie": "Was ist, wenn ich meine PIN vergesse?",
