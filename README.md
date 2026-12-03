@@ -42,8 +42,8 @@ Do tego `/pobierz/` (krótki link do ulotek i kodu QR → Google Play), `/404.ht
 ### Zmiana tekstów
 Teksty są w `tlumaczenia/<język>.json`. Wzorem jest `pl.json` — każdy język musi mieć te same klucze
 (`python freeze.py` przerwie budowanie i wypisze, czego brakuje). W tekstach można używać `{n}` (liczba dni próbnych),
-a w polityce prywatności `{autor}`, `{email}` i `{data}`. Fragmenty `bezpieczenstwo.lista` i `pobierz.lista_pro`
-są przepisane 1:1 z tłumaczeń aplikacji (Więcej → O aplikacji → Bezpieczeństwo i prywatność) — po zmianie tych tekstów
+a w polityce prywatności `{autor}`, `{email}` i `{data}`. Fragmenty `bezpieczenstwo.lista` (oprócz punktu `ekran` — ochrona ekranu,
+jest tylko na stronie) i `pobierz.lista_pro` są przepisane 1:1 z tłumaczeń aplikacji (Więcej → O aplikacji → Bezpieczeństwo i prywatność) — po zmianie tych tekstów
 w aplikacji warto je tu zaktualizować.
 
 ## Podgląd na żywo
@@ -106,7 +106,7 @@ robi je `node skrypty/zrzuty-instrukcji.js`). Po zmianie wyglądu aplikacji skop
 (z katalogu, w którym leżą oba repozytoria):
 ```
 for j in pl en de fr es it pt id zh hi bn ar; do
-  cp budzet-domowy/www/instrukcja/$j/{budzet,transakcje,statystyki,trend,podglad,oplaty,plan,kopia,blokada}.webp safebudget-strona/static/img/zrzuty/$j/
+  cp budzet-domowy/www/instrukcja/$j/{budzet,transakcje,statystyki,miejsca,trend,cele,podglad,oplaty,etykiety,plan,kopia,chmura,blokada}.webp safebudget-strona/static/img/zrzuty/$j/
   cp budzet-domowy/www/instrukcja/$j/instrukcja.pdf safebudget-strona/static/instrukcja/$j.pdf
 done
 cd safebudget-strona && pip install Pillow && python narzedzia/hero.py     # nowe obrazy do nagłówka

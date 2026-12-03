@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widżet na ekranie głównym",
-        "opis": "Ile zostało do wydania w tym okresie — widać od razu na ekranie głównym, a „+” otwiera dodawanie transakcji. Kwoty możesz ukryć."
+        "opis": "Ile zostało do wydania w tym okresie i ile już odłożono — widać od razu na ekranie głównym, a „+” otwiera dodawanie transakcji. Kwoty możesz ukryć."
       },
       "wspolny": {
         "tytul": "Wspólny budżet w chmurze",
@@ -220,6 +220,11 @@
         "opis": "Gdy włączysz to odblokowanie, klucz do danych jest zaszyfrowany kluczem z bezpiecznego magazynu kluczy telefonu (Android Keystore), którego nie da się z telefonu skopiować, a aplikacja odczytuje go dopiero po rozpoznaniu odcisku palca albo twarzy — przy twarzy bez dodatkowego przycisku „Potwierdź”. Twarz działa, jeśli telefon pozwala aplikacjom korzystać z rozpoznawania twarzy; jeśli nie, użyj odcisku palca albo PIN-u. PIN zawsze pozostaje zapasowym sposobem odblokowania."
       },
       {
+        "id": "ekran",
+        "tytul": "Ekran chroniony.",
+        "opis": "Aplikacja blokuje zrzuty i nagrywanie ekranu, a na liście ostatnich aplikacji pokazuje pusty podgląd — kwoty nie wyciekną przez zrzut ekranu ani udostępnianie ekranu."
+      },
+      {
         "id": "wspolny",
         "tytul": "Wspólny budżet w chmurze.",
         "opis": "Gdy go włączysz, zaszyfrowany budżet (AES-256-GCM) trafia do jednego pliku w chmurze, który wskażesz (np. w Dysku Google), a między telefonami przesyła go aplikacja tej chmury — Safe Budget nie łączy się z żadnym serwerem. Klucz do tego pliku chroni hasło wspólnego budżetu (PBKDF2-SHA-256, 600&nbsp;000 powtórzeń) — bez niego nikt nie odczyta danych, także dostawca chmury."
@@ -301,7 +306,7 @@
       },
       {
         "pytanie": "Co się stanie, gdy zmienię telefon?",
-        "odpowiedz": "Zapisz kopię budzet_domowy.db albo włącz szyfrowaną kopię automatyczną do wybranego folderu (np. w Dysku Google). Na nowym telefonie wczytasz ją jednym przyciskiem. Kopię automatyczną otworzysz tam PIN-em z chwili jej zapisu albo hasłem do kopii, jeśli je ustawisz."
+        "odpowiedz": "Zapisz kopię w Więcej → Kopia zapasowa: przyciskiem „Zapisz kopię nieszyfrowaną budzet_domowy.db” (przechowuj ją w bezpiecznym miejscu) albo jako szyfrowaną kopię automatyczną do wybranego folderu (np. w Dysku Google) — „Zrób kopię teraz” zapisze ją od razu. Na nowym telefonie wczytasz ją jednym przyciskiem. Kopię szyfrowaną otworzysz tam PIN-em z chwili jej zapisu albo hasłem do kopii, jeśli je ustawisz."
       },
       {
         "pytanie": "Czy mogę prowadzić budżet razem z bliskimi na kilku telefonach?",
@@ -340,7 +345,7 @@
       },
       {
         "tytul": "2. Jakie dane zbieramy",
-        "tresc": "<p><b>Żadnych.</b> Safe Budget nie ma kont użytkowników, serwera ani modułów analitycznych i reklamowych. Wszystko, co wpiszesz lub zaimportujesz (transakcje, plan, kategorie, reguły, ustawienia), jest zapisywane wyłącznie w pamięci Twojego telefonu. Autor aplikacji nie ma do tych danych dostępu.</p><p>Dotyczy to także zdjęć paragonów dołączonych do transakcji — są przechowywane zaszyfrowane, razem z budżetem.</p>"
+        "tresc": "<p><b>Żadnych.</b> Safe Budget nie ma kont użytkowników, serwera ani modułów analitycznych i reklamowych. Wszystko, co wpiszesz lub zaimportujesz (transakcje, plan, kategorie, reguły, ustawienia), jest zapisywane w pamięci Twojego telefonu. Autor aplikacji nie ma do tych danych dostępu — aplikacja nie wysyła ich na żaden serwer. O kopii zapasowej, którą robi sam system Android, piszemy w punkcie 4.</p><p>Dotyczy to także zdjęć paragonów dołączonych do transakcji — są przechowywane zaszyfrowane, razem z budżetem.</p>"
       },
       {
         "tytul": "3. Jak chronione są dane w telefonie",
@@ -348,7 +353,7 @@
       },
       {
         "tytul": "4. Kiedy dane opuszczają telefon",
-        "tresc": "<p>Tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu. Kopia pliku bazy zawiera także zdjęcia paragonów.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie. Zdjęcie paragonu zapisane przyciskiem „Zapisz w telefonie” trafia do galerii telefonu, do albumu Safe Budget, jako zwykły, niezaszyfrowany plik.</p><p><b>Wspólny budżet w chmurze (wersja Pro).</b> Gdy go włączysz, aplikacja zapisuje zaszyfrowany budżet (AES-256-GCM, razem ze zdjęciami paragonów) w jednym pliku, który wskażesz w swojej chmurze (np. w Dysku Google, OneDrive albo Dropboxie), i odczytuje go, żeby wczytać zmiany z innych telefonów. Plik między telefonami przesyła aplikacja tej chmury, na zasadach jej dostawcy — Safe Budget nie łączy się z żadnym serwerem. Klucz do pliku chroni hasło wspólnego budżetu, którego aplikacja nie zapisuje; bez niego nikt nie odczyta danych, także dostawca chmury. Jawne są tylko informacje techniczne potrzebne do synchronizacji: rodzaj budżetu, wersja pliku, nazwa telefonu, który go zapisał, i czas zapisu. Odłączenie telefonu kończy dostęp aplikacji do pliku; sam plik usuwasz w swojej chmurze.</p>"
+        "tresc": "<p>Z samej aplikacji — tylko wtedy, gdy sam(a) to zrobisz: udostępnisz plik kopii zapasowej (np. e-mailem lub do chmury) albo wskażesz folder kopii automatycznej (np. w Dysku Google). Kopia automatyczna jest zaszyfrowana; ręcznie zapisane kopie Excel i pliku bazy nie są — przechowuj je w bezpiecznym miejscu. Kopia pliku bazy zawiera także zdjęcia paragonów.</p><p>Tak samo jest z raportem PDF — zapisujesz go albo udostępniasz wyłącznie na swoje polecenie. Zdjęcie paragonu zapisane przyciskiem „Zapisz w telefonie” trafia do galerii telefonu, do albumu Safe Budget, jako zwykły, niezaszyfrowany plik.</p><p><b>Kopia zapasowa Androida.</b> Jeśli w ustawieniach telefonu masz włączoną kopię zapasową Google, system Android może dołączać do niej pliki aplikacji: zaszyfrowany budżet i zdjęcia paragonów, ustawienia aplikacji (w tym klucz danych chroniony Twoim PIN-em) oraz tekst widżetu, jeśli go używasz. Kopia trafia na Twoje konto Google, na zasadach <a href=\"https://policies.google.com/privacy?hl=pl\" rel=\"noopener\">Polityki prywatności Google</a>, i służy do przywrócenia aplikacji po ponownej instalacji albo na nowym telefonie; tak samo działa przenoszenie danych przy konfiguracji nowego telefonu. Robi ją system, nie aplikacja, i autor aplikacji nie ma do niej dostępu. Budżet i zdjęcia pozostają w niej zaszyfrowane kluczem chronionym Twoim PIN-em. Kopię zapasową Google wyłączysz w ustawieniach telefonu.</p><p><b>Wspólny budżet w chmurze (wersja Pro).</b> Gdy go włączysz, aplikacja zapisuje zaszyfrowany budżet (AES-256-GCM, razem ze zdjęciami paragonów) w jednym pliku, który wskażesz w swojej chmurze (np. w Dysku Google, OneDrive albo Dropboxie), i odczytuje go, żeby wczytać zmiany z innych telefonów. Plik między telefonami przesyła aplikacja tej chmury, na zasadach jej dostawcy — Safe Budget nie łączy się z żadnym serwerem. Klucz do pliku chroni hasło wspólnego budżetu, którego aplikacja nie zapisuje; bez niego nikt nie odczyta danych, także dostawca chmury. Jawne są tylko informacje techniczne potrzebne do synchronizacji: rodzaj budżetu, wersja pliku, nazwa telefonu, który go zapisał, i czas zapisu. Odłączenie telefonu kończy dostęp aplikacji do pliku; sam plik usuwasz w swojej chmurze.</p>"
       },
       {
         "tytul": "5. Sklep Google Play: zakupy i ocena",
@@ -356,7 +361,7 @@
       },
       {
         "tytul": "6. Uprawnienia",
-        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p><p>Powiadomienia o planie (wersja Pro) — gdy wydatki kategorii dojdą do 90% planu i gdy go przekroczą — telefon też tworzy sam, bez internetu, na podstawie tej samej zgody na powiadomienia. Widżet na ekranie głównym (wersja Pro) pokazuje bez PIN-u, ile zostało do wydania w bieżącym okresie (albo saldo okresu); aplikacja zapisuje ten tekst w swojej pamięci w telefonie. W Ustawieniach możesz ukryć kwoty — widżet pokaże wtedy kłódkę, a kwoty nie będą nigdzie zapisywane.</p>"
+        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p><p>Powiadomienia o planie (wersja Pro) — gdy wydatki kategorii dojdą do 90% planu i gdy go przekroczą — telefon też tworzy sam, bez internetu, na podstawie tej samej zgody na powiadomienia. Widżet na ekranie głównym (wersja Pro) pokazuje bez PIN-u, ile zostało do wydania w bieżącym okresie (albo saldo okresu) i ile odłożono na oszczędności; aplikacja zapisuje ten tekst w swojej pamięci w telefonie. W Ustawieniach możesz ukryć kwoty — widżet pokaże wtedy kłódkę, a kwoty nie będą nigdzie zapisywane.</p>"
       },
       {
         "tytul": "7. Usunięcie danych",

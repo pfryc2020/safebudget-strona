@@ -39,7 +39,7 @@ Na telefonie: w aplikacji GitHub lub w przeglądarce (tryb „Wersja na komputer
 | `hero` | pierwszy ekran (duży nagłówek, opis, „znaczki”) |
 | `o_aplikacji` | sekcja „O aplikacji” — funkcje i 3 kroki |
 | `zrzuty` | podpisy zrzutów ekranu |
-| `bezpieczenstwo` | „Bezpieczeństwo i prywatność” (teksty jak w aplikacji) |
+| `bezpieczenstwo` | „Bezpieczeństwo i prywatność” (teksty jak w aplikacji; punkt `ekran` tylko na stronie) |
 | `pobierz` | sekcja „Pobierz” i cennik (wersja darmowa / Pro) |
 | `faq` | „Pytania” — pytania i odpowiedzi |
 | `autor` | opis autora |

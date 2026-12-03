@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Home screen widget",
-        "opis": "How much is left to spend this period — right on your home screen, and “+” opens a new transaction. You can hide the amounts."
+        "opis": "How much is left to spend this period and how much you’ve saved — right on your home screen, and “+” opens a new transaction. You can hide the amounts."
       },
       "wspolny": {
         "tytul": "Shared budget in the cloud",
@@ -220,6 +220,11 @@
         "opis": "When you turn this unlock on, the data key is encrypted with a key from the phone’s secure key store (Android Keystore) that cannot be copied off the phone, and the app reads it only after your fingerprint or face is recognized — with face, there is no extra “Confirm” button. Face works if the phone lets apps use face recognition; if not, use your fingerprint or PIN. The PIN always remains available as a fallback."
       },
       {
+        "id": "ekran",
+        "tytul": "Protected screen.",
+        "opis": "The app blocks screenshots and screen recording, and shows a blank preview in the recent apps list — your amounts won’t leak through a screenshot or screen sharing."
+      },
+      {
         "id": "wspolny",
         "tytul": "Shared budget in the cloud.",
         "opis": "When you turn it on, the encrypted budget (AES-256-GCM) goes to one file in the cloud that you choose (e.g. in Google Drive), and the cloud app transfers it between the phones — Safe Budget does not connect to any server. The key to this file is protected by the shared budget password (PBKDF2-SHA-256, 600,000 iterations) — without it no one can read the data, not even the cloud provider."
@@ -301,7 +306,7 @@
       },
       {
         "pytanie": "What happens when I change phones?",
-        "odpowiedz": "Save a budzet_domowy.db backup or turn on the encrypted automatic backup to a folder of your choice (e.g. in Google Drive). On the new phone you restore it with a single button. There, the automatic backup opens with the PIN set when it was saved, or with your backup password if you set one."
+        "odpowiedz": "Save a backup in More → Backup: with the “Save an unencrypted copy of budzet_domowy.db” button (keep that file somewhere safe) or as an encrypted automatic backup to a folder of your choice (e.g. in Google Drive) — “Save a backup now” saves one right away. On the new phone you restore it with a single button. There, the encrypted backup opens with the PIN set when it was saved, or with your backup password if you set one."
       },
       {
         "pytanie": "Can I share a budget with my family on several phones?",
@@ -340,7 +345,7 @@
       },
       {
         "tytul": "2. What data we collect",
-        "tresc": "<p><b>None.</b> Safe Budget has no user accounts, no server and no analytics or advertising modules. Everything you enter or import (transactions, plan, categories, rules, settings) is stored only on your phone. The author of the app has no access to this data.</p><p>This also applies to receipt photos attached to transactions — they are stored encrypted, together with your budget.</p>"
+        "tresc": "<p><b>None.</b> Safe Budget has no user accounts, no server and no analytics or advertising modules. Everything you enter or import (transactions, plan, categories, rules, settings) is stored on your phone. The author of the app has no access to this data — the app never sends it to any server. The backup made by the Android system itself is described in section 4.</p><p>This also applies to receipt photos attached to transactions — they are stored encrypted, together with your budget.</p>"
       },
       {
         "tytul": "3. How your data is protected on the phone",
@@ -348,7 +353,7 @@
       },
       {
         "tytul": "4. When data leaves the phone",
-        "tresc": "<p>Only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to. A receipt photo saved with the “Save to phone” button goes to your phone’s gallery, in the Safe Budget album, as a regular unencrypted file.</p><p><b>Shared budget in the cloud (Pro version).</b> When you turn it on, the app saves the encrypted budget (AES-256-GCM, including receipt photos) in a single file that you choose in your cloud storage (e.g. Google Drive, OneDrive or Dropbox), and reads it to load changes made on other phones. The cloud app transfers the file between the phones, under its provider’s terms — Safe Budget does not connect to any server. The key to the file is protected by the shared budget password, which the app never stores; without it no one can read the data, not even the cloud provider. Only technical information needed for syncing is unencrypted: the budget type, the file version, the name of the phone that saved it and the time it was saved. Disconnecting a phone ends the app’s access to the file; you delete the file itself in your cloud storage.</p>"
+        "tresc": "<p>From the app itself — only when you do it yourself: by sharing a backup file (e.g. by e-mail or to the cloud) or by choosing a folder for the automatic backup (e.g. in Google Drive). The automatic backup is encrypted; Excel and database-file backups saved manually are not — keep them in a safe place. The database-file backup also contains your receipt photos.</p><p>The same goes for the PDF report — you save or share it only when you choose to. A receipt photo saved with the “Save to phone” button goes to your phone’s gallery, in the Safe Budget album, as a regular unencrypted file.</p><p><b>Android backup.</b> If Google backup is turned on in your phone’s settings, the Android system may include the app’s files in it: the encrypted budget and receipt photos, the app settings (including the data key protected by your PIN) and the widget text, if you use the widget. The backup is stored in your Google account, under the <a href=\"https://policies.google.com/privacy?hl=en\" rel=\"noopener\">Google Privacy Policy</a>, and is used to restore the app after it is reinstalled or on a new phone; transferring data while setting up a new phone works the same way. It is made by the system, not by the app, and the author of the app has no access to it. The budget and photos remain encrypted in it with the key protected by your PIN. You can turn Google backup off in your phone’s settings.</p><p><b>Shared budget in the cloud (Pro version).</b> When you turn it on, the app saves the encrypted budget (AES-256-GCM, including receipt photos) in a single file that you choose in your cloud storage (e.g. Google Drive, OneDrive or Dropbox), and reads it to load changes made on other phones. The cloud app transfers the file between the phones, under its provider’s terms — Safe Budget does not connect to any server. The key to the file is protected by the shared budget password, which the app never stores; without it no one can read the data, not even the cloud provider. Only technical information needed for syncing is unencrypted: the budget type, the file version, the name of the phone that saved it and the time it was saved. Disconnecting a phone ends the app’s access to the file; you delete the file itself in your cloud storage.</p>"
       },
       {
         "tytul": "5. Google Play Store: purchases and ratings",
@@ -356,7 +361,7 @@
       },
       {
         "tytul": "6. Permissions",
-        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p><p>Plan alerts (Pro version) — when spending in a category reaches 90% of the plan and when it goes over — are also created by the phone itself, without the internet, under the same notification permission. The home screen widget (Pro version) shows, without the PIN, how much is left to spend in the current period (or the period balance); the app stores this text in its own storage on the phone. In Settings you can hide the amounts — the widget then shows a padlock and no amounts are stored.</p>"
+        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p><p>Plan alerts (Pro version) — when spending in a category reaches 90% of the plan and when it goes over — are also created by the phone itself, without the internet, under the same notification permission. The home screen widget (Pro version) shows, without the PIN, how much is left to spend in the current period (or the period balance) and how much has been put into savings; the app stores this text in its own storage on the phone. In Settings you can hide the amounts — the widget then shows a padlock and no amounts are stored.</p>"
       },
       {
         "tytul": "7. Deleting data",

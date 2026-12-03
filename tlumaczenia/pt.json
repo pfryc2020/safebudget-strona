@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget na tela inicial",
-        "opis": "Quanto ainda dá para gastar no período, direto na tela inicial; “+” abre uma nova transação. Você pode ocultar os valores."
+        "opis": "Quanto ainda dá para gastar no período e quanto você já guardou, direto na tela inicial; “+” abre uma nova transação. Você pode ocultar os valores."
       },
       "wspolny": {
         "tytul": "Orçamento compartilhado na nuvem",
@@ -220,6 +220,11 @@
         "opis": "Ao ativar esse desbloqueio, a chave dos dados é criptografada com uma chave do armazenamento seguro de chaves do celular (Android Keystore), que não pode ser copiada para fora do celular, e o app só a lê depois que a sua digital ou o seu rosto são reconhecidos — com o rosto, sem botão “Confirmar” adicional. O rosto funciona se o celular permitir que os apps usem o reconhecimento facial; caso contrário, use a digital ou o PIN. O PIN continua sempre como forma alternativa de desbloqueio."
       },
       {
+        "id": "ekran",
+        "tytul": "Tela protegida.",
+        "opis": "O app bloqueia capturas e gravação de tela e mostra uma prévia vazia na lista de apps recentes — seus valores não vazam por uma captura de tela nem pelo compartilhamento de tela."
+      },
+      {
         "id": "wspolny",
         "tytul": "Orçamento compartilhado na nuvem.",
         "opis": "Ao ativá-lo, o orçamento criptografado (AES-256-GCM) vai para um arquivo na nuvem que você escolher (por exemplo, no Google Drive), e o aplicativo da nuvem o transfere entre os celulares — o Safe Budget não se conecta a nenhum servidor. A chave desse arquivo é protegida pela senha do orçamento compartilhado (PBKDF2-SHA-256, 600.000 iterações) — sem ela ninguém consegue ler os dados, nem o provedor da nuvem."
@@ -301,7 +306,7 @@
       },
       {
         "pytanie": "O que acontece se eu trocar de celular?",
-        "odpowiedz": "Salve um backup budzet_domowy.db ou ative o backup automático criptografado em uma pasta de sua escolha (por exemplo, no Google Drive). No celular novo, você o restaura com um só botão. Lá, o backup automático abre com o PIN definido quando ele foi salvo ou com a senha dos backups, se você tiver definido uma."
+        "odpowiedz": "Salve um backup em Mais → Backup: com o botão “Salvar uma cópia não criptografada de budzet_domowy.db” (guarde esse arquivo em um lugar seguro) ou como backup automático criptografado em uma pasta de sua escolha (por exemplo, no Google Drive) — “Fazer backup agora” salva um na hora. No celular novo, você o restaura com um só botão. Lá, o backup criptografado abre com o PIN definido quando ele foi salvo ou com a senha dos backups, se você tiver definido uma."
       },
       {
         "pytanie": "Posso controlar um orçamento com a família em vários celulares?",
@@ -340,7 +345,7 @@
       },
       {
         "tytul": "2. Quais dados coletamos",
-        "tresc": "<p><b>Nenhum.</b> O Safe Budget não tem contas de usuário, servidor nem módulos de análise ou publicidade. Tudo o que você digita ou importa (transações, previsto, categorias, regras, configurações) fica salvo apenas na memória do seu celular. O autor do app não tem acesso a esses dados.</p><p>O mesmo vale para as fotos de cupons anexadas às transações — elas ficam guardadas criptografadas, junto com o seu orçamento.</p>"
+        "tresc": "<p><b>Nenhum.</b> O Safe Budget não tem contas de usuário, servidor nem módulos de análise ou publicidade. Tudo o que você digita ou importa (transações, previsto, categorias, regras, configurações) fica salvo na memória do seu celular. O autor do app não tem acesso a esses dados — o app não os envia a nenhum servidor. O backup feito pelo próprio sistema Android está descrito no item 4.</p><p>O mesmo vale para as fotos de cupons anexadas às transações — elas ficam guardadas criptografadas, junto com o seu orçamento.</p>"
       },
       {
         "tytul": "3. Como os dados são protegidos no celular",
@@ -348,7 +353,7 @@
       },
       {
         "tytul": "4. Quando os dados saem do celular",
-        "tresc": "<p>Somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser. A foto de um cupom salva com o botão “Salvar no celular” vai para a galeria do celular, no álbum Safe Budget, como um arquivo comum, sem criptografia.</p><p><b>Orçamento compartilhado na nuvem (versão Pro).</b> Quando você o ativa, o app salva o orçamento criptografado (AES-256-GCM, incluindo as fotos de cupons) em um único arquivo que você escolhe na sua nuvem (por exemplo, Google Drive, OneDrive ou Dropbox) e o lê para carregar as alterações feitas em outros celulares. O arquivo é transferido entre os celulares pelo app dessa nuvem, nos termos do provedor — o Safe Budget não se conecta a nenhum servidor. A chave do arquivo é protegida pela senha do orçamento compartilhado, que o app não guarda; sem ela, ninguém consegue ler os dados, nem o provedor da nuvem. Ficam sem criptografia apenas as informações técnicas necessárias para a sincronização: o tipo de orçamento, a versão do arquivo, o nome do celular que o salvou e a hora em que foi salvo. Desconectar um celular encerra o acesso do app ao arquivo; o arquivo em si você exclui na sua nuvem.</p>"
+        "tresc": "<p>Pelo próprio app, somente quando você mesmo faz isso: ao compartilhar um arquivo de backup (por exemplo, por e-mail ou na nuvem) ou ao escolher uma pasta para o backup automático (por exemplo, no Google Drive). O backup automático é criptografado; os backups em Excel e do arquivo de banco de dados salvos manualmente não são — guarde-os em local seguro. O backup do arquivo de banco de dados também contém as fotos dos cupons.</p><p>O mesmo vale para o relatório PDF — você o salva ou compartilha somente quando quiser. A foto de um cupom salva com o botão “Salvar no celular” vai para a galeria do celular, no álbum Safe Budget, como um arquivo comum, sem criptografia.</p><p><b>Backup do Android.</b> Se o backup do Google estiver ativado nas configurações do celular, o sistema Android pode incluir nele os arquivos do app: o orçamento criptografado e as fotos de cupons, as configurações do app (incluindo a chave dos dados protegida pelo seu PIN) e o texto do widget, se você o usar. O backup fica na sua Conta do Google, conforme a <a href=\"https://policies.google.com/privacy?hl=pt-BR\" rel=\"noopener\">Política de Privacidade do Google</a>, e serve para restaurar o app depois de reinstalá-lo ou em um celular novo; a transferência de dados na configuração de um celular novo funciona da mesma forma. Quem faz o backup é o sistema, não o app, e o autor do app não tem acesso a ele. O orçamento e as fotos continuam criptografados nele com a chave protegida pelo seu PIN. Você pode desativar o backup do Google nas configurações do celular.</p><p><b>Orçamento compartilhado na nuvem (versão Pro).</b> Quando você o ativa, o app salva o orçamento criptografado (AES-256-GCM, incluindo as fotos de cupons) em um único arquivo que você escolhe na sua nuvem (por exemplo, Google Drive, OneDrive ou Dropbox) e o lê para carregar as alterações feitas em outros celulares. O arquivo é transferido entre os celulares pelo app dessa nuvem, nos termos do provedor — o Safe Budget não se conecta a nenhum servidor. A chave do arquivo é protegida pela senha do orçamento compartilhado, que o app não guarda; sem ela, ninguém consegue ler os dados, nem o provedor da nuvem. Ficam sem criptografia apenas as informações técnicas necessárias para a sincronização: o tipo de orçamento, a versão do arquivo, o nome do celular que o salvou e a hora em que foi salvo. Desconectar um celular encerra o acesso do app ao arquivo; o arquivo em si você exclui na sua nuvem.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras e avaliação",
@@ -356,7 +361,7 @@
       },
       {
         "tytul": "6. Permissões",
-        "tresc": "<p>O app não usa seus contatos, localização, câmera nem microfone. A impressão digital e o rosto são reconhecidos pelo sistema Android — e só se você ativar o desbloqueio por impressão digital ou rosto. O app recebe apenas a informação de que o reconhecimento deu certo ou não; a digital ou a imagem do seu rosto nunca chegam a ele.</p><p>A foto de um cupom é tirada pelo app de câmera do celular ou escolhida na galeria — sempre a seu pedido. Os lembretes (versão Pro) são notificações criadas pelo próprio celular, sem internet. Eles precisam de permissão para mostrar notificações, que você pode retirar a qualquer momento nas configurações do celular, e o conteúdo deles fica oculto na tela de bloqueio.</p><p>Os alertas da previsão (versão Pro) — quando os gastos de uma categoria chegam a 90% do previsto e quando o ultrapassam — também são criados pelo próprio celular, sem internet, com a mesma permissão de notificações. O widget na tela inicial (versão Pro) mostra, sem PIN, quanto resta para gastar no período atual (ou o saldo do período); o app guarda esse texto no próprio armazenamento do celular. Em Configurações você pode ocultar os valores — o widget passa a mostrar um cadeado e nenhum valor é guardado.</p>"
+        "tresc": "<p>O app não usa seus contatos, localização, câmera nem microfone. A impressão digital e o rosto são reconhecidos pelo sistema Android — e só se você ativar o desbloqueio por impressão digital ou rosto. O app recebe apenas a informação de que o reconhecimento deu certo ou não; a digital ou a imagem do seu rosto nunca chegam a ele.</p><p>A foto de um cupom é tirada pelo app de câmera do celular ou escolhida na galeria — sempre a seu pedido. Os lembretes (versão Pro) são notificações criadas pelo próprio celular, sem internet. Eles precisam de permissão para mostrar notificações, que você pode retirar a qualquer momento nas configurações do celular, e o conteúdo deles fica oculto na tela de bloqueio.</p><p>Os alertas da previsão (versão Pro) — quando os gastos de uma categoria chegam a 90% do previsto e quando o ultrapassam — também são criados pelo próprio celular, sem internet, com a mesma permissão de notificações. O widget na tela inicial (versão Pro) mostra, sem PIN, quanto resta para gastar no período atual (ou o saldo do período) e quanto foi guardado; o app guarda esse texto no próprio armazenamento do celular. Em Configurações você pode ocultar os valores — o widget passa a mostrar um cadeado e nenhum valor é guardado.</p>"
       },
       {
         "tytul": "7. Exclusão dos dados",

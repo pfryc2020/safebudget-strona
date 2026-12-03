@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget en la pantalla de inicio",
-        "opis": "Cuánto te queda por gastar en el periodo, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
+        "opis": "Cuánto te queda por gastar en el periodo y cuánto has ahorrado, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
       },
       "wspolny": {
         "tytul": "Presupuesto compartido en la nube",
@@ -220,6 +220,11 @@
         "opis": "Al activar este desbloqueo, la clave de los datos se cifra con una clave del almacén de claves seguro del teléfono (Android Keystore), que no se puede copiar fuera del teléfono, y la aplicación solo la lee cuando se reconoce tu huella o tu rostro; con el rostro, sin botón «Confirmar» adicional. El rostro funciona si el teléfono permite a las aplicaciones usar el reconocimiento facial; si no, usa la huella o el PIN. El PIN siempre queda como método alternativo de desbloqueo."
       },
       {
+        "id": "ekran",
+        "tytul": "Pantalla protegida.",
+        "opis": "La app bloquea las capturas y la grabación de pantalla, y muestra una vista previa vacía en la lista de apps recientes: tus importes no se filtran por una captura de pantalla ni al compartir la pantalla."
+      },
+      {
         "id": "wspolny",
         "tytul": "Presupuesto compartido en la nube.",
         "opis": "Al activarlo, el presupuesto cifrado (AES-256-GCM) se guarda en un archivo de la nube que tú eliges (p. ej., en Google Drive) y la aplicación de la nube lo transfiere entre los teléfonos; Safe Budget no se conecta a ningún servidor. La clave de este archivo está protegida por la contraseña del presupuesto compartido (PBKDF2-SHA-256, 600&nbsp;000 iteraciones): sin ella nadie puede leer los datos, ni siquiera el proveedor de la nube."
@@ -301,7 +306,7 @@
       },
       {
         "pytanie": "¿Qué pasa si cambio de teléfono?",
-        "odpowiedz": "Guarda una copia budzet_domowy.db o activa la copia automática cifrada en la carpeta que elijas (por ejemplo, en Google Drive). En el teléfono nuevo la restauras con un solo botón. Allí la copia automática se abre con el PIN que tenías al guardarla o con la contraseña de las copias, si la has configurado."
+        "odpowiedz": "Guarda una copia en Más → Copia de seguridad: con el botón «Guardar una copia sin cifrar de budzet_domowy.db» (guarda ese archivo en un lugar seguro) o como copia automática cifrada en la carpeta que elijas (por ejemplo, en Google Drive); «Hacer copia ahora» la guarda al momento. En el teléfono nuevo la restauras con un solo botón. Allí la copia cifrada se abre con el PIN que tenías al guardarla o con la contraseña de las copias, si la has configurado."
       },
       {
         "pytanie": "¿Puedo llevar un presupuesto con mi familia en varios teléfonos?",
@@ -340,7 +345,7 @@
       },
       {
         "tytul": "2. Qué datos recopilamos",
-        "tresc": "<p><b>Ninguno.</b> Safe Budget no tiene cuentas de usuario, ni servidor, ni módulos de análisis o publicidad. Todo lo que introduces o importas (movimientos, plan, categorías, reglas, ajustes) se guarda únicamente en la memoria de tu teléfono. El autor de la app no tiene acceso a esos datos.</p><p>Lo mismo ocurre con las fotos de tiques adjuntas a las transacciones: se guardan cifradas, junto con tu presupuesto.</p>"
+        "tresc": "<p><b>Ninguno.</b> Safe Budget no tiene cuentas de usuario, ni servidor, ni módulos de análisis o publicidad. Todo lo que introduces o importas (movimientos, plan, categorías, reglas, ajustes) se guarda en la memoria de tu teléfono. El autor de la app no tiene acceso a esos datos: la app no los envía a ningún servidor. La copia de seguridad que hace el propio sistema Android se describe en el punto 4.</p><p>Lo mismo ocurre con las fotos de tiques adjuntas a las transacciones: se guardan cifradas, junto con tu presupuesto.</p>"
       },
       {
         "tytul": "3. Cómo se protegen los datos en el teléfono",
@@ -348,7 +353,7 @@
       },
       {
         "tytul": "4. Cuándo salen los datos del teléfono",
-        "tresc": "<p>Solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides. La foto de un tique guardada con el botón «Guardar en el teléfono» va a la galería del teléfono, al álbum Safe Budget, como un archivo normal sin cifrar.</p><p><b>Presupuesto compartido en la nube (versión Pro).</b> Cuando lo activas, la app guarda el presupuesto cifrado (AES-256-GCM, con las fotos de los tiques) en un único archivo que eliges en tu nube (por ejemplo, Google Drive, OneDrive o Dropbox) y lo lee para cargar los cambios hechos en otros teléfonos. El archivo lo transfiere entre los teléfonos la app de esa nube, según las condiciones de su proveedor; Safe Budget no se conecta a ningún servidor. La clave del archivo está protegida por la contraseña del presupuesto compartido, que la app no guarda; sin ella nadie puede leer los datos, ni siquiera el proveedor de la nube. Solo quedan sin cifrar los datos técnicos necesarios para sincronizar: el tipo de presupuesto, la versión del archivo, el nombre del teléfono que lo guardó y la hora en que se guardó. Desconectar un teléfono pone fin al acceso de la app al archivo; el archivo en sí lo eliminas en tu nube.</p>"
+        "tresc": "<p>Desde la propia app, solo cuando tú lo haces: al compartir un archivo de copia de seguridad (por ejemplo, por correo o en la nube) o al elegir una carpeta para la copia automática (por ejemplo, en Google Drive). La copia automática está cifrada; las copias de Excel y del archivo de base de datos guardadas a mano no lo están, así que guárdalas en un lugar seguro. La copia del archivo de base de datos también incluye las fotos de los tiques.</p><p>Lo mismo pasa con el informe PDF: lo guardas o lo compartes solo cuando tú lo decides. La foto de un tique guardada con el botón «Guardar en el teléfono» va a la galería del teléfono, al álbum Safe Budget, como un archivo normal sin cifrar.</p><p><b>Copia de seguridad de Android.</b> Si tienes activada la copia de seguridad de Google en los ajustes del teléfono, el sistema Android puede incluir en ella los archivos de la app: el presupuesto cifrado y las fotos de tiques, los ajustes de la app (incluida la clave de los datos protegida por tu PIN) y el texto del widget, si lo usas. La copia se guarda en tu cuenta de Google, según la <a href=\"https://policies.google.com/privacy?hl=es\" rel=\"noopener\">Política de Privacidad de Google</a>, y sirve para restaurar la app tras reinstalarla o en un teléfono nuevo; la transferencia de datos al configurar un teléfono nuevo funciona igual. La hace el sistema, no la app, y el autor de la app no tiene acceso a ella. El presupuesto y las fotos siguen cifrados en ella con la clave protegida por tu PIN. Puedes desactivar la copia de seguridad de Google en los ajustes del teléfono.</p><p><b>Presupuesto compartido en la nube (versión Pro).</b> Cuando lo activas, la app guarda el presupuesto cifrado (AES-256-GCM, con las fotos de los tiques) en un único archivo que eliges en tu nube (por ejemplo, Google Drive, OneDrive o Dropbox) y lo lee para cargar los cambios hechos en otros teléfonos. El archivo lo transfiere entre los teléfonos la app de esa nube, según las condiciones de su proveedor; Safe Budget no se conecta a ningún servidor. La clave del archivo está protegida por la contraseña del presupuesto compartido, que la app no guarda; sin ella nadie puede leer los datos, ni siquiera el proveedor de la nube. Solo quedan sin cifrar los datos técnicos necesarios para sincronizar: el tipo de presupuesto, la versión del archivo, el nombre del teléfono que lo guardó y la hora en que se guardó. Desconectar un teléfono pone fin al acceso de la app al archivo; el archivo en sí lo eliminas en tu nube.</p>"
       },
       {
         "tytul": "5. Google Play Store: compras y valoración",
@@ -356,7 +361,7 @@
       },
       {
         "tytul": "6. Permisos",
-        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p><p>Los avisos del plan (versión Pro) —cuando los gastos de una categoría llegan al 90 % del plan y cuando lo superan— también los crea el propio teléfono, sin internet, con el mismo permiso de notificaciones. El widget en la pantalla de inicio (versión Pro) muestra sin PIN cuánto queda por gastar en el periodo actual (o el saldo del periodo); la app guarda ese texto en su propio almacenamiento del teléfono. En Ajustes puedes ocultar los importes: el widget muestra entonces un candado y no se guarda ningún importe.</p>"
+        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p><p>Los avisos del plan (versión Pro) —cuando los gastos de una categoría llegan al 90 % del plan y cuando lo superan— también los crea el propio teléfono, sin internet, con el mismo permiso de notificaciones. El widget en la pantalla de inicio (versión Pro) muestra sin PIN cuánto queda por gastar en el periodo actual (o el saldo del periodo) y cuánto se ha ahorrado; la app guarda ese texto en su propio almacenamiento del teléfono. En Ajustes puedes ocultar los importes: el widget muestra entonces un candado y no se guarda ningún importe.</p>"
       },
       {
         "tytul": "7. Eliminación de datos",

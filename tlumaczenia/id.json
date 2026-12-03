@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget di layar utama",
-        "opis": "Sisa yang bisa dibelanjakan periode ini langsung terlihat di layar utama, dan “+” membuka transaksi baru. Jumlahnya bisa disembunyikan."
+        "opis": "Sisa yang bisa dibelanjakan periode ini dan jumlah yang sudah ditabung langsung terlihat di layar utama, dan “+” membuka transaksi baru. Jumlahnya bisa disembunyikan."
       },
       "wspolny": {
         "tytul": "Anggaran bersama di cloud",
@@ -220,6 +220,11 @@
         "opis": "Jika cara buka kunci ini diaktifkan, kunci data dienkripsi dengan kunci dari penyimpanan kunci aman ponsel (Android Keystore) yang tidak dapat disalin keluar dari ponsel, dan aplikasi baru membacanya setelah sidik jari atau wajah Anda dikenali — untuk wajah tanpa tombol “Konfirmasi” tambahan. Wajah berfungsi jika ponsel mengizinkan aplikasi memakai pengenalan wajah; jika tidak, gunakan sidik jari atau PIN. PIN selalu tersedia sebagai cara cadangan untuk membuka kunci."
       },
       {
+        "id": "ekran",
+        "tytul": "Layar terlindungi.",
+        "opis": "Aplikasi memblokir tangkapan dan perekaman layar, serta menampilkan pratinjau kosong di daftar aplikasi terbaru — jumlah uang Anda tidak bocor lewat tangkapan layar atau berbagi layar."
+      },
+      {
         "id": "wspolny",
         "tytul": "Anggaran bersama di cloud.",
         "opis": "Saat diaktifkan, anggaran terenkripsi (AES-256-GCM) disimpan di satu berkas di cloud yang Anda pilih (mis. di Google Drive), dan aplikasi cloud mengirimkannya antarponsel — Safe Budget tidak terhubung ke server mana pun. Kunci berkas ini dilindungi kata sandi anggaran bersama (PBKDF2-SHA-256, 600.000 iterasi) — tanpanya tidak ada yang bisa membaca data, termasuk penyedia cloud."
@@ -301,7 +306,7 @@
       },
       {
         "pytanie": "Bagaimana jika saya ganti ponsel?",
-        "odpowiedz": "Simpan cadangan budzet_domowy.db atau aktifkan cadangan otomatis terenkripsi ke folder pilihan Anda (misalnya di Google Drive). Di ponsel baru, Anda memulihkannya dengan satu tombol. Di sana, cadangan otomatis dibuka dengan PIN yang berlaku saat cadangan disimpan, atau dengan kata sandi cadangan jika Anda membuatnya."
+        "odpowiedz": "Simpan cadangan di Lainnya → Cadangan: dengan tombol “Simpan salinan tidak terenkripsi budzet_domowy.db” (simpan berkas itu di tempat yang aman) atau sebagai cadangan otomatis terenkripsi ke folder pilihan Anda (misalnya di Google Drive) — “Cadangkan sekarang” langsung menyimpannya. Di ponsel baru, Anda memulihkannya dengan satu tombol. Di sana, cadangan terenkripsi dibuka dengan PIN yang berlaku saat cadangan disimpan, atau dengan kata sandi cadangan jika Anda membuatnya."
       },
       {
         "pytanie": "Bisakah saya mengelola anggaran bersama keluarga di beberapa ponsel?",
@@ -340,7 +345,7 @@
       },
       {
         "tytul": "2. Data yang kami kumpulkan",
-        "tresc": "<p><b>Tidak ada.</b> Safe Budget tidak memiliki akun pengguna, server, maupun modul analitik atau iklan. Semua yang Anda masukkan atau impor (transaksi, rencana, kategori, aturan, pengaturan) hanya disimpan di memori ponsel Anda. Pembuat aplikasi tidak memiliki akses ke data tersebut.</p><p>Hal yang sama berlaku untuk foto struk yang dilampirkan ke transaksi — foto disimpan terenkripsi, bersama anggaran Anda.</p>"
+        "tresc": "<p><b>Tidak ada.</b> Safe Budget tidak memiliki akun pengguna, server, maupun modul analitik atau iklan. Semua yang Anda masukkan atau impor (transaksi, rencana, kategori, aturan, pengaturan) disimpan di memori ponsel Anda. Pembuat aplikasi tidak memiliki akses ke data tersebut — aplikasi tidak mengirimkannya ke server mana pun. Cadangan yang dibuat oleh sistem Android sendiri dijelaskan di bagian 4.</p><p>Hal yang sama berlaku untuk foto struk yang dilampirkan ke transaksi — foto disimpan terenkripsi, bersama anggaran Anda.</p>"
       },
       {
         "tytul": "3. Cara data dilindungi di ponsel",
@@ -348,7 +353,7 @@
       },
       {
         "tytul": "4. Kapan data meninggalkan ponsel",
-        "tresc": "<p>Hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman. Cadangan berkas basis data juga berisi foto struk.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan. Foto struk yang disimpan dengan tombol “Simpan di ponsel” masuk ke galeri ponsel, di album Safe Budget, sebagai berkas biasa yang tidak terenkripsi.</p><p><b>Anggaran bersama di cloud (versi Pro).</b> Jika Anda mengaktifkannya, aplikasi menyimpan anggaran terenkripsi (AES-256-GCM, termasuk foto struk) dalam satu berkas yang Anda pilih di cloud Anda (misalnya Google Drive, OneDrive, atau Dropbox), dan membacanya untuk memuat perubahan dari ponsel lain. Berkas dipindahkan antarponsel oleh aplikasi cloud tersebut, sesuai ketentuan penyedianya — Safe Budget tidak terhubung ke server mana pun. Kunci berkas dilindungi kata sandi anggaran bersama, yang tidak disimpan oleh aplikasi; tanpanya tidak ada yang bisa membaca data, termasuk penyedia cloud. Yang tidak terenkripsi hanyalah informasi teknis yang diperlukan untuk sinkronisasi: jenis anggaran, versi berkas, nama ponsel yang menyimpannya, dan waktu penyimpanan. Memutuskan sambungan ponsel mengakhiri akses aplikasi ke berkas; berkas itu sendiri Anda hapus di cloud Anda.</p>"
+        "tresc": "<p>Dari aplikasi itu sendiri, hanya jika Anda sendiri yang melakukannya: saat membagikan berkas cadangan (misalnya lewat email atau ke cloud) atau memilih folder untuk cadangan otomatis (misalnya di Google Drive). Cadangan otomatis terenkripsi; cadangan Excel dan berkas basis data yang disimpan secara manual tidak terenkripsi — simpan di tempat yang aman. Cadangan berkas basis data juga berisi foto struk.</p><p>Begitu pula laporan PDF — Anda menyimpan atau membagikannya hanya jika Anda sendiri yang memutuskan. Foto struk yang disimpan dengan tombol “Simpan di ponsel” masuk ke galeri ponsel, di album Safe Budget, sebagai berkas biasa yang tidak terenkripsi.</p><p><b>Cadangan Android.</b> Jika cadangan Google aktif di pengaturan ponsel Anda, sistem Android dapat menyertakan berkas aplikasi di dalamnya: anggaran terenkripsi dan foto struk, pengaturan aplikasi (termasuk kunci data yang dilindungi PIN Anda), serta teks widget jika Anda menggunakannya. Cadangan disimpan di Akun Google Anda, sesuai <a href=\"https://policies.google.com/privacy?hl=id\" rel=\"noopener\">Kebijakan Privasi Google</a>, dan digunakan untuk memulihkan aplikasi setelah dipasang ulang atau di ponsel baru; pemindahan data saat menyiapkan ponsel baru bekerja dengan cara yang sama. Cadangan ini dibuat oleh sistem, bukan oleh aplikasi, dan pembuat aplikasi tidak memiliki akses ke sana. Anggaran dan foto tetap terenkripsi di dalamnya dengan kunci yang dilindungi PIN Anda. Cadangan Google dapat Anda nonaktifkan di pengaturan ponsel.</p><p><b>Anggaran bersama di cloud (versi Pro).</b> Jika Anda mengaktifkannya, aplikasi menyimpan anggaran terenkripsi (AES-256-GCM, termasuk foto struk) dalam satu berkas yang Anda pilih di cloud Anda (misalnya Google Drive, OneDrive, atau Dropbox), dan membacanya untuk memuat perubahan dari ponsel lain. Berkas dipindahkan antarponsel oleh aplikasi cloud tersebut, sesuai ketentuan penyedianya — Safe Budget tidak terhubung ke server mana pun. Kunci berkas dilindungi kata sandi anggaran bersama, yang tidak disimpan oleh aplikasi; tanpanya tidak ada yang bisa membaca data, termasuk penyedia cloud. Yang tidak terenkripsi hanyalah informasi teknis yang diperlukan untuk sinkronisasi: jenis anggaran, versi berkas, nama ponsel yang menyimpannya, dan waktu penyimpanan. Memutuskan sambungan ponsel mengakhiri akses aplikasi ke berkas; berkas itu sendiri Anda hapus di cloud Anda.</p>"
       },
       {
         "tytul": "5. Google Play Store: pembelian dan penilaian",
@@ -356,7 +361,7 @@
       },
       {
         "tytul": "6. Izin",
-        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p><p>Notifikasi rencana (versi Pro) — saat pengeluaran suatu kategori mencapai 90% dari rencana dan saat melampauinya — juga dibuat oleh ponsel itu sendiri, tanpa internet, dengan izin notifikasi yang sama. Widget di layar utama (versi Pro) menampilkan tanpa PIN sisa yang bisa dibelanjakan pada periode berjalan (atau saldo periode); aplikasi menyimpan teks ini di penyimpanannya sendiri di ponsel. Di Pengaturan Anda dapat menyembunyikan jumlahnya — widget lalu menampilkan gembok dan tidak ada jumlah yang disimpan.</p>"
+        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p><p>Notifikasi rencana (versi Pro) — saat pengeluaran suatu kategori mencapai 90% dari rencana dan saat melampauinya — juga dibuat oleh ponsel itu sendiri, tanpa internet, dengan izin notifikasi yang sama. Widget di layar utama (versi Pro) menampilkan tanpa PIN sisa yang bisa dibelanjakan pada periode berjalan (atau saldo periode) dan jumlah yang sudah ditabung; aplikasi menyimpan teks ini di penyimpanannya sendiri di ponsel. Di Pengaturan Anda dapat menyembunyikan jumlahnya — widget lalu menampilkan gembok dan tidak ada jumlah yang disimpan.</p>"
       },
       {
         "tytul": "7. Menghapus data",

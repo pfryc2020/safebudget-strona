@@ -35,7 +35,7 @@ AUTOR = {
 # Pełny adres strony (do sitemap.xml, hreflang i podglądu linków). Przy publikacji ustawia go zmienna środowiskowa.
 ADRES_STRONY = os.environ.get("ADRES_STRONY", "https://safebudget.eu").rstrip("/")
 DNI_PROBY = 7
-DATA_POLITYKI = date(2026, 12, 1)
+DATA_POLITYKI = date(2026, 12, 2)
 DATA_WARUNKOW = date(2026, 11, 21)
 JEZYKI_WARUNKOW = ["pl", "en"]               # warunki korzystania są tylko po polsku i angielsku
 
@@ -100,9 +100,10 @@ FUNKCJE = [("plan", "💰"), ("import", "⬇️"), ("kategorie", "🏷️"), ("s
 # zrzuty ekranu: static/img/zrzuty/<język>/<nazwa>.webp
 ZRZUTY = ["budzet", "transakcje", "statystyki", "miejsca", "trend", "cele", "podglad", "oplaty", "etykiety",
           "plan", "kopia", "chmura", "blokada"]
-# punkty „Bezpieczeństwo i prywatność” — teksty takie same jak w aplikacji (Więcej → O aplikacji)
-IKONY_BEZPIECZENSTWA = {"offline": "📴", "szyfrowanie": "🔐", "pamiec": "🧠", "pin": "🔢", "odcisk": "👆", "wspolny": "🤝",
-                        "zapis": "💾", "kopie": "☁️", "uprawnienia": "📱", "odzyskanie": "🗝️"}
+# punkty „Bezpieczeństwo i prywatność” — teksty takie same jak w aplikacji (Więcej → O aplikacji);
+# „ekran” (blokada zrzutów i nagrywania ekranu, FLAG_SECURE) jest tylko na stronie — w panelu aplikacji go nie ma
+IKONY_BEZPIECZENSTWA = {"offline": "📴", "szyfrowanie": "🔐", "pamiec": "🧠", "pin": "🔢", "odcisk": "👆", "ekran": "🙈",
+                        "wspolny": "🤝", "zapis": "💾", "kopie": "☁️", "uprawnienia": "📱", "odzyskanie": "🗝️"}
 
 
 @app.template_filter("wstaw")

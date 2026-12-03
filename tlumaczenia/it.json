@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget nella schermata Home",
-        "opis": "Quanto ti resta da spendere nel periodo, direttamente nella schermata Home; «+» apre una nuova transazione. Puoi nascondere gli importi."
+        "opis": "Quanto ti resta da spendere nel periodo e quanto hai risparmiato, direttamente nella schermata Home; «+» apre una nuova transazione. Puoi nascondere gli importi."
       },
       "wspolny": {
         "tytul": "Budget condiviso nel cloud",
@@ -220,6 +220,11 @@
         "opis": "Quando attivi questo sblocco, la chiave dei dati viene cifrata con una chiave dell’archivio sicuro delle chiavi del telefono (Android Keystore), che non può essere copiata fuori dal telefono, e l’app la legge solo dopo il riconoscimento dell’impronta o del volto; con il volto, senza un ulteriore pulsante «Conferma». Il volto funziona se il telefono consente alle app di usare il riconoscimento facciale; altrimenti usa l’impronta o il PIN. Il PIN resta sempre disponibile come metodo di riserva."
       },
       {
+        "id": "ekran",
+        "tytul": "Schermo protetto.",
+        "opis": "L’app blocca screenshot e registrazione dello schermo e mostra un’anteprima vuota nell’elenco delle app recenti: i tuoi importi non trapelano né tramite uno screenshot né con la condivisione dello schermo."
+      },
+      {
         "id": "wspolny",
         "tytul": "Budget condiviso nel cloud.",
         "opis": "Quando lo attivi, il budget cifrato (AES-256-GCM) viene salvato in un file del cloud che scegli tu (ad es. in Google Drive) e l’app del cloud lo trasferisce tra i telefoni: Safe Budget non si collega a nessun server. La chiave di questo file è protetta dalla password del budget condiviso (PBKDF2-SHA-256, 600.000 iterazioni): senza di essa nessuno può leggere i dati, nemmeno il fornitore del cloud."
@@ -301,7 +306,7 @@
       },
       {
         "pytanie": "Cosa succede se cambio telefono?",
-        "odpowiedz": "Salva un backup budzet_domowy.db oppure attiva il backup automatico cifrato in una cartella a tua scelta (ad esempio su Google Drive). Sul nuovo telefono lo ripristini con un solo pulsante. Lì il backup automatico si apre con il PIN impostato al momento del salvataggio o con la password dei backup, se l’hai impostata."
+        "odpowiedz": "Salva un backup in Altro → Backup: con il pulsante «Salva una copia non cifrata di budzet_domowy.db» (conserva il file in un luogo sicuro) oppure come backup automatico cifrato in una cartella a tua scelta (ad esempio su Google Drive); «Esegui backup ora» lo salva subito. Sul nuovo telefono lo ripristini con un solo pulsante. Lì il backup cifrato si apre con il PIN impostato al momento del salvataggio o con la password dei backup, se l’hai impostata."
       },
       {
         "pytanie": "Posso gestire un budget con la famiglia su più telefoni?",
@@ -340,7 +345,7 @@
       },
       {
         "tytul": "2. Quali dati raccogliamo",
-        "tresc": "<p><b>Nessuno.</b> Safe Budget non ha account utente, server né moduli di analisi o pubblicità. Tutto ciò che inserisci o importi (movimenti, previsto, categorie, regole, impostazioni) viene salvato esclusivamente nella memoria del tuo telefono. L’autore dell’app non ha accesso a questi dati.</p><p>Lo stesso vale per le foto degli scontrini allegate alle transazioni: sono conservate cifrate, insieme al tuo budget.</p>"
+        "tresc": "<p><b>Nessuno.</b> Safe Budget non ha account utente, server né moduli di analisi o pubblicità. Tutto ciò che inserisci o importi (movimenti, previsto, categorie, regole, impostazioni) viene salvato nella memoria del tuo telefono. L’autore dell’app non ha accesso a questi dati: l’app non li invia a nessun server. Il backup eseguito dal sistema Android stesso è descritto al punto 4.</p><p>Lo stesso vale per le foto degli scontrini allegate alle transazioni: sono conservate cifrate, insieme al tuo budget.</p>"
       },
       {
         "tytul": "3. Come sono protetti i dati sul telefono",
@@ -348,7 +353,7 @@
       },
       {
         "tytul": "4. Quando i dati lasciano il telefono",
-        "tresc": "<p>Solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu. La foto di uno scontrino salvata con il pulsante «Salva sul telefono» finisce nella galleria del telefono, nell’album Safe Budget, come normale file non cifrato.</p><p><b>Budget condiviso nel cloud (versione Pro).</b> Quando lo attivi, l’app salva il budget cifrato (AES-256-GCM, foto degli scontrini comprese) in un unico file che scegli nel tuo cloud (ad esempio Google Drive, OneDrive o Dropbox) e lo legge per caricare le modifiche fatte sugli altri telefoni. Il file viene trasferito tra i telefoni dall’app di quel cloud, alle condizioni del suo fornitore: Safe Budget non si collega ad alcun server. La chiave del file è protetta dalla password del budget condiviso, che l’app non salva; senza di essa nessuno può leggere i dati, nemmeno il fornitore del cloud. Restano in chiaro solo le informazioni tecniche necessarie alla sincronizzazione: il tipo di budget, la versione del file, il nome del telefono che l’ha salvato e l’ora del salvataggio. Scollegare un telefono pone fine all’accesso dell’app al file; il file stesso lo elimini nel tuo cloud.</p>"
+        "tresc": "<p>Tramite l’app stessa, solo quando lo fai tu: condividendo un file di backup (ad esempio via email o nel cloud) oppure scegliendo una cartella per il backup automatico (ad esempio su Google Drive). Il backup automatico è cifrato; i backup Excel e del file del database salvati manualmente non lo sono: conservali in un luogo sicuro. Il backup del file del database contiene anche le foto degli scontrini.</p><p>Lo stesso vale per il report PDF: lo salvi o lo condividi solo quando lo decidi tu. La foto di uno scontrino salvata con il pulsante «Salva sul telefono» finisce nella galleria del telefono, nell’album Safe Budget, come normale file non cifrato.</p><p><b>Backup di Android.</b> Se nelle impostazioni del telefono è attivo il backup di Google, il sistema Android può includervi i file dell’app: il budget cifrato e le foto degli scontrini, le impostazioni dell’app (compresa la chiave dei dati protetta dal tuo PIN) e il testo del widget, se lo usi. Il backup viene salvato nel tuo account Google, secondo le <a href=\"https://policies.google.com/privacy?hl=it\" rel=\"noopener\">Norme sulla privacy di Google</a>, e serve a ripristinare l’app dopo una reinstallazione o su un nuovo telefono; il trasferimento dei dati durante la configurazione di un nuovo telefono funziona allo stesso modo. Lo esegue il sistema, non l’app, e l’autore dell’app non vi ha accesso. Il budget e le foto vi restano cifrati con la chiave protetta dal tuo PIN. Puoi disattivare il backup di Google nelle impostazioni del telefono.</p><p><b>Budget condiviso nel cloud (versione Pro).</b> Quando lo attivi, l’app salva il budget cifrato (AES-256-GCM, foto degli scontrini comprese) in un unico file che scegli nel tuo cloud (ad esempio Google Drive, OneDrive o Dropbox) e lo legge per caricare le modifiche fatte sugli altri telefoni. Il file viene trasferito tra i telefoni dall’app di quel cloud, alle condizioni del suo fornitore: Safe Budget non si collega ad alcun server. La chiave del file è protetta dalla password del budget condiviso, che l’app non salva; senza di essa nessuno può leggere i dati, nemmeno il fornitore del cloud. Restano in chiaro solo le informazioni tecniche necessarie alla sincronizzazione: il tipo di budget, la versione del file, il nome del telefono che l’ha salvato e l’ora del salvataggio. Scollegare un telefono pone fine all’accesso dell’app al file; il file stesso lo elimini nel tuo cloud.</p>"
       },
       {
         "tytul": "5. Google Play Store: acquisti e valutazione",
@@ -356,7 +361,7 @@
       },
       {
         "tytul": "6. Autorizzazioni",
-        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p><p>Anche gli avvisi sul budget (versione Pro) — quando le spese di una categoria arrivano al 90% del previsto e quando lo superano — li crea il telefono stesso, senza internet, con lo stesso permesso per le notifiche. Il widget nella schermata Home (versione Pro) mostra senza PIN quanto resta da spendere nel periodo corrente (o il saldo del periodo); l’app salva questo testo nella propria memoria sul telefono. In Impostazioni puoi nascondere gli importi: il widget mostra allora un lucchetto e nessun importo viene salvato.</p>"
+        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p><p>Anche gli avvisi sul budget (versione Pro) — quando le spese di una categoria arrivano al 90% del previsto e quando lo superano — li crea il telefono stesso, senza internet, con lo stesso permesso per le notifiche. Il widget nella schermata Home (versione Pro) mostra senza PIN quanto resta da spendere nel periodo corrente (o il saldo del periodo) e quanto è stato messo da parte; l’app salva questo testo nella propria memoria sul telefono. In Impostazioni puoi nascondere gli importi: il widget mostra allora un lucchetto e nessun importo viene salvato.</p>"
       },
       {
         "tytul": "7. Cancellazione dei dati",
