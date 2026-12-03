@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Vos propres périodes",
-        "opis": "La période budgétaire peut commencer le jour de la paie plutôt que le premier du mois."
+        "opis": "Une période peut commencer le jour de la paie plutôt que le 1er du mois — y compris pour toute une année d’un coup."
       },
       "jezyki": {
         "tytul": "12 langues",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Écran protégé.",
-        "opis": "L’application bloque les captures et l’enregistrement d’écran, et affiche un aperçu vide dans la liste des applications récentes : vos montants ne fuient ni par une capture d’écran ni par le partage d’écran."
+        "opis": "Par défaut, l’application bloque les captures et l’enregistrement d’écran, et affiche un aperçu vide dans la liste des applications récentes : vos montants ne se retrouvent pas par mégarde dans la galerie ni sur un écran partagé. Pour faire une capture, autorisez-la dans les Paramètres."
       },
       {
         "id": "wspolny",

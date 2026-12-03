@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Eigene Zeiträume",
-        "opis": "Der Abrechnungszeitraum kann am Zahltag beginnen statt am Monatsersten."
+        "opis": "Ein Zeitraum kann am Zahltag beginnen statt am Monatsersten — auch gleich für ein ganzes Jahr."
       },
       "jezyki": {
         "tytul": "12 Sprachen",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Geschützter Bildschirm.",
-        "opis": "Die App blockiert Screenshots und Bildschirmaufnahmen und zeigt in der Liste der zuletzt verwendeten Apps eine leere Vorschau — deine Beträge gelangen weder über einen Screenshot noch über die Bildschirmfreigabe nach außen."
+        "opis": "Standardmäßig blockiert die App Screenshots und Bildschirmaufnahmen und zeigt in der Liste der zuletzt verwendeten Apps eine leere Vorschau — deine Beträge landen nicht versehentlich in der Galerie oder auf einem geteilten Bildschirm. Wenn du einen Screenshot machen möchtest, erlaubst du ihn in den Einstellungen."
       },
       {
         "id": "wspolny",

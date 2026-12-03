@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Periodi su misura",
-        "opis": "Il periodo di bilancio può iniziare il giorno dello stipendio invece che il primo del mese."
+        "opis": "Un periodo può iniziare il giorno dello stipendio anziché il primo del mese, anche per un intero anno in una volta."
       },
       "jezyki": {
         "tytul": "12 lingue",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Schermo protetto.",
-        "opis": "L’app blocca screenshot e registrazione dello schermo e mostra un’anteprima vuota nell’elenco delle app recenti: i tuoi importi non trapelano né tramite uno screenshot né con la condivisione dello schermo."
+        "opis": "Per impostazione predefinita l’app blocca screenshot e registrazione dello schermo e mostra un’anteprima vuota nell’elenco delle app recenti: i tuoi importi non finiscono per errore nella galleria né su uno schermo condiviso. Se vuoi fare uno screenshot, consentilo nelle Impostazioni."
       },
       {
         "id": "wspolny",

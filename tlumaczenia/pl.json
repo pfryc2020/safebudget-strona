@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Własne okresy",
-        "opis": "Okres rozliczeniowy może zaczynać się w dniu wypłaty, a nie pierwszego dnia miesiąca."
+        "opis": "Okres rozliczeniowy może zaczynać się w dniu wypłaty, a nie pierwszego dnia miesiąca — także od razu dla całego roku."
       },
       "jezyki": {
         "tytul": "12 języków",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Ekran chroniony.",
-        "opis": "Aplikacja blokuje zrzuty i nagrywanie ekranu, a na liście ostatnich aplikacji pokazuje pusty podgląd — kwoty nie wyciekną przez zrzut ekranu ani udostępnianie ekranu."
+        "opis": "Domyślnie aplikacja blokuje zrzuty i nagrywanie ekranu, a na liście ostatnich aplikacji pokazuje pusty podgląd — kwoty nie trafią przypadkiem do galerii ani na udostępniany ekran. Gdy chcesz zrobić zrzut, zezwolisz na to w Ustawieniach."
       },
       {
         "id": "wspolny",

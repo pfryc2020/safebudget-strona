@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Periodos a tu medida",
-        "opis": "El periodo de presupuesto puede empezar el día de cobro en lugar del primer día del mes."
+        "opis": "Un periodo puede empezar el día de cobro y no el día 1 del mes, incluso para todo un año de una vez."
       },
       "jezyki": {
         "tytul": "12 idiomas",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Pantalla protegida.",
-        "opis": "La app bloquea las capturas y la grabación de pantalla, y muestra una vista previa vacía en la lista de apps recientes: tus importes no se filtran por una captura de pantalla ni al compartir la pantalla."
+        "opis": "Por defecto, la app bloquea las capturas y la grabación de pantalla, y muestra una vista previa vacía en la lista de apps recientes: tus importes no acaban por descuido en la galería ni en una pantalla compartida. Si quieres hacer una captura, permítela en Ajustes."
       },
       {
         "id": "wspolny",

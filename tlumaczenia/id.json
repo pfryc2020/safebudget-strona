@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Periode sesuai kebutuhan",
-        "opis": "Periode anggaran bisa dimulai pada hari gajian, bukan pada tanggal 1 setiap bulan."
+        "opis": "Periode bisa dimulai pada hari gajian, bukan tanggal 1 — bahkan sekaligus untuk satu tahun penuh."
       },
       "jezyki": {
         "tytul": "12 bahasa",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Layar terlindungi.",
-        "opis": "Aplikasi memblokir tangkapan dan perekaman layar, serta menampilkan pratinjau kosong di daftar aplikasi terbaru — jumlah uang Anda tidak bocor lewat tangkapan layar atau berbagi layar."
+        "opis": "Secara bawaan, aplikasi memblokir tangkapan dan perekaman layar, serta menampilkan pratinjau kosong di daftar aplikasi terbaru — jumlah uang Anda tidak masuk ke galeri atau layar yang dibagikan secara tidak sengaja. Jika ingin mengambil tangkapan layar, izinkan di Pengaturan."
       },
       {
         "id": "wspolny",

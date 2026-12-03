@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Your own periods",
-        "opis": "A budget period can start on payday instead of the first day of the month."
+        "opis": "A budget period can start on payday instead of the first day of the month — even for a whole year at once."
       },
       "jezyki": {
         "tytul": "12 languages",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Protected screen.",
-        "opis": "The app blocks screenshots and screen recording, and shows a blank preview in the recent apps list — your amounts won’t leak through a screenshot or screen sharing."
+        "opis": "By default the app blocks screenshots and screen recording, and shows a blank preview in the recent apps list — your amounts won’t end up in the gallery or on a shared screen by accident. When you want a screenshot, allow it in Settings."
       },
       {
         "id": "wspolny",

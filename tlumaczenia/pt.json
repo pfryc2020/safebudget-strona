@@ -106,7 +106,7 @@
       },
       "okresy": {
         "tytul": "Períodos do seu jeito",
-        "opis": "O período de apuração pode começar no dia do pagamento, e não no primeiro dia do mês."
+        "opis": "O período pode começar no dia do salário, e não no dia 1 do mês — inclusive para o ano inteiro de uma vez."
       },
       "jezyki": {
         "tytul": "12 idiomas",
@@ -222,7 +222,7 @@
       {
         "id": "ekran",
         "tytul": "Tela protegida.",
-        "opis": "O app bloqueia capturas e gravação de tela e mostra uma prévia vazia na lista de apps recentes — seus valores não vazam por uma captura de tela nem pelo compartilhamento de tela."
+        "opis": "Por padrão, o app bloqueia capturas e gravação de tela e mostra uma prévia vazia na lista de apps recentes — seus valores não vão parar por engano na galeria nem numa tela compartilhada. Quando quiser fazer uma captura, permita-a nas Configurações."
       },
       {
         "id": "wspolny",
