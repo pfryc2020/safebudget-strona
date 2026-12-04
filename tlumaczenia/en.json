@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Works fully offline.",
-        "opis": "The app needs no internet connection and sends nothing — no accounts, no ads, no tracking and no usage statistics. Bank files are read only on your phone. Internet is needed only to buy the Pro version in the Google Play Store — without any budget data."
+        "tytul": "Works offline.",
+        "opis": "Day to day the app needs no internet connection and sends nothing — no accounts, no ads, no tracking and no usage statistics. Bank files are read only on your phone. Internet is needed only to buy the Pro version in the Google Play Store and for the optional shared budget in the cloud — in both cases without any readable budget data."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "Does the app need an account or the internet?",
-        "odpowiedz": "No. Safe Budget works fully offline and has no accounts at all. Your data never reaches the author's server. The internet is needed only to buy the Pro version and for the shared budget in the cloud, if you turn it on — the file is then transferred by your cloud app."
+        "odpowiedz": "No. Safe Budget works offline and has no accounts at all. Your data never reaches the author's server. The internet is needed only to buy the Pro version and for the shared budget in the cloud, if you turn it on — the file is then transferred by your cloud app."
       },
       {
         "pytanie": "Can I see how the app works first?",
-        "odpowiedz": "Yes. At the end of the first setup choose “See a sample first”, or open More → Sample budget at any time. The sample data never mixes with yours, and “Remove sample data” ends the preview with one tap."
+        "odpowiedz": "Yes. At the end of the first setup choose “See a sample first”, or open More → Sample budget at any time. The sample data never mixes with yours, and “Close sample budget” ends the preview with one tap."
       },
       {
         "pytanie": "Which banks can I import statements from?",

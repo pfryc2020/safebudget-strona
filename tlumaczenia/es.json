@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Funciona totalmente sin conexión.",
-        "opis": "La aplicación no necesita internet y no envía nada: sin cuentas, sin anuncios, sin rastreo y sin estadísticas de uso. Los archivos del banco se leen únicamente en tu teléfono. Solo se necesita internet para comprar la versión Pro en Google Play Store, sin ningún dato del presupuesto."
+        "tytul": "Funciona sin conexión.",
+        "opis": "En el uso diario la aplicación no necesita internet y no envía nada: sin cuentas, sin anuncios, sin rastreo y sin estadísticas de uso. Los archivos del banco se leen únicamente en tu teléfono. Solo se necesita internet para comprar la versión Pro en Google Play Store y para el presupuesto compartido opcional en la nube, en ambos casos sin ningún dato del presupuesto legible."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "¿La app necesita una cuenta o internet?",
-        "odpowiedz": "No. Safe Budget funciona totalmente sin conexión y no tiene cuentas. Tus datos nunca llegan a un servidor del autor. Internet solo hace falta para comprar la versión Pro y para el presupuesto compartido en la nube, si lo activas: el archivo lo transfiere entonces la app de tu nube."
+        "odpowiedz": "No. Safe Budget funciona sin conexión y no tiene cuentas. Tus datos nunca llegan a un servidor del autor. Internet solo hace falta para comprar la versión Pro y para el presupuesto compartido en la nube, si lo activas: el archivo lo transfiere entonces la app de tu nube."
       },
       {
         "pytanie": "¿Puedo ver primero cómo funciona la app?",
-        "odpowiedz": "Sí. Al final de la configuración inicial elige «Ver primero el ejemplo», o abre en cualquier momento Más → Presupuesto de ejemplo. Los datos de ejemplo nunca se mezclan con los tuyos, y «Eliminar datos de ejemplo» cierra la vista previa con un toque."
+        "odpowiedz": "Sí. Al final de la configuración inicial elige «Ver primero el ejemplo», o abre en cualquier momento Más → Presupuesto de ejemplo. Los datos de ejemplo nunca se mezclan con los tuyos, y «Cerrar el presupuesto de ejemplo» cierra la vista previa con un toque."
       },
       {
         "pytanie": "¿De qué bancos puedo importar extractos?",

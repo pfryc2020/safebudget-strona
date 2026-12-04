@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Funktioniert komplett offline.",
-        "opis": "Die App braucht kein Internet und sendet nichts – keine Konten, keine Werbung, kein Tracking und keine Nutzungsstatistiken. Bankdateien werden ausschließlich auf deinem Telefon gelesen. Internet wird nur für den Kauf der Pro-Version im Google Play Store benötigt – ohne jegliche Budgetdaten."
+        "tytul": "Funktioniert offline.",
+        "opis": "Im Alltag braucht die App kein Internet und sendet nichts – keine Konten, keine Werbung, kein Tracking und keine Nutzungsstatistiken. Bankdateien werden ausschließlich auf deinem Telefon gelesen. Internet wird nur für den Kauf der Pro-Version im Google Play Store und für das optionale gemeinsame Budget in der Cloud benötigt – in beiden Fällen ohne lesbare Budgetdaten."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "Brauche ich ein Konto oder Internet?",
-        "odpowiedz": "Nein. Safe Budget funktioniert vollständig offline und hat keine Konten. Deine Daten gelangen nie auf einen Server des Autors. Internet brauchst du nur für den Kauf der Pro-Version und für das gemeinsame Budget in der Cloud, falls du es einschaltest — die Datei überträgt dann die App deines Cloud-Dienstes."
+        "odpowiedz": "Nein. Safe Budget funktioniert offline und hat keine Konten. Deine Daten gelangen nie auf einen Server des Autors. Internet brauchst du nur für den Kauf der Pro-Version und für das gemeinsame Budget in der Cloud, falls du es einschaltest — die Datei überträgt dann die App deines Cloud-Dienstes."
       },
       {
         "pytanie": "Kann ich mir zuerst ansehen, wie die App funktioniert?",
-        "odpowiedz": "Ja. Wähle am Ende der Ersteinrichtung „Zuerst das Beispiel ansehen“ oder öffne jederzeit Mehr → Beispielbudget. Die Beispieldaten vermischen sich nie mit deinen, und „Beispieldaten entfernen“ beendet die Vorschau mit einem Tippen."
+        "odpowiedz": "Ja. Wähle am Ende der Ersteinrichtung „Zuerst das Beispiel ansehen“ oder öffne jederzeit Mehr → Beispielbudget. Die Beispieldaten vermischen sich nie mit deinen, und „Beispielbudget schließen“ beendet die Vorschau mit einem Tippen."
       },
       {
         "pytanie": "Von welchen Banken kann ich Auszüge importieren?",

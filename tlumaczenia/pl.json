@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Działa w pełni offline.",
-        "opis": "Aplikacja nie potrzebuje internetu i niczego nie wysyła — nie ma kont, reklam, śledzenia ani statystyk użycia. Pliki z banku są odczytywane wyłącznie w telefonie. Internet jest potrzebny tylko do zakupu wersji Pro w Sklepie Google Play — bez żadnych danych z budżetu."
+        "tytul": "Działa offline.",
+        "opis": "Na co dzień aplikacja nie potrzebuje internetu i niczego nie wysyła — nie ma kont, reklam, śledzenia ani statystyk użycia. Pliki z banku są odczytywane wyłącznie w telefonie. Internet jest potrzebny tylko do zakupu wersji Pro w Sklepie Google Play oraz do opcjonalnego wspólnego budżetu w chmurze — w obu przypadkach bez jawnych danych z budżetu."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "Czy aplikacja wymaga konta lub internetu?",
-        "odpowiedz": "Nie. Safe Budget działa w pełni offline i nie ma żadnych kont. Twoje dane nigdy nie trafiają na serwer autora. Internet jest potrzebny tylko do zakupu wersji Pro oraz do wspólnego budżetu w chmurze, jeśli go włączysz — plik przesyła wtedy aplikacja Twojej chmury."
+        "odpowiedz": "Nie. Safe Budget działa offline i nie ma żadnych kont. Twoje dane nigdy nie trafiają na serwer autora. Internet jest potrzebny tylko do zakupu wersji Pro oraz do wspólnego budżetu w chmurze, jeśli go włączysz — plik przesyła wtedy aplikacja Twojej chmury."
       },
       {
         "pytanie": "Czy mogę najpierw zobaczyć, jak działa aplikacja?",
-        "odpowiedz": "Tak. Na końcu pierwszej konfiguracji wybierz „Najpierw obejrzyj przykład” albo w dowolnej chwili otwórz Więcej → Przykładowy budżet. Przykładowe dane nie mieszają się z Twoimi, a „Usuń przykładowe dane” kończy podgląd jednym dotknięciem."
+        "odpowiedz": "Tak. Na końcu pierwszej konfiguracji wybierz „Najpierw obejrzyj przykład” albo w dowolnej chwili otwórz Więcej → Przykładowy budżet. Przykładowe dane nie mieszają się z Twoimi, a „Zamknij przykładowy budżet” kończy podgląd jednym dotknięciem."
       },
       {
         "pytanie": "Z jakich banków mogę importować wyciągi?",

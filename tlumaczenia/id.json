@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Bekerja sepenuhnya secara luring.",
-        "opis": "Aplikasi tidak memerlukan internet dan tidak mengirim apa pun — tidak ada akun, iklan, pelacakan, maupun statistik penggunaan. Berkas dari bank hanya dibaca di ponsel Anda. Internet hanya diperlukan untuk membeli versi Pro di Google Play Store — tanpa data anggaran apa pun."
+        "tytul": "Bekerja secara luring.",
+        "opis": "Sehari-hari aplikasi tidak memerlukan internet dan tidak mengirim apa pun — tidak ada akun, iklan, pelacakan, maupun statistik penggunaan. Berkas dari bank hanya dibaca di ponsel Anda. Internet hanya diperlukan untuk membeli versi Pro di Google Play Store dan untuk anggaran bersama opsional di cloud — pada keduanya tanpa data anggaran yang dapat dibaca."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "Apakah aplikasi ini memerlukan akun atau internet?",
-        "odpowiedz": "Tidak. Safe Budget bekerja sepenuhnya offline dan tidak memiliki akun. Data Anda tidak pernah sampai ke server milik pembuatnya. Internet hanya diperlukan untuk membeli versi Pro dan untuk anggaran bersama di cloud, jika Anda mengaktifkannya — berkasnya lalu dikirim oleh aplikasi cloud Anda."
+        "odpowiedz": "Tidak. Safe Budget bekerja offline dan tidak memiliki akun. Data Anda tidak pernah sampai ke server milik pembuatnya. Internet hanya diperlukan untuk membeli versi Pro dan untuk anggaran bersama di cloud, jika Anda mengaktifkannya — berkasnya lalu dikirim oleh aplikasi cloud Anda."
       },
       {
         "pytanie": "Bisakah saya melihat cara kerja aplikasi terlebih dahulu?",
-        "odpowiedz": "Bisa. Di akhir pengaturan awal, pilih “Lihat contoh dulu”, atau buka kapan saja Lainnya → Anggaran contoh. Data contoh tidak pernah tercampur dengan data Anda, dan “Hapus data contoh” menutup pratinjau dengan satu ketukan."
+        "odpowiedz": "Bisa. Di akhir pengaturan awal, pilih “Lihat contoh dulu”, atau buka kapan saja Lainnya → Anggaran contoh. Data contoh tidak pernah tercampur dengan data Anda, dan “Tutup anggaran contoh” menutup pratinjau dengan satu ketukan."
       },
       {
         "pytanie": "Dari bank mana saja saya bisa mengimpor mutasi rekening?",

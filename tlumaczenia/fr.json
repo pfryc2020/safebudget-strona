@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Fonctionne entièrement hors ligne.",
-        "opis": "L’application n’a pas besoin d’Internet et n’envoie rien : pas de compte, pas de publicité, ni suivi ni statistiques d’utilisation. Les fichiers bancaires sont lus uniquement sur votre téléphone. Internet n’est nécessaire que pour acheter la version Pro sur le Google Play Store — sans aucune donnée de votre budget."
+        "tytul": "Fonctionne hors ligne.",
+        "opis": "Au quotidien, l’application n’a pas besoin d’Internet et n’envoie rien : pas de compte, pas de publicité, ni suivi ni statistiques d’utilisation. Les fichiers bancaires sont lus uniquement sur votre téléphone. Internet n’est nécessaire que pour acheter la version Pro sur le Google Play Store et pour le budget partagé facultatif dans le cloud — dans les deux cas sans aucune donnée de budget lisible."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "L’application nécessite-t-elle un compte ou Internet ?",
-        "odpowiedz": "Non. Safe Budget fonctionne entièrement hors ligne et n’a aucun compte. Vos données n’arrivent jamais sur un serveur de l’auteur. Internet n’est nécessaire que pour acheter la version Pro et pour le budget partagé dans le cloud, si vous l’activez : le fichier est alors transféré par l’application de votre cloud."
+        "odpowiedz": "Non. Safe Budget fonctionne hors ligne et n’a aucun compte. Vos données n’arrivent jamais sur un serveur de l’auteur. Internet n’est nécessaire que pour acheter la version Pro et pour le budget partagé dans le cloud, si vous l’activez : le fichier est alors transféré par l’application de votre cloud."
       },
       {
         "pytanie": "Puis-je d’abord voir comment fonctionne l’application ?",
-        "odpowiedz": "Oui. À la fin de la première configuration, choisissez « Voir d’abord l’exemple », ou ouvrez à tout moment Plus → Budget d’exemple. Les données d’exemple ne se mélangent jamais aux vôtres, et « Supprimer les données d’exemple » termine l’aperçu d’un seul geste."
+        "odpowiedz": "Oui. À la fin de la première configuration, choisissez « Voir d’abord l’exemple », ou ouvrez à tout moment Plus → Budget d’exemple. Les données d’exemple ne se mélangent jamais aux vôtres, et « Fermer le budget d’exemple » termine l’aperçu d’un seul geste."
       },
       {
         "pytanie": "De quelles banques puis-je importer des relevés ?",

@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Funciona totalmente offline.",
-        "opis": "O app não precisa de internet e não envia nada — não há contas, anúncios, rastreamento nem estatísticas de uso. Os arquivos do banco são lidos somente no seu celular. A internet só é necessária para comprar a versão Pro na Google Play Store — sem nenhum dado do orçamento."
+        "tytul": "Funciona offline.",
+        "opis": "No dia a dia o app não precisa de internet e não envia nada — não há contas, anúncios, rastreamento nem estatísticas de uso. Os arquivos do banco são lidos somente no seu celular. A internet só é necessária para comprar a versão Pro na Google Play Store e para o orçamento compartilhado opcional na nuvem — nos dois casos sem nenhum dado do orçamento legível."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "O app precisa de conta ou de internet?",
-        "odpowiedz": "Não. O Safe Budget funciona totalmente offline e não tem contas. Seus dados nunca chegam a um servidor do autor. A internet só é necessária para comprar a versão Pro e para o orçamento compartilhado na nuvem, se você ativá-lo — o arquivo é então transferido pelo app da sua nuvem."
+        "odpowiedz": "Não. O Safe Budget funciona offline e não tem contas. Seus dados nunca chegam a um servidor do autor. A internet só é necessária para comprar a versão Pro e para o orçamento compartilhado na nuvem, se você ativá-lo — o arquivo é então transferido pelo app da sua nuvem."
       },
       {
         "pytanie": "Posso ver primeiro como o app funciona?",
-        "odpowiedz": "Sim. No fim da configuração inicial, escolha “Ver o exemplo primeiro” ou abra a qualquer momento Mais → Orçamento de exemplo. Os dados de exemplo nunca se misturam com os seus, e “Remover dados de exemplo” encerra a prévia com um toque."
+        "odpowiedz": "Sim. No fim da configuração inicial, escolha “Ver o exemplo primeiro” ou abra a qualquer momento Mais → Orçamento de exemplo. Os dados de exemplo nunca se misturam com os seus, e “Fechar orçamento de exemplo” encerra a prévia com um toque."
       },
       {
         "pytanie": "De quais bancos posso importar extratos?",

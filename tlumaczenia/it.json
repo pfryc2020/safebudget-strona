@@ -196,8 +196,8 @@
     "lista": [
       {
         "id": "offline",
-        "tytul": "Funziona completamente offline.",
-        "opis": "L’app non ha bisogno di internet e non invia nulla: niente account, pubblicità, tracciamento né statistiche d’uso. I file della banca vengono letti solo sul tuo telefono. Internet serve solo per acquistare la versione Pro sul Google Play Store, senza alcun dato del bilancio."
+        "tytul": "Funziona offline.",
+        "opis": "Nell’uso quotidiano l’app non ha bisogno di internet e non invia nulla: niente account, pubblicità, tracciamento né statistiche d’uso. I file della banca vengono letti solo sul tuo telefono. Internet serve solo per acquistare la versione Pro sul Google Play Store e per il budget condiviso facoltativo nel cloud, in entrambi i casi senza alcun dato del bilancio leggibile."
       },
       {
         "id": "szyfrowanie",
@@ -294,11 +294,11 @@
     "lista": [
       {
         "pytanie": "L’app richiede un account o internet?",
-        "odpowiedz": "No. Safe Budget funziona completamente offline e non ha account. I tuoi dati non arrivano mai su un server dell’autore. Internet serve solo per acquistare la versione Pro e per il budget condiviso nel cloud, se lo attivi: il file viene poi trasferito dall’app del tuo cloud."
+        "odpowiedz": "No. Safe Budget funziona offline e non ha account. I tuoi dati non arrivano mai su un server dell’autore. Internet serve solo per acquistare la versione Pro e per il budget condiviso nel cloud, se lo attivi: il file viene poi trasferito dall’app del tuo cloud."
       },
       {
         "pytanie": "Posso prima vedere come funziona l’app?",
-        "odpowiedz": "Sì. Alla fine della prima configurazione scegli «Prima guarda l’esempio», oppure apri in qualsiasi momento Altro → Budget di esempio. I dati di esempio non si mescolano mai con i tuoi e «Elimina i dati di esempio» chiude l’anteprima con un tocco."
+        "odpowiedz": "Sì. Alla fine della prima configurazione scegli «Prima guarda l’esempio», oppure apri in qualsiasi momento Altro → Budget di esempio. I dati di esempio non si mescolano mai con i tuoi e «Chiudi il budget di esempio» chiude l’anteprima con un tocco."
       },
       {
         "pytanie": "Da quali banche posso importare gli estratti conto?",
