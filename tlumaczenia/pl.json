@@ -310,7 +310,7 @@
       },
       {
         "pytanie": "Czy mogę prowadzić budżet razem z bliskimi na kilku telefonach?",
-        "odpowiedz": "Tak, w wersji Pro: Więcej → Ustawienia → Wspólny budżet w chmurze. Wszystkie telefony korzystają z jednego zaszyfrowanego pliku w Twojej chmurze (np. Dysk Google, OneDrive, Dropbox), a zmiany z kilku telefonów łączą się same. Plik otwiera tylko hasło wspólnego budżetu — bez niego nikt go nie odczyta, także dostawca chmury. Każdy telefon ma własny PIN. Zmiany docierają na inne telefony zwykle w kilka sekund do kilku minut — tempo zależy od aplikacji chmury, a synchronizacja działa, gdy aplikacja jest otwarta."
+        "odpowiedz": "Tak, w wersji Pro: Więcej → Ustawienia → Wspólny budżet w chmurze. Wszystkie telefony korzystają z jednego zaszyfrowanego pliku w Twojej chmurze (np. Dysk Google, OneDrive), a zmiany z kilku telefonów łączą się same. Plik otwiera tylko hasło wspólnego budżetu — bez niego nikt go nie odczyta, także dostawca chmury. Każdy telefon ma własny PIN. Zmiany docierają na inne telefony zwykle w kilka sekund do kilku minut — tempo zależy od aplikacji chmury, a synchronizacja działa, gdy aplikacja jest otwarta."
       },
       {
         "pytanie": "Co jeśli zapomnę PIN?",

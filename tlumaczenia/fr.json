@@ -310,7 +310,7 @@
       },
       {
         "pytanie": "Puis-je tenir un budget à plusieurs, sur plusieurs téléphones ?",
-        "odpowiedz": "Oui, dans la version Pro : Plus → Paramètres → Budget partagé dans le cloud. Tous les téléphones utilisent un seul fichier chiffré dans votre cloud (par exemple Google Drive, OneDrive, Dropbox), et les modifications de plusieurs téléphones se fusionnent toutes seules. Seul le mot de passe du budget partagé ouvre le fichier : sans lui, personne ne peut le lire, pas même le fournisseur du cloud. Chaque téléphone garde son propre code PIN. Les modifications arrivent en général sur les autres téléphones en quelques secondes à quelques minutes : le rythme dépend de l’application du cloud, et la synchronisation fonctionne lorsque l’application est ouverte."
+        "odpowiedz": "Oui, dans la version Pro : Plus → Paramètres → Budget partagé dans le cloud. Tous les téléphones utilisent un seul fichier chiffré dans votre cloud (par exemple Google Drive, OneDrive), et les modifications de plusieurs téléphones se fusionnent toutes seules. Seul le mot de passe du budget partagé ouvre le fichier : sans lui, personne ne peut le lire, pas même le fournisseur du cloud. Chaque téléphone garde son propre code PIN. Les modifications arrivent en général sur les autres téléphones en quelques secondes à quelques minutes : le rythme dépend de l’application du cloud, et la synchronisation fonctionne lorsque l’application est ouverte."
       },
       {
         "pytanie": "Et si j’oublie mon code PIN ?",
