@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget na tela inicial",
-        "opis": "Quanto ainda dá para gastar no período e quanto você já guardou, direto na tela inicial; “+” abre uma nova transação. Você pode ocultar os valores."
+        "opis": "O saldo do período, os gastos em relação ao planejado e quanto você já guardou, direto na tela inicial; “+” abre uma nova transação. Você pode ocultar os valores."
       },
       "wspolny": {
         "tytul": "Orçamento compartilhado na nuvem",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Permissões",
-        "tresc": "<p>O app não usa seus contatos, localização, câmera nem microfone. A impressão digital e o rosto são reconhecidos pelo sistema Android — e só se você ativar o desbloqueio por impressão digital ou rosto. O app recebe apenas a informação de que o reconhecimento deu certo ou não; a digital ou a imagem do seu rosto nunca chegam a ele.</p><p>A foto de um cupom é tirada pelo app de câmera do celular ou escolhida na galeria — sempre a seu pedido. Os lembretes (versão Pro) são notificações criadas pelo próprio celular, sem internet. Eles precisam de permissão para mostrar notificações, que você pode retirar a qualquer momento nas configurações do celular, e o conteúdo deles fica oculto na tela de bloqueio.</p><p>Os alertas da previsão (versão Pro) — quando os gastos de uma categoria chegam a 90% do previsto e quando o ultrapassam — também são criados pelo próprio celular, sem internet, com a mesma permissão de notificações. O widget na tela inicial (versão Pro) mostra, sem PIN, quanto resta para gastar no período atual (ou o saldo do período) e quanto foi guardado; o app guarda esse texto no próprio armazenamento do celular. Em Configurações você pode ocultar os valores — o widget passa a mostrar um cadeado e nenhum valor é guardado.</p>"
+        "tresc": "<p>O app não usa seus contatos, localização, câmera nem microfone. A impressão digital e o rosto são reconhecidos pelo sistema Android — e só se você ativar o desbloqueio por impressão digital ou rosto. O app recebe apenas a informação de que o reconhecimento deu certo ou não; a digital ou a imagem do seu rosto nunca chegam a ele.</p><p>A foto de um cupom é tirada pelo app de câmera do celular ou escolhida na galeria — sempre a seu pedido. Os lembretes (versão Pro) são notificações criadas pelo próprio celular, sem internet. Eles precisam de permissão para mostrar notificações, que você pode retirar a qualquer momento nas configurações do celular, e o conteúdo deles fica oculto na tela de bloqueio.</p><p>Os alertas da previsão (versão Pro) — quando os gastos de uma categoria chegam a 90% do previsto e quando o ultrapassam — também são criados pelo próprio celular, sem internet, com a mesma permissão de notificações. O widget na tela inicial (versão Pro) mostra, sem PIN, o saldo do período atual, quanto já foi gasto da previsão de despesas e quanto foi guardado; o app guarda esse texto no próprio armazenamento do celular. Em Configurações você pode ocultar os valores — o widget passa a mostrar um cadeado e nenhum valor é guardado.</p>"
       },
       {
         "tytul": "7. Exclusão dos dados",

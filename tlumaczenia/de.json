@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget auf dem Startbildschirm",
-        "opis": "Wie viel in diesem Zeitraum noch übrig ist und wie viel du zurückgelegt hast — direkt auf dem Startbildschirm, und „+“ öffnet eine neue Buchung. Die Beträge lassen sich ausblenden."
+        "opis": "Saldo des Zeitraums, Ausgaben im Vergleich zum Plan und wie viel du zurückgelegt hast — direkt auf dem Startbildschirm, und „+“ öffnet eine neue Buchung. Die Beträge lassen sich ausblenden."
       },
       "wspolny": {
         "tytul": "Gemeinsames Budget in der Cloud",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Berechtigungen",
-        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p><p>Plan-Benachrichtigungen (Pro-Version) — wenn die Ausgaben einer Kategorie 90 % des Plans erreichen und wenn sie ihn überschreiten — erstellt das Handy ebenfalls selbst, ohne Internet, mit derselben Erlaubnis für Benachrichtigungen. Das Widget auf dem Startbildschirm (Pro-Version) zeigt ohne PIN, wie viel im aktuellen Zeitraum noch übrig ist (oder den Saldo des Zeitraums) und wie viel zurückgelegt wurde; die App speichert diesen Text in ihrem eigenen Speicher auf dem Handy. In den Einstellungen kannst du die Beträge ausblenden — das Widget zeigt dann ein Schloss, und es werden keine Beträge gespeichert.</p>"
+        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p><p>Plan-Benachrichtigungen (Pro-Version) — wenn die Ausgaben einer Kategorie 90 % des Plans erreichen und wenn sie ihn überschreiten — erstellt das Handy ebenfalls selbst, ohne Internet, mit derselben Erlaubnis für Benachrichtigungen. Das Widget auf dem Startbildschirm (Pro-Version) zeigt ohne PIN den Saldo des aktuellen Zeitraums, wie viel vom Ausgabenplan ausgegeben wurde und wie viel zurückgelegt wurde; die App speichert diesen Text in ihrem eigenen Speicher auf dem Handy. In den Einstellungen kannst du die Beträge ausblenden — das Widget zeigt dann ein Schloss, und es werden keine Beträge gespeichert.</p>"
       },
       {
         "tytul": "7. Löschen der Daten",

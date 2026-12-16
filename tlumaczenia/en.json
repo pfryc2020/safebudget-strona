@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Home screen widget",
-        "opis": "How much is left to spend this period and how much you’ve saved — right on your home screen, and “+” opens a new transaction. You can hide the amounts."
+        "opis": "Your period balance, spending against the plan and how much you’ve saved — right on your home screen, and “+” opens a new transaction. You can hide the amounts."
       },
       "wspolny": {
         "tytul": "Shared budget in the cloud",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Permissions",
-        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p><p>Plan alerts (Pro version) — when spending in a category reaches 90% of the plan and when it goes over — are also created by the phone itself, without the internet, under the same notification permission. The home screen widget (Pro version) shows, without the PIN, how much is left to spend in the current period (or the period balance) and how much has been put into savings; the app stores this text in its own storage on the phone. In Settings you can hide the amounts — the widget then shows a padlock and no amounts are stored.</p>"
+        "tresc": "<p>The app does not use your contacts, location, camera or microphone. Your fingerprint and face are recognised by the Android system — and only if you turn on fingerprint or face unlock. The app only learns whether recognition succeeded; the fingerprint or the image of your face never reaches it.</p><p>A receipt photo is taken by the phone’s own camera app or picked from your gallery — always at your request. Reminders (Pro version) are notifications created on the phone itself, without the internet. They need permission to show notifications, which you can withdraw at any time in your phone settings, and their content is hidden on the lock screen.</p><p>Plan alerts (Pro version) — when spending in a category reaches 90% of the plan and when it goes over — are also created by the phone itself, without the internet, under the same notification permission. The home screen widget (Pro version) shows, without the PIN, the current period balance, how much has been spent of the expense plan and how much has been put into savings; the app stores this text in its own storage on the phone. In Settings you can hide the amounts — the widget then shows a padlock and no amounts are stored.</p>"
       },
       {
         "tytul": "7. Deleting data",

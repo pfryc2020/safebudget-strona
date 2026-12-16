@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widżet na ekranie głównym",
-        "opis": "Ile zostało do wydania w tym okresie i ile już odłożono — widać od razu na ekranie głównym, a „+” otwiera dodawanie transakcji. Kwoty możesz ukryć."
+        "opis": "Saldo okresu, wydatki na tle planu i to, ile już odłożono — widać od razu na ekranie głównym, a „+” otwiera dodawanie transakcji. Kwoty możesz ukryć."
       },
       "wspolny": {
         "tytul": "Wspólny budżet w chmurze",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Uprawnienia",
-        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p><p>Powiadomienia o planie (wersja Pro) — gdy wydatki kategorii dojdą do 90% planu i gdy go przekroczą — telefon też tworzy sam, bez internetu, na podstawie tej samej zgody na powiadomienia. Widżet na ekranie głównym (wersja Pro) pokazuje bez PIN-u, ile zostało do wydania w bieżącym okresie (albo saldo okresu) i ile odłożono na oszczędności; aplikacja zapisuje ten tekst w swojej pamięci w telefonie. W Ustawieniach możesz ukryć kwoty — widżet pokaże wtedy kłódkę, a kwoty nie będą nigdzie zapisywane.</p>"
+        "tresc": "<p>Aplikacja nie korzysta z kontaktów, lokalizacji, aparatu ani mikrofonu. Odcisk palca i twarz rozpoznaje system Android — tylko wtedy, gdy włączysz odblokowywanie odciskiem palca lub twarzą. Aplikacja dostaje wyłącznie informację, czy rozpoznanie się powiodło; sam odcisk ani obraz twarzy nigdy do niej nie trafiają.</p><p>Zdjęcie paragonu robi systemowa aplikacja aparatu albo wybierasz je z galerii — zawsze na Twoje polecenie. Przypomnienia (wersja Pro) to powiadomienia tworzone w samym telefonie, bez internetu. Wymagają zgody na powiadomienia, którą możesz w każdej chwili cofnąć w ustawieniach telefonu, a ich treść jest ukryta na zablokowanym ekranie.</p><p>Powiadomienia o planie (wersja Pro) — gdy wydatki kategorii dojdą do 90% planu i gdy go przekroczą — telefon też tworzy sam, bez internetu, na podstawie tej samej zgody na powiadomienia. Widżet na ekranie głównym (wersja Pro) pokazuje bez PIN-u saldo bieżącego okresu, ile wydano z planu wydatków i ile odłożono na oszczędności; aplikacja zapisuje ten tekst w swojej pamięci w telefonie. W Ustawieniach możesz ukryć kwoty — widżet pokaże wtedy kłódkę, a kwoty nie będą nigdzie zapisywane.</p>"
       },
       {
         "tytul": "7. Usunięcie danych",

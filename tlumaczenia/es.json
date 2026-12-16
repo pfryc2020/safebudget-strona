@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget en la pantalla de inicio",
-        "opis": "Cuánto te queda por gastar en el periodo y cuánto has ahorrado, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
+        "opis": "El saldo del periodo, lo gastado frente al plan y cuánto has ahorrado, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
       },
       "wspolny": {
         "tytul": "Presupuesto compartido en la nube",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Permisos",
-        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p><p>Los avisos del plan (versión Pro) —cuando los gastos de una categoría llegan al 90 % del plan y cuando lo superan— también los crea el propio teléfono, sin internet, con el mismo permiso de notificaciones. El widget en la pantalla de inicio (versión Pro) muestra sin PIN cuánto queda por gastar en el periodo actual (o el saldo del periodo) y cuánto se ha ahorrado; la app guarda ese texto en su propio almacenamiento del teléfono. En Ajustes puedes ocultar los importes: el widget muestra entonces un candado y no se guarda ningún importe.</p>"
+        "tresc": "<p>La app no usa tus contactos, tu ubicación, la cámara ni el micrófono. Tu huella dactilar y tu rostro los reconoce el sistema Android, y solo si activas el desbloqueo con huella dactilar o rostro. La app solo sabe si el reconocimiento ha funcionado; la huella o la imagen de tu rostro nunca llegan a ella.</p><p>La foto de un tique la hace la app de cámara del teléfono, o la eliges de tu galería, siempre a petición tuya. Los recordatorios (versión Pro) son notificaciones creadas por el propio teléfono, sin internet. Necesitan permiso para mostrar notificaciones, que puedes retirar en cualquier momento en los ajustes del teléfono, y su contenido se oculta en la pantalla de bloqueo.</p><p>Los avisos del plan (versión Pro) —cuando los gastos de una categoría llegan al 90 % del plan y cuando lo superan— también los crea el propio teléfono, sin internet, con el mismo permiso de notificaciones. El widget en la pantalla de inicio (versión Pro) muestra sin PIN el saldo del periodo actual, cuánto se ha gastado del plan de gastos y cuánto se ha ahorrado; la app guarda ese texto en su propio almacenamiento del teléfono. En Ajustes puedes ocultar los importes: el widget muestra entonces un candado y no se guarda ningún importe.</p>"
       },
       {
         "tytul": "7. Eliminación de datos",

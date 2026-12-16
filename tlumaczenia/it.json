@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget nella schermata Home",
-        "opis": "Quanto ti resta da spendere nel periodo e quanto hai risparmiato, direttamente nella schermata Home; «+» apre una nuova transazione. Puoi nascondere gli importi."
+        "opis": "Il saldo del periodo, le spese rispetto al piano e quanto hai risparmiato, direttamente nella schermata Home; «+» apre una nuova transazione. Puoi nascondere gli importi."
       },
       "wspolny": {
         "tytul": "Budget condiviso nel cloud",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Autorizzazioni",
-        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p><p>Anche gli avvisi sul budget (versione Pro) — quando le spese di una categoria arrivano al 90% del previsto e quando lo superano — li crea il telefono stesso, senza internet, con lo stesso permesso per le notifiche. Il widget nella schermata Home (versione Pro) mostra senza PIN quanto resta da spendere nel periodo corrente (o il saldo del periodo) e quanto è stato messo da parte; l’app salva questo testo nella propria memoria sul telefono. In Impostazioni puoi nascondere gli importi: il widget mostra allora un lucchetto e nessun importo viene salvato.</p>"
+        "tresc": "<p>L’app non usa contatti, posizione, fotocamera né microfono. L’impronta digitale e il volto vengono riconosciuti dal sistema Android, e solo se attivi lo sblocco con impronta digitale o volto. L’app sa soltanto se il riconoscimento è riuscito: l’impronta o l’immagine del tuo volto non arrivano mai all’app.</p><p>La foto di uno scontrino viene scattata dall’app fotocamera del telefono o scelta dalla galleria, sempre su tua richiesta. I promemoria (versione Pro) sono notifiche create dal telefono stesso, senza internet. Richiedono il permesso di mostrare notifiche, che puoi revocare in qualsiasi momento nelle impostazioni del telefono, e il loro contenuto è nascosto nella schermata di blocco.</p><p>Anche gli avvisi sul budget (versione Pro) — quando le spese di una categoria arrivano al 90% del previsto e quando lo superano — li crea il telefono stesso, senza internet, con lo stesso permesso per le notifiche. Il widget nella schermata Home (versione Pro) mostra senza PIN il saldo del periodo corrente, quanto è stato speso rispetto al budget delle uscite e quanto è stato messo da parte; l’app salva questo testo nella propria memoria sul telefono. In Impostazioni puoi nascondere gli importi: il widget mostra allora un lucchetto e nessun importo viene salvato.</p>"
       },
       {
         "tytul": "7. Cancellazione dei dati",

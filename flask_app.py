@@ -35,7 +35,7 @@ AUTOR = {
 # Pełny adres strony (do sitemap.xml, hreflang i podglądu linków). Przy publikacji ustawia go zmienna środowiskowa.
 ADRES_STRONY = os.environ.get("ADRES_STRONY", "https://safebudget.eu").rstrip("/")
 DNI_PROBY = 7
-DATA_POLITYKI = date(2026, 12, 2)
+DATA_POLITYKI = date(2026, 12, 16)
 DATA_WARUNKOW = date(2026, 11, 21)
 JEZYKI_WARUNKOW = ["pl", "en"]               # warunki korzystania są tylko po polsku i angielsku
 

@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget di layar utama",
-        "opis": "Sisa yang bisa dibelanjakan periode ini dan jumlah yang sudah ditabung langsung terlihat di layar utama, dan “+” membuka transaksi baru. Jumlahnya bisa disembunyikan."
+        "opis": "Saldo periode, pengeluaran dibandingkan rencana, dan jumlah yang sudah ditabung langsung terlihat di layar utama, dan “+” membuka transaksi baru. Jumlahnya bisa disembunyikan."
       },
       "wspolny": {
         "tytul": "Anggaran bersama di cloud",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Izin",
-        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p><p>Notifikasi rencana (versi Pro) — saat pengeluaran suatu kategori mencapai 90% dari rencana dan saat melampauinya — juga dibuat oleh ponsel itu sendiri, tanpa internet, dengan izin notifikasi yang sama. Widget di layar utama (versi Pro) menampilkan tanpa PIN sisa yang bisa dibelanjakan pada periode berjalan (atau saldo periode) dan jumlah yang sudah ditabung; aplikasi menyimpan teks ini di penyimpanannya sendiri di ponsel. Di Pengaturan Anda dapat menyembunyikan jumlahnya — widget lalu menampilkan gembok dan tidak ada jumlah yang disimpan.</p>"
+        "tresc": "<p>Aplikasi tidak menggunakan kontak, lokasi, kamera, maupun mikrofon Anda. Sidik jari dan wajah dikenali oleh sistem Android — dan hanya jika Anda mengaktifkan buka kunci dengan sidik jari atau wajah. Aplikasi hanya menerima informasi apakah pengenalan berhasil; sidik jari maupun gambar wajah Anda tidak pernah sampai ke aplikasi.</p><p>Foto struk diambil oleh aplikasi kamera bawaan ponsel atau dipilih dari galeri — selalu atas permintaan Anda. Pengingat (versi Pro) adalah notifikasi yang dibuat oleh ponsel itu sendiri, tanpa internet. Pengingat memerlukan izin untuk menampilkan notifikasi, yang dapat Anda cabut kapan saja di pengaturan ponsel, dan isinya disembunyikan di layar kunci.</p><p>Notifikasi rencana (versi Pro) — saat pengeluaran suatu kategori mencapai 90% dari rencana dan saat melampauinya — juga dibuat oleh ponsel itu sendiri, tanpa internet, dengan izin notifikasi yang sama. Widget di layar utama (versi Pro) menampilkan tanpa PIN saldo periode berjalan, jumlah yang sudah terpakai dari rencana pengeluaran, dan jumlah yang sudah ditabung; aplikasi menyimpan teks ini di penyimpanannya sendiri di ponsel. Di Pengaturan Anda dapat menyembunyikan jumlahnya — widget lalu menampilkan gembok dan tidak ada jumlah yang disimpan.</p>"
       },
       {
         "tytul": "7. Menghapus data",
