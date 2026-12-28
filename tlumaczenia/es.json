@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget en la pantalla de inicio",
-        "opis": "El saldo del periodo, lo gastado frente al plan y cuánto has ahorrado, directamente en la pantalla de inicio; «+» abre una transacción nueva. Puedes ocultar los importes."
+        "opis": "El saldo del periodo, lo gastado frente al plan y cuánto has ahorrado, directamente en la pantalla de inicio. Puedes ocultar los importes."
       },
       "wspolny": {
         "tytul": "Presupuesto compartido en la nube",

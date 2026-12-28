@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget na tela inicial",
-        "opis": "O saldo do período, os gastos em relação ao planejado e quanto você já guardou, direto na tela inicial; “+” abre uma nova transação. Você pode ocultar os valores."
+        "opis": "O saldo do período, os gastos em relação ao planejado e quanto você já guardou, direto na tela inicial. Você pode ocultar os valores."
       },
       "wspolny": {
         "tytul": "Orçamento compartilhado na nuvem",

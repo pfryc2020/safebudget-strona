@@ -90,7 +90,7 @@
       },
       "widzet": {
         "tytul": "Widget sur l’écran d’accueil",
-        "opis": "Le solde de la période, les dépenses par rapport au budget et ce que vous avez épargné, directement sur l’écran d’accueil ; « + » ouvre l’ajout d’une transaction. Les montants peuvent être masqués."
+        "opis": "Le solde de la période, les dépenses par rapport au budget et ce que vous avez épargné, directement sur l’écran d’accueil. Les montants peuvent être masqués."
       },
       "wspolny": {
         "tytul": "Budget partagé dans le cloud",
