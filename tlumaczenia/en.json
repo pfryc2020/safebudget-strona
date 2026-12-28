@@ -302,7 +302,7 @@
       },
       {
         "pytanie": "Which banks can I import statements from?",
-        "odpowiedz": "From banks in many countries. The app reads CSV, TXT, Excel (XLS, XLSX), ODS and PDF statements as well as standard bank formats: OFX/QFX, QIF, MT940, CAMT.053 and Norma 43. It recognises the date, amount and description columns by itself — from their names in many languages and from their content. A PDF has to come from online banking, not from a scan. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager. Every import appears in the “Recent imports” list — you can show or delete its transactions (e.g. if the file went into the wrong budget), and the deletion can be undone."
+        "odpowiedz": "From banks in many countries. The app reads CSV, TXT, Excel (XLS, XLSX), ODS, XML and PDF statements as well as standard bank formats: OFX/QFX, QIF, MT940, CAMT.053 and Norma 43. It recognises the date, amount and description columns by itself — from their names in many languages and from their content. A PDF has to come from online banking, not from a scan. The import preview shows everything before saving, and transactions you have already imported are skipped. You can also share the file to Safe Budget straight from your banking app or file manager. Every import appears in the “Recent imports” list — you can show or delete its transactions (e.g. if the file went into the wrong budget), and the deletion can be undone."
       },
       {
         "pytanie": "What happens when I change phones?",

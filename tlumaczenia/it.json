@@ -302,7 +302,7 @@
       },
       {
         "pytanie": "Da quali banche posso importare gli estratti conto?",
-        "odpowiedz": "Da banche di molti paesi. L’app legge estratti conto CSV, TXT, Excel (XLS, XLSX), ODS e PDF e i formati bancari standard: OFX/QFX, QIF, MT940, CAMT.053 e Norma 43. Riconosce da sola le colonne di data, importo e descrizione, dai loro nomi in molte lingue e dal contenuto. Il PDF deve provenire dall’home banking, non da una scansione. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file. Ogni importazione compare nell’elenco «Ultime importazioni»: puoi mostrarne o eliminarne le transazioni (ad esempio se il file è finito nel budget sbagliato) e l’eliminazione si può annullare."
+        "odpowiedz": "Da banche di molti paesi. L’app legge estratti conto CSV, TXT, Excel (XLS, XLSX), ODS, XML e PDF e i formati bancari standard: OFX/QFX, QIF, MT940, CAMT.053 e Norma 43. Riconosce da sola le colonne di data, importo e descrizione, dai loro nomi in molte lingue e dal contenuto. Il PDF deve provenire dall’home banking, non da una scansione. L’anteprima dell’importazione ti mostra tutto prima del salvataggio, e i movimenti già importati vengono saltati. Puoi anche condividere il file con Safe Budget direttamente dall’app della banca o dal gestore file. Ogni importazione compare nell’elenco «Ultime importazioni»: puoi mostrarne o eliminarne le transazioni (ad esempio se il file è finito nel budget sbagliato) e l’eliminazione si può annullare."
       },
       {
         "pytanie": "Cosa succede se cambio telefono?",

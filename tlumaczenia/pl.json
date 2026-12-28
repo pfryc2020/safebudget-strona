@@ -302,7 +302,7 @@
       },
       {
         "pytanie": "Z jakich banków mogę importować wyciągi?",
-        "odpowiedz": "Z banków w wielu krajach. Aplikacja czyta wyciągi CSV, TXT, Excel (XLS, XLSX), ODS i PDF oraz standardowe formaty banków: OFX/QFX, QIF, MT940, CAMT.053 i Norma 43. Kolumny z datą, kwotą i opisem rozpoznaje sama — po nazwach w wielu językach i po zawartości. PDF musi pochodzić z bankowości internetowej, nie ze skanu. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików. Każdy import trafia na listę „Ostatnie importy” — jego transakcje możesz pokazać albo usunąć (np. gdy plik trafił do niewłaściwego budżetu), a usunięcie da się cofnąć."
+        "odpowiedz": "Z banków w wielu krajach. Aplikacja czyta wyciągi CSV, TXT, Excel (XLS, XLSX), ODS, XML i PDF oraz standardowe formaty banków: OFX/QFX, QIF, MT940, CAMT.053 i Norma 43. Kolumny z datą, kwotą i opisem rozpoznaje sama — po nazwach w wielu językach i po zawartości. PDF musi pochodzić z bankowości internetowej, nie ze skanu. W podglądzie importu widzisz wszystko przed zapisem, a transakcje już zaimportowane są pomijane. Plik możesz też udostępnić do Safe Budget prosto z aplikacji banku albo menedżera plików. Każdy import trafia na listę „Ostatnie importy” — jego transakcje możesz pokazać albo usunąć (np. gdy plik trafił do niewłaściwego budżetu), a usunięcie da się cofnąć."
       },
       {
         "pytanie": "Co się stanie, gdy zmienię telefon?",

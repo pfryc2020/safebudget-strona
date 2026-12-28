@@ -302,7 +302,7 @@
       },
       {
         "pytanie": "Dari bank mana saja saya bisa mengimpor mutasi rekening?",
-        "odpowiedz": "Dari bank di banyak negara. Aplikasi membaca mutasi rekening CSV, TXT, Excel (XLS, XLSX), ODS, dan PDF, serta format standar bank: OFX/QFX, QIF, MT940, CAMT.053, dan Norma 43. Kolom tanggal, jumlah, dan keterangan dikenali sendiri — dari namanya dalam banyak bahasa dan dari isinya. PDF harus berasal dari internet banking, bukan hasil pindaian. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas. Setiap impor muncul di daftar “Impor terakhir” — Anda dapat menampilkan atau menghapus transaksinya (misalnya jika berkas masuk ke anggaran yang salah), dan penghapusan bisa dibatalkan."
+        "odpowiedz": "Dari bank di banyak negara. Aplikasi membaca mutasi rekening CSV, TXT, Excel (XLS, XLSX), ODS, XML, dan PDF, serta format standar bank: OFX/QFX, QIF, MT940, CAMT.053, dan Norma 43. Kolom tanggal, jumlah, dan keterangan dikenali sendiri — dari namanya dalam banyak bahasa dan dari isinya. PDF harus berasal dari internet banking, bukan hasil pindaian. Pratinjau impor menampilkan semuanya sebelum disimpan, dan transaksi yang sudah pernah diimpor akan dilewati. Anda juga dapat membagikan berkas ke Safe Budget langsung dari aplikasi bank atau pengelola berkas. Setiap impor muncul di daftar “Impor terakhir” — Anda dapat menampilkan atau menghapus transaksinya (misalnya jika berkas masuk ke anggaran yang salah), dan penghapusan bisa dibatalkan."
       },
       {
         "pytanie": "Bagaimana jika saya ganti ponsel?",
