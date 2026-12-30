@@ -77,8 +77,8 @@
         "opis": "Fasse Ausgaben aus verschiedenen Kategorien zusammen — z. B. von einer Reise — und sieh, was alles zusammen gekostet hat."
       },
       "paragony": {
-        "tytul": "Fotos von Kassenbons",
-        "opis": "Hänge ein Foto des Kassenbons oder der Rechnung an eine Buchung an. Die Fotos werden verschlüsselt gespeichert, zusammen mit deinem Budget."
+        "tytul": "Betrag von Kassenbon oder Rechnung",
+        "opis": "Fotografiere einen Kassenbon oder wähle eine PDF-Rechnung – die App trägt Betrag, Datum und Geschäft selbst ein. Gelesen wird auf dem Handy, das Foto bleibt verschlüsselt bei der Buchung."
       },
       "raport": {
         "tytul": "PDF-Bericht",
@@ -277,7 +277,7 @@
       "Fixkosten",
       "Erinnerungen an Fixkosten",
       "Erinnerung an den Kontoauszug-Import",
-      "Fotos von Kassenbons",
+      "Lesen und Fotos von Kassenbons",
       "Zeitraumbericht als PDF",
       "Automatische verschlüsselte Sicherung",
       "Gemeinsames Budget in der Cloud",
@@ -361,7 +361,7 @@
       },
       {
         "tytul": "6. Berechtigungen",
-        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p><p>Plan-Benachrichtigungen (Pro-Version) — wenn die Ausgaben einer Kategorie 90 % des Plans erreichen und wenn sie ihn überschreiten — erstellt das Handy ebenfalls selbst, ohne Internet, mit derselben Erlaubnis für Benachrichtigungen. Das Widget auf dem Startbildschirm (Pro-Version) zeigt ohne PIN den Saldo des aktuellen Zeitraums, wie viel vom Ausgabenplan ausgegeben wurde und wie viel zurückgelegt wurde; die App speichert diesen Text in ihrem eigenen Speicher auf dem Handy. In den Einstellungen kannst du die Beträge ausblenden — das Widget zeigt dann ein Schloss, und es werden keine Beträge gespeichert.</p>"
+        "tresc": "<p>Die App verwendet weder Kontakte noch Standort, Kamera oder Mikrofon. Fingerabdruck und Gesicht erkennt das Android-System — und nur, wenn du das Entsperren mit Fingerabdruck oder Gesicht aktivierst. Die App erfährt lediglich, ob die Erkennung erfolgreich war; der Fingerabdruck oder ein Bild deines Gesichts gelangt nie in die App.</p><p>Ein Foto vom Kassenbon nimmt die Kamera-App des Handys auf, oder du wählst es aus der Galerie — immer nur auf deinen Wunsch. Erinnerungen (Pro-Version) sind Benachrichtigungen, die das Handy selbst erstellt, ohne Internet. Sie brauchen die Erlaubnis für Benachrichtigungen, die du jederzeit in den Einstellungen des Handys widerrufen kannst, und ihr Inhalt ist auf dem Sperrbildschirm verborgen.</p><p>Betrag, Datum und Name des Geschäfts aus einem Foto oder einer PDF-Datei, die du auswählst (Pro-Version), liest die App direkt auf dem Handy, ohne Internet. Foto, Datei und gelesener Text werden nirgendwohin gesendet.</p><p>Plan-Benachrichtigungen (Pro-Version) — wenn die Ausgaben einer Kategorie 90 % des Plans erreichen und wenn sie ihn überschreiten — erstellt das Handy ebenfalls selbst, ohne Internet, mit derselben Erlaubnis für Benachrichtigungen. Das Widget auf dem Startbildschirm (Pro-Version) zeigt ohne PIN den Saldo des aktuellen Zeitraums, wie viel vom Ausgabenplan ausgegeben wurde und wie viel zurückgelegt wurde; die App speichert diesen Text in ihrem eigenen Speicher auf dem Handy. In den Einstellungen kannst du die Beträge ausblenden — das Widget zeigt dann ein Schloss, und es werden keine Beträge gespeichert.</p>"
       },
       {
         "tytul": "7. Löschen der Daten",
